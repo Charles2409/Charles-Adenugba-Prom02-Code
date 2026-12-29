@@ -1,0 +1,37 @@
+{
+  "items": 826,
+  "mean_abs_text": 2.4240856110886333,
+  "mean_abs_cascade_total": 0.31935561057598666,
+  "cascade_share_of_abs_contribution": 0.11640694469926108,
+  "label_changed_by_cascade": 15,
+  "all": {
+    "items": 826,
+    "auc_full_output": 0.8977933930833841,
+    "auc_text_part": 0.8693104500023462,
+    "accuracy_full_output": 0.8123486682808717,
+    "accuracy_text_part": 0.801452784503632,
+    "mean_cascade_contribution_misinformation": 0.23430868155011478,
+    "mean_cascade_contribution_not_misinformation": -0.2292189332545094,
+    "label_changed_by_cascade": 15
+  },
+  "politifact": {
+    "items": 43,
+    "auc_full_output": 0.8695652173913044,
+    "auc_text_part": 0.8760869565217392,
+    "accuracy_full_output": 0.7209302325581395,
+    "accuracy_text_part": 0.7441860465116279,
+    "mean_cascade_contribution_misinformation": 0.024622385622096784,
+    "mean_cascade_contribution_not_misinformation": 0.16809120745219572,
+    "label_changed_by_cascade": 1
+  },
+  "gossipcop": {
+    "items": 783,
+    "auc_full_output": 0.9004191640224077,
+    "auc_text_part": 0.8700983272613312,
+    "accuracy_full_output": 0.8173690932311622,
+    "accuracy_text_part": 0.8045977011494253,
+    "mean_cascade_contribution_misinformation": 0.24696690938828905,
+    "mean_cascade_contribution_not_misinformation": -0.24898560692150964,
+    "label_changed_by_cascade": 14
+  }
+}

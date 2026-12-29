@@ -1,0 +1,5 @@
+dataset,grouping,model,highest_group,highest_f1,lowest_group,lowest_f1,gap,gap_lo,gap_hi,disparity,groups_compared,groups_not_interpreted
+TruthSeeker2023 (majority labels only),politician,bert,mentions a politician,0.8166969147005445,no politician,0.7095744680851064,0.10712244661543813,-0.06523427823836922,0.2939036668443091,False,2,
+TruthSeeker2023 (majority labels only),topic,bert,elections,0.9200626959247649,economy,0.5972674040338322,0.3227952918909327,-0.1291919572063678,0.8041234150884813,False,5,
+TruthSeeker2023 (majority labels only),politician,roberta,mentions a politician,0.7761648002212084,no politician,0.6561903692894826,0.11997443093172577,-0.06788947114481865,0.3213717653301862,False,2,
+TruthSeeker2023 (majority labels only),topic,roberta,elections,0.9052132701421801,other,0.6209482989552638,0.2842649711869163,-0.1975897445384826,0.4472937179478557,False,5,

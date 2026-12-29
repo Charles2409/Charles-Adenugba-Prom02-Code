@@ -1,0 +1,30 @@
+{
+  "items": 5505,
+  "median_hours_by_source_and_label": {
+    "gossipcop|misinformation": {
+      "count": 2542.0,
+      "median": 12.55
+    },
+    "gossipcop|other": {
+      "count": 2677.0,
+      "median": 3.08
+    },
+    "politifact|misinformation": {
+      "count": 155.0,
+      "median": 48.71
+    },
+    "politifact|other": {
+      "count": 131.0,
+      "median": 1696.91
+    }
+  },
+  "median_hours_all": 6.38,
+  "share_zero": 0.0002,
+  "spearman_with_five_features": {
+    "size": -0.0,
+    "depth": 0.29,
+    "max_breadth": -0.09,
+    "mean_branching": -0.36,
+    "structural_virality": 0.34
+  }
+}

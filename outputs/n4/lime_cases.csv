@@ -1,0 +1,33 @@
+case,news_id,source,label,prob,outcome,text,test_index
+1,politifact15525,politifact,1,0.9576753973960876,TP,Obama Administration Kept Illegal Mexican Kids In Detention Camps As “Experiment”,32
+2,politifact15232,politifact,1,0.9811848998069764,TP,WHOA! YouTube Witness Makes SHOCKING Admission On LIVE TV! CNN PULLS PLUG IMMEDIATELY! — ShareRED,21
+3,politifact14355,politifact,1,0.920074462890625,TP,Oscar Pistorius Attempts To Commit Suicide,35
+4,politifact15630,politifact,1,0.9756929278373718,TP,Hillary In Hiding As Police Discover Dead Body Hidden In Huma Abedin’s Dumpster,36
+5,gossipcop-7305394933,gossipcop,1,0.9704646468162536,TP,Report: Jennifer Garner took Ben Affleck back to rehab,712
+6,gossipcop-9620918411,gossipcop,1,0.7884203195571899,TP,Kim Kardashian on Khloé Reconciling with Tristan Thompson: 'She Has to Do What Makes Her Happy',522
+7,gossipcop-4090343259,gossipcop,1,0.9446382522583008,TP,Kate: 'Yes I'm having two girls',485
+8,gossipcop-6017534572,gossipcop,1,0.940844178199768,TP,Christian Bale Offered $100 Million to Return as Batman? Not So Fast,645
+9,politifact14174,politifact,0,0.2306163907051086,TN,Debbie Wasserman Schultz on Twitter,12
+10,politifact11899,politifact,0,0.0594828315079212,TN,"Transcript: The Democratic debate in Milwaukee, annotated",10
+11,politifact8557,politifact,0,0.0790679901838302,TN,Rep Jan Schakowsky on MSNBC,13
+12,politifact9802,politifact,0,0.0627317652106285,TN,Rand Paul: We Must Demilitarize the Police,2
+13,gossipcop-894543,gossipcop,0,0.0341970510780811,TN,Project Runway (season 16),193
+14,gossipcop-944512,gossipcop,0,0.090373583137989,TN,"Catherine Zeta-Jones is not sorry for being pretty, rich and married to a movie star",355
+15,gossipcop-924170,gossipcop,0,0.0287888795137405,TN,American Idol’s Noah Davis Is Exhausted But Still Dreaming of Alpacas in Sneak Peek,121
+16,gossipcop-910782,gossipcop,0,0.0329923778772354,TN,'Avengers: Infinity War' trailer shows superheroes at their best,415
+17,politifact7665,politifact,0,0.5687003135681152,FP,A Senate in the Gun Lobby’s Grip,14
+18,politifact2393,politifact,0,0.6785399913787842,FP,"Nancy Pelosi, Wicked Witch of the West",5
+19,politifact12721,politifact,0,0.9297599792480468,FP,Updated: The Facts About Hillary Clinton’s Emails,6
+20,gossipcop-863239,gossipcop,0,0.8712011575698853,FP,"One Direction News from Harry, Liam, Louis and Niall",384
+21,gossipcop-879703,gossipcop,0,0.8983213901519775,FP,"Harrison Ford Finally Addresses Carrie Fisher Memoir, Affair",72
+22,gossipcop-862353,gossipcop,0,0.9506406188011168,FP,Reports: Kim Kardashian and Kanye West hire a surrogate to carry 3rd baby,69
+23,gossipcop-884264,gossipcop,0,0.5978537201881409,FP,"Luis Fonsi, Ricky Martin, more stars travel to Puerto Rico to personally deliver relief",234
+24,gossipcop-920882,gossipcop,0,0.5580108761787415,FP,"Why Kathie Lee Gifford Reached Out to Bill Cosby, Harvey Weinstein",440
+25,politifact15533,politifact,1,0.3939386010169983,FN,"Somali Immigrant Crashes Car Into Ohio Families Home, Killing The Infant At Home",27
+26,politifact13784,politifact,1,0.3028548061847687,FN,Starbucks Just Placed Trump’s Photo on Floor so Every Customer have to Step On It….,25
+27,politifact15217,politifact,1,0.2437324374914169,FN,Application for ‘March For Our Lives’ permit was made months before Parkland school shooting,34
+28,politifact14040,politifact,1,0.4164035320281982,FN,Eric Trump: It would be 'foolish' for my dad to release tax returns,20
+29,gossipcop-6207797521,gossipcop,1,0.1994638741016388,FN,Katy Perry and Orlando Bloom Cozy Up for a Selfie at Colosseum in Rome,808
+30,gossipcop-2853783393,gossipcop,1,0.1322341561317443,FN,'Flip or Flop's' Christina El Moussa headed to 'Real Housewives?' Not so fast,669
+31,gossipcop-9815439374,gossipcop,1,0.3217529654502868,FN,Kelly Clarkson & Jennifer Hudson Are Returning to Coach 'The Voice' Season 15,517
+32,gossipcop-433346657,gossipcop,1,0.4005703926086426,FN,Mila Kunis Net Worth,705

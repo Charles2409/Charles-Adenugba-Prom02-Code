@@ -1,0 +1,80 @@
+{
+  "fakenewsnet_counts": {
+    "fake": {
+      "gossipcop": 5323,
+      "politifact": 432
+    },
+    "real": {
+      "gossipcop": 16817,
+      "politifact": 624
+    },
+    "total": {
+      "gossipcop": 22140,
+      "politifact": 1056
+    }
+  },
+  "fakenewsnet_conflict_ids": [
+    "politifact14920",
+    "politifact14940"
+  ],
+  "upfd_politifact": {
+    "graphs": 314,
+    "nodes": 41054,
+    "user_nodes_with_timestamp": 40740,
+    "user_nodes": 40740
+  },
+  "upfd_gossipcop": {
+    "graphs": 5464,
+    "nodes": 314262,
+    "user_nodes_with_timestamp": 308798,
+    "user_nodes": 308798
+  },
+  "linked_label_conflicts": [
+    "politifact14940"
+  ],
+  "upfd_graph_checks": {
+    "all_ids_match": true,
+    "all_trees": true,
+    "nodes_per_graph_median": {
+      "gossipcop": 49.0,
+      "politifact": 78.5
+    },
+    "nodes_per_graph_max": {
+      "gossipcop": 199,
+      "politifact": 497
+    }
+  },
+  "linked_headlines": {
+    "items": 5778,
+    "duplicate_copies": 238,
+    "titles_with_conflicting_labels": 5,
+    "titles_3_words_or_fewer": 124,
+    "words_p95": 17.0
+  },
+  "liar2": {
+    "sizes": {
+      "train": 18369,
+      "valid": 2297,
+      "test": 2296
+    },
+    "test_binary_counts": {
+      "1": 1323,
+      "0": 973
+    },
+    "test_without_half_true": 1925
+  },
+  "truthseeker": {
+    "tweets": 134198,
+    "unique_statements": 1058,
+    "tweets_per_statement_median": 37.0,
+    "tweets_per_statement_max": 499,
+    "statement_true_counts": {
+      "1.0": 68930,
+      "0.0": 65268
+    },
+    "proposed_target_counts": {
+      "0": 68985,
+      "1": 65213
+    }
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "fnn_steps": {
+    "Linked items (from N1)": 5778,
+    "After D02 (label conflicts removed)": 5777,
+    "After D03 (duplicates removed)": 5534,
+    "After D04 (short headlines reviewed)": 5505
+  },
+  "fnn_final_counts": {
+    "fake": {
+      "gossipcop": 2542,
+      "politifact": 155
+    },
+    "real": {
+      "gossipcop": 2677,
+      "politifact": 131
+    }
+  },
+  "size_cap_check": [
+    {
+      "source": "gossipcop",
+      "largest size": 198,
+      "graphs within 5% of the largest": 35,
+      "graphs within 1% of the largest": 4,
+      "share of graphs": 0.0064
+    },
+    {
+      "source": "politifact",
+      "largest size": 496,
+      "graphs within 5% of the largest": 6,
+      "graphs within 1% of the largest": 1,
+      "share of graphs": 0.0191
+    }
+  ],
+  "truthseeker_dedup": {
+    "start": 134198,
+    "conflicting_label_tweets": 1884,
+    "conflicting_texts": 226,
+    "extra_copies": 2985,
+    "final": 129329
+  },
+  "truthseeker_split_seed": 136,
+  "T1_leakage_checks": {
+    "FakeNewsNet: no headline in more than one split": true,
+    "FakeNewsNet: every item has a split": true,
+    "TruthSeeker2023: no statement in more than one split": true,
+    "TruthSeeker2023: no identical tweet text in more than one split": true,
+    "LIAR2: no duplicate statements in the test split": true
+  },
+  "truthseeker_groups": {
+    "politician_mention": [
+      {
+        "politician_mention": false,
+        "statements": 805,
+        "tweets": 96091,
+        "test_statements": 119,
+        "misinformation_share": 0.45
+      },
+      {
+        "politician_mention": true,
+        "statements": 253,
+        "tweets": 33238,
+        "test_statements": 40,
+        "misinformation_share": 0.569
+      }
+    ],
+    "topic": [
+      {
+        "topic": "economy",
+        "statements": 119,
+        "tweets": 15414,
+        "test_statements": 20,
+        "misinformation_share": 0.284
+      },
+      {
+        "topic": "elections",
+        "statements": 108,
+        "tweets": 12668,
+        "test_statements": 12,
+        "misinformation_share": 0.717
+      },
+      {
+        "topic": "health",
+        "statements": 164,
+        "tweets": 23641,
+        "test_statements": 18,
+        "misinformation_share": 0.7
+      },
+      {
+        "topic": "other",
+        "statements": 547,
+        "tweets": 63548,
+        "test_statements": 94,
+        "misinformation_share": 0.412
+      },
+      {
+        "topic": "social_issues",
+        "statements": 120,
+        "tweets": 14058,
+        "test_statements": 15,
+        "misinformation_share": 0.426
+      }
+    ]
+  },
+  "token_lengths": [
+    {
+      "tokeniser": "bert-base-cased",
+      "texts": "FakeNewsNet headlines",
+      "95th percentile": 31,
+      "longest": 73
+    },
+    {
+      "tokeniser": "bert-base-cased",
+      "texts": "TruthSeeker2023 tweets",
+      "95th percentile": 82,
+      "longest": 259
+    },
+    {
+      "tokeniser": "bert-base-cased",
+      "texts": "LIAR2 test statements",
+      "95th percentile": 46,
+      "longest": 82
+    },
+    {
+      "tokeniser": "roberta-base",
+      "texts": "FakeNewsNet headlines",
+      "95th percentile": 30,
+      "longest": 65
+    },
+    {
+      "tokeniser": "roberta-base",
+      "texts": "TruthSeeker2023 tweets",
+      "95th percentile": 72,
+      "longest": 187
+    },
+    {
+      "tokeniser": "roberta-base",
+      "texts": "LIAR2 test statements",
+      "95th percentile": 44,
+      "longest": 78
+    }
+  ],
+  "cascade_feature_medians": {
+    "gossipcop_fake": {
+      "size": 20.0,
+      "depth": 2.0,
+      "max_breadth": 15.0,
+      "mean_branching": 5.5,
+      "structural_virality": 2.16
+    },
+    "gossipcop_real": {
+      "size": 69.0,
+      "depth": 2.0,
+      "max_breadth": 60.0,
+      "mean_branching": 21.8,
+      "structural_virality": 2.09
+    },
+    "politifact_fake": {
+      "size": 103.0,
+      "depth": 4.0,
+      "max_breadth": 64.0,
+      "mean_branching": 5.62,
+      "structural_virality": 2.78
+    },
+    "politifact_real": {
+      "size": 59.0,
+      "depth": 3.0,
+      "max_breadth": 40.0,
+      "mean_branching": 5.67,
+      "structural_virality": 2.48
+    }
+  },
+  "cascade_feature_spearman": {
+    "size": {
+      "size": 1.0,
+      "depth": 0.41,
+      "max_breadth": 0.97,
+      "mean_branching": 0.69,
+      "structural_virality": 0.49
+    },
+    "depth": {
+      "size": 0.41,
+      "depth": 1.0,
+      "max_breadth": 0.27,
+      "mean_branching": -0.15,
+      "structural_virality": 0.71
+    },
+    "max_breadth": {
+      "size": 0.97,
+      "depth": 0.27,
+      "max_breadth": 1.0,
+      "mean_branching": 0.78,
+      "structural_virality": 0.31
+    },
+    "mean_branching": {
+      "size": 0.69,
+      "depth": -0.15,
+      "max_breadth": 0.78,
+      "mean_branching": 1.0,
+      "structural_virality": -0.05
+    },
+    "structural_virality": {
+      "size": 0.49,
+      "depth": 0.71,
+      "max_breadth": 0.31,
+      "mean_branching": -0.05,
+      "structural_virality": 1.0
+    }
+  },
+  "sizes": {
+    "fnn_linked": 5505,
+    "truthseeker": 129329,
+    "liar2_test": 2296
+  }
+}

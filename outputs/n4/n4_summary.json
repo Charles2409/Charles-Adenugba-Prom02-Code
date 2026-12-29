@@ -1,0 +1,272 @@
+{
+  "model": "Approach 3 (hybrid), FacebookAI/roberta-base",
+  "cascade_dim": 64,
+  "reload_check": {
+    "max_abs_difference": 0.0022149516621671195,
+    "same_label": 826,
+    "items": 826
+  },
+  "shap": {
+    "background_size": 100,
+    "seeds": [
+      42,
+      1,
+      2,
+      3,
+      4
+    ],
+    "base_value": 0.16343188047409066,
+    "importance": [
+      {
+        "component": "Text (768-dimensional vector)",
+        "mean_abs_shap": 2.4240856110886355,
+        "min_over_backgrounds": 2.4215881372475407,
+        "max_over_backgrounds": 2.4268301493177122,
+        "share_of_total": 0.8509468684261222,
+        "mean_abs_shap_politifact": 2.44462624650819,
+        "mean_abs_shap_gossipcop": 2.422957581301867,
+        "rank": 1
+      },
+      {
+        "component": "Mean branching factor",
+        "mean_abs_shap": 0.15200422010779094,
+        "min_over_backgrounds": 0.15148156487546532,
+        "max_over_backgrounds": 0.15406693494716034,
+        "share_of_total": 0.05335930154306344,
+        "mean_abs_shap_politifact": 0.13747892153253713,
+        "mean_abs_shap_gossipcop": 0.15280190572558905,
+        "rank": 2
+      },
+      {
+        "component": "Maximum breadth",
+        "mean_abs_shap": 0.1032507959302557,
+        "min_over_backgrounds": 0.1032507959302557,
+        "max_over_backgrounds": 0.10528266543698761,
+        "share_of_total": 0.03624498287413955,
+        "mean_abs_shap_politifact": 0.12855095912049738,
+        "mean_abs_shap_gossipcop": 0.10186138722376734,
+        "rank": 3
+      },
+      {
+        "component": "Size",
+        "mean_abs_shap": 0.08811145922724925,
+        "min_over_backgrounds": 0.0880540759986923,
+        "max_over_backgrounds": 0.09007290087608721,
+        "share_of_total": 0.030930496001835374,
+        "mean_abs_shap_politifact": 0.12699768132268802,
+        "mean_abs_shap_gossipcop": 0.08597594511472834,
+        "rank": 4
+      },
+      {
+        "component": "Structural virality",
+        "mean_abs_shap": 0.06082411318349253,
+        "min_over_backgrounds": 0.06082411318349253,
+        "max_over_backgrounds": 0.06391239347674459,
+        "share_of_total": 0.02135159270016247,
+        "mean_abs_shap_politifact": 0.1380850836132228,
+        "mean_abs_shap_gossipcop": 0.05658117355580622,
+        "rank": 5
+      },
+      {
+        "component": "Depth",
+        "mean_abs_shap": 0.02041588810387484,
+        "min_over_backgrounds": 0.020250846012808944,
+        "max_over_backgrounds": 0.02299042893339763,
+        "share_of_total": 0.007166758454677032,
+        "mean_abs_shap_politifact": 0.0440171748084167,
+        "mean_abs_shap_gossipcop": 0.019119776573484914,
+        "rank": 6
+      }
+    ],
+    "stability": {
+      "backgrounds": 5,
+      "background_size": 100,
+      "spearman_min": 1.0,
+      "spearman_mean": 1.0,
+      "same_ranking_in_all": true,
+      "same_top_component_in_all": true,
+      "top_component": "Text (768-dimensional vector)",
+      "largest_relative_change": 0.12844416117015742,
+      "rankings": {
+        "42": [
+          "Text (768-dimensional vector)",
+          "Mean branching factor",
+          "Maximum breadth",
+          "Size",
+          "Structural virality",
+          "Depth"
+        ],
+        "1": [
+          "Text (768-dimensional vector)",
+          "Mean branching factor",
+          "Maximum breadth",
+          "Size",
+          "Structural virality",
+          "Depth"
+        ],
+        "2": [
+          "Text (768-dimensional vector)",
+          "Mean branching factor",
+          "Maximum breadth",
+          "Size",
+          "Structural virality",
+          "Depth"
+        ],
+        "3": [
+          "Text (768-dimensional vector)",
+          "Mean branching factor",
+          "Maximum breadth",
+          "Size",
+          "Structural virality",
+          "Depth"
+        ],
+        "4": [
+          "Text (768-dimensional vector)",
+          "Mean branching factor",
+          "Maximum breadth",
+          "Size",
+          "Structural virality",
+          "Depth"
+        ]
+      }
+    }
+  },
+  "lime": {
+    "cases": 32,
+    "seeds": [
+      42,
+      1,
+      2,
+      3,
+      4
+    ],
+    "samples": 5000,
+    "features": 10,
+    "median_local_r2": 0.5966910303868795,
+    "stability": [
+      {
+        "headlines": "All headlines",
+        "n": 32,
+        "spearman_mean": 0.9820035173160173,
+        "spearman_median": 0.9827272727272727,
+        "spearman_min": 0.9333333333333333,
+        "top5_overlap_mean": 0.969375,
+        "top5_overlap_min": 0.8400000000000001,
+        "same_top_token_mean": 0.95625
+      },
+      {
+        "headlines": "PolitiFact",
+        "n": 15,
+        "spearman_mean": 0.9866031746031746,
+        "spearman_median": 0.988181818181818,
+        "spearman_min": 0.9612121212121213,
+        "top5_overlap_mean": 0.9786666666666668,
+        "top5_overlap_min": 0.8800000000000001,
+        "same_top_token_mean": 0.9733333333333333
+      },
+      {
+        "headlines": "GossipCop",
+        "n": 17,
+        "spearman_mean": 0.9779449961802902,
+        "spearman_median": 0.9800000000000001,
+        "spearman_min": 0.9333333333333333,
+        "top5_overlap_mean": 0.9611764705882353,
+        "top5_overlap_min": 0.8400000000000001,
+        "same_top_token_mean": 0.9411764705882353
+      },
+      {
+        "headlines": "Correct predictions",
+        "n": 16,
+        "spearman_mean": 0.9786958874458874,
+        "spearman_median": 0.978073593073593,
+        "spearman_min": 0.9333333333333333,
+        "top5_overlap_mean": 0.985,
+        "top5_overlap_min": 0.8800000000000001,
+        "same_top_token_mean": 0.95
+      },
+      {
+        "headlines": "Incorrect predictions",
+        "n": 16,
+        "spearman_mean": 0.9853111471861471,
+        "spearman_median": 0.9868181818181818,
+        "spearman_min": 0.9478787878787879,
+        "top5_overlap_mean": 0.9537500000000001,
+        "top5_overlap_min": 0.8400000000000001,
+        "same_top_token_mean": 0.9625
+      }
+    ]
+  },
+  "coding": {
+    "summary": [
+      {
+        "category": "Emotional or evaluative language",
+        "tokens": 23,
+        "share_of_tokens": 0.08424908424908426,
+        "share_of_abs_weight": 0.08223311995958349,
+        "share_in_top3": 0.11458333333333333,
+        "politifact_share": 0.10569105691056911,
+        "gossipcop_share": 0.06666666666666667,
+        "share_towards_misinformation": 0.30434782608695654
+      },
+      {
+        "category": "Named person or organisation",
+        "tokens": 87,
+        "share_of_tokens": 0.31868131868131866,
+        "share_of_abs_weight": 0.3160329300084203,
+        "share_in_top3": 0.3854166666666667,
+        "politifact_share": 0.3089430894308943,
+        "gossipcop_share": 0.32666666666666666,
+        "share_towards_misinformation": 0.5517241379310345
+      },
+      {
+        "category": "Dataset-specific keyword",
+        "tokens": 13,
+        "share_of_tokens": 0.047619047619047616,
+        "share_of_abs_weight": 0.050228275046206125,
+        "share_in_top3": 0.0625,
+        "politifact_share": 0.024390243902439025,
+        "gossipcop_share": 0.06666666666666667,
+        "share_towards_misinformation": 0.5384615384615384
+      },
+      {
+        "category": "Function word",
+        "tokens": 74,
+        "share_of_tokens": 0.27106227106227104,
+        "share_of_abs_weight": 0.2607829280839977,
+        "share_in_top3": 0.16666666666666666,
+        "politifact_share": 0.2682926829268293,
+        "gossipcop_share": 0.2733333333333333,
+        "share_towards_misinformation": 0.14864864864864866
+      },
+      {
+        "category": "Other content word",
+        "tokens": 93,
+        "share_of_tokens": 0.34065934065934067,
+        "share_of_abs_weight": 0.3440859644279671,
+        "share_in_top3": 0.34375,
+        "politifact_share": 0.37398373983739835,
+        "gossipcop_share": 0.31333333333333335,
+        "share_towards_misinformation": 0.3118279569892473
+      }
+    ],
+    "keyword_alignment": {
+      "keyword_tokens": 13,
+      "agree_with_training_label": 0.6153846153846154
+    },
+    "keywords_in_training": 142
+  },
+  "versions": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "shap": "0.54.1",
+    "lime": "0.2.0.1",
+    "spacy": "3.8.18",
+    "spacy_model": "core_web_sm 3.8.0",
+    "scikit-learn": "1.6.1",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "gpu": "Tesla T4"
+  }
+}
