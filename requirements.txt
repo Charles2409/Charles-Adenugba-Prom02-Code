@@ -1,0 +1,16 @@
+# PROM02 project environment - install into a Python 3.11 environment
+# (exact versions used are recorded by each notebook in logs/)
+numpy
+pandas
+scipy
+networkx
+matplotlib
+scikit-learn
+openpyxl
+requests
+ipykernel
+torch
+torch_geometric
+transformers
+shap
+lime
