@@ -1,0 +1,55 @@
+{
+  "tag": "fnn_bert",
+  "model_name": "google-bert/bert-base-cased",
+  "hybrid": false,
+  "selected": {
+    "lr": 5e-05,
+    "batch": 16,
+    "imbalance": "weighted",
+    "best_seed": 123,
+    "mean_val_macro_f1": 0.785240037086906,
+    "sd_val_macro_f1": 0.008747818026216993,
+    "mean_val_auc_roc": 0.8665366721401204,
+    "seed_val_macro_f1": [
+      0.7934,
+      0.7863,
+      0.776
+    ]
+  },
+  "retrained_val": {
+    "n": 826,
+    "accuracy": 0.7941888619854721,
+    "precision_mis": 0.8189189189189189,
+    "recall_mis": 0.7463054187192119,
+    "f1_mis": 0.7809278350515464,
+    "precision_not": 0.7741228070175439,
+    "recall_not": 0.8404761904761905,
+    "f1_not": 0.8059360730593608,
+    "macro_f1": 0.7934319540554535,
+    "auc_roc": 0.874862186253812,
+    "avg_precision": 0.8805619882640392,
+    "tp": 303,
+    "fp": 67,
+    "tn": 353,
+    "fn": 103
+  },
+  "best_epoch": 2,
+  "test": {
+    "n": 826,
+    "accuracy": 0.7784503631961259,
+    "precision_mis": 0.8148148148148148,
+    "recall_mis": 0.7079207920792079,
+    "f1_mis": 0.7576158940397351,
+    "precision_not": 0.751578947368421,
+    "recall_not": 0.8459715639810427,
+    "f1_not": 0.7959866220735786,
+    "macro_f1": 0.7768012580566568,
+    "auc_roc": 0.8585237670686501,
+    "avg_precision": 0.8603301409384025,
+    "tp": 286,
+    "fp": 65,
+    "tn": 357,
+    "fn": 118
+  },
+  "minutes": 1.0806993961334228
+}

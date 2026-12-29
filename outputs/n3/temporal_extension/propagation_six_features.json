@@ -1,0 +1,59 @@
+{
+  "propagation6_lr": {
+    "selected": {
+      "C": 10,
+      "imbalance": "smote"
+    },
+    "val_macro_f1": 0.8461962521864201,
+    "test": {
+      "n": 826,
+      "accuracy": 0.8317191283292978,
+      "precision_mis": 0.8354430379746836,
+      "recall_mis": 0.8168316831683168,
+      "f1_mis": 0.8260325406758448,
+      "precision_not": 0.8283062645011601,
+      "recall_not": 0.8459715639810427,
+      "f1_not": 0.8370457209847597,
+      "macro_f1": 0.8315391308303022,
+      "auc_roc": 0.8971481863826193,
+      "avg_precision": 0.8782227722897528,
+      "tp": 330,
+      "fp": 65,
+      "tn": 357,
+      "fn": 74
+    }
+  },
+  "propagation6_rf": {
+    "selected": {
+      "max_depth": 10,
+      "min_samples_leaf": 5,
+      "imbalance": "smote"
+    },
+    "val_macro_f1": 0.8704598585614305,
+    "test": {
+      "n": 826,
+      "accuracy": 0.8619854721549637,
+      "precision_mis": 0.8536585365853658,
+      "recall_mis": 0.8663366336633663,
+      "f1_mis": 0.85995085995086,
+      "precision_not": 0.8701923076923077,
+      "recall_not": 0.8578199052132701,
+      "f1_not": 0.863961813842482,
+      "macro_f1": 0.861956336896671,
+      "auc_roc": 0.929109380132326,
+      "avg_precision": 0.9199651586111592,
+      "tp": 350,
+      "fp": 60,
+      "tn": 362,
+      "fn": 54
+    },
+    "feature_importance": {
+      "size": 0.126,
+      "depth": 0.021,
+      "max_breadth": 0.1768,
+      "mean_branching": 0.3228,
+      "structural_virality": 0.0697,
+      "time_to_half": 0.2836
+    }
+  }
+}

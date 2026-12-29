@@ -1,0 +1,19 @@
+{
+  "rates": [
+    0.1,
+    0.3,
+    0.5
+  ],
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "decision": {
+    "fnn_bert": 0.1,
+    "fnn_hybrid": 0.1,
+    "fnn_roberta": 0.1
+  },
+  "rule": "higher rate adopted only if its mean early-stopped validation macro F1 exceeds that of 0.1 by more than the larger of the two standard deviations (D20)",
+  "gpu": "Tesla T4"
+}

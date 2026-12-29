@@ -1,0 +1,15 @@
+{
+  "auc_a": 0.8977376706864999,
+  "auc_b": 0.862116395288818,
+  "se_auc_a": 0.010558058185134172,
+  "se_auc_b": 0.012873306335521108,
+  "difference": 0.035621275397681895,
+  "se_difference": 0.0061566124434777,
+  "ci95_low": 0.023554315008465602,
+  "ci95_high": 0.04768823578689819,
+  "z": 5.78585638201394,
+  "p_value": 7.2143833175565246e-09,
+  "comparison": "Approach 3 (hybrid) minus Approach 2 (RoBERTa), FakeNewsNet test set",
+  "n_test": 826,
+  "reject_H0_at_0.05": true
+}

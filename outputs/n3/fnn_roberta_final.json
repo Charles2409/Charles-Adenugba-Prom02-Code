@@ -1,0 +1,55 @@
+{
+  "tag": "fnn_roberta",
+  "model_name": "FacebookAI/roberta-base",
+  "hybrid": false,
+  "selected": {
+    "lr": 3e-05,
+    "batch": 32,
+    "imbalance": "weighted",
+    "best_seed": 123,
+    "mean_val_macro_f1": 0.8180756118743376,
+    "sd_val_macro_f1": 0.00770621750871359,
+    "mean_val_auc_roc": 0.8882135037923216,
+    "seed_val_macro_f1": [
+      0.8256,
+      0.8183,
+      0.8102
+    ]
+  },
+  "retrained_val": {
+    "n": 826,
+    "accuracy": 0.8256658595641646,
+    "precision_mis": 0.8179611650485437,
+    "recall_mis": 0.8300492610837439,
+    "f1_mis": 0.823960880195599,
+    "precision_not": 0.8333333333333334,
+    "recall_not": 0.8214285714285714,
+    "f1_not": 0.8273381294964028,
+    "macro_f1": 0.8256495048460009,
+    "auc_roc": 0.8937778559699743,
+    "avg_precision": 0.8966323209576594,
+    "tp": 337,
+    "fp": 75,
+    "tn": 345,
+    "fn": 69
+  },
+  "best_epoch": 4,
+  "test": {
+    "n": 826,
+    "accuracy": 0.788135593220339,
+    "precision_mis": 0.7884130982367759,
+    "recall_mis": 0.7747524752475248,
+    "f1_mis": 0.7815230961298377,
+    "precision_not": 0.7878787878787878,
+    "recall_not": 0.8009478672985783,
+    "f1_not": 0.7943595769682726,
+    "macro_f1": 0.7879413365490552,
+    "auc_roc": 0.862116395288818,
+    "avg_precision": 0.8518866903748966,
+    "tp": 313,
+    "fp": 84,
+    "tn": 338,
+    "fn": 91
+  },
+  "minutes": 0.8972884217898051
+}

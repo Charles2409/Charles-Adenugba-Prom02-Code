@@ -1,0 +1,2297 @@
+id,label,binary,half_true,subject,prob,model
+21750,1,1,False,facebook fact-checks;coronavirus,0.3363310396671295,fnn_roberta
+18173,0,1,False,facebook fact-checks,0.8807970285415649,fnn_roberta
+22673,1,1,False,facebook fact-checks;ukraine,0.40286189317703247,fnn_roberta
+9897,1,1,False,health care;taxes;punditfact,0.2332257479429245,fnn_roberta
+3855,3,0,True,regulation,0.09920809417963028,fnn_roberta
+2884,5,0,False,abortion,0.24375493824481964,fnn_roberta
+18102,1,1,False,history;facebook fact-checks,0.1064581349492073,fnn_roberta
+4693,1,1,False,elections;poverty,0.49566662311553955,fnn_roberta
+13366,3,0,True,families;health care;medicaid;public health,0.18195265531539917,fnn_roberta
+1601,5,0,False,candidate biography;elections;message machine 2010,0.2293679565191269,fnn_roberta
+22211,1,1,False,facebook fact-checks,0.8560919761657715,fnn_roberta
+415,5,0,False,ethics,0.7977932095527649,fnn_roberta
+16869,1,1,False,fires;facebook fact-checks,0.5461935997009277,fnn_roberta
+11813,1,1,False,nbc;economy,0.3403892517089844,fnn_roberta
+8925,5,0,False,sports;punditfact,0.4068619906902313,fnn_roberta
+3640,3,0,True,federal budget;health care;medicare,0.30853521823883057,fnn_roberta
+10851,0,1,False,taxes,0.3352080285549164,fnn_roberta
+18318,1,1,False,elections;wisconsin,0.517509937286377,fnn_roberta
+9307,4,0,False,candidate biography;crime;negative campaigning;public safety;guns,0.5675771236419678,fnn_roberta
+5636,4,0,False,economy;housing;message machine 2012,0.37552037835121155,fnn_roberta
+16813,1,1,False,facebook fact-checks;guns,0.5196431875228882,fnn_roberta
+21520,1,1,False,crime;facebook fact-checks,0.28885582089424133,fnn_roberta
+5803,0,1,False,patriotism,0.6724123954772949,fnn_roberta
+5298,2,1,False,education,0.24628400802612305,fnn_roberta
+22416,1,1,False,elections,0.8368547558784485,fnn_roberta
+10705,2,1,False,abortion;women,0.5114116072654724,fnn_roberta
+13697,0,1,False,history;terrorism,0.7346433997154236,fnn_roberta
+1679,1,1,False,immigration;candidate biography;elections;federal budget;health care;message machine 2010;poverty,0.7369215488433838,fnn_roberta
+16187,5,0,False,elections,0.20681394636631012,fnn_roberta
+4763,1,1,False,bankruptcy;economy;housing;government regulation;poverty;states,0.27997612953186035,fnn_roberta
+1038,3,0,True,health care,0.2854902446269989,fnn_roberta
+17641,1,1,False,facebook fact-checks;coronavirus,0.188323974609375,fnn_roberta
+6710,5,0,False,elections,0.1883612871170044,fnn_roberta
+4017,1,1,False,federal budget;history,0.24936726689338684,fnn_roberta
+8765,2,1,False,environment;natural disasters ;weather;punditfact,0.5040892958641052,fnn_roberta
+1633,5,0,False,environment;energy;oil spill,0.30998241901397705,fnn_roberta
+18798,1,1,False,corrections and updates;elections;facebook fact-checks;pennsylvania,0.9859904050827026,fnn_roberta
+9658,3,0,True,polls and public opinion;pundits;punditfact,0.7172966599464417,fnn_roberta
+12046,2,1,False,foreign policy;terrorism,0.5462540984153748,fnn_roberta
+2929,0,1,False,transportation,0.30351725220680237,fnn_roberta
+23353,1,1,False,immigration;border security,0.6218854188919067,fnn_roberta
+6617,3,0,True,china;debt;economy;federal budget;foreign policy;message machine 2012,0.2701837718486786,fnn_roberta
+590,3,0,True,iraq,0.5543498396873474,fnn_roberta
+2400,4,0,False,health care;medicare;message machine 2010,0.3008675277233124,fnn_roberta
+15484,2,1,False,nuclear;facebook fact-checks,0.8749880194664001,fnn_roberta
+14498,4,0,False,guns,0.4595005512237549,fnn_roberta
+23195,1,1,False,fake news;facebook fact-checks,0.3887920677661896,fnn_roberta
+13650,5,0,False,population;sexuality,0.7043126821517944,fnn_roberta
+3554,0,1,False,civil rights;lgbtq;marriage;polls and public opinion,0.7706374526023865,fnn_roberta
+1925,1,1,False,,0.42333880066871643,fnn_roberta
+15685,0,1,False,fake news;facebook fact-checks,0.47639697790145874,fnn_roberta
+9644,5,0,False,debates;economy;income;jobs;labor;workers,0.4312548041343689,fnn_roberta
+13767,3,0,True,economy,0.23548176884651184,fnn_roberta
+955,1,1,False,health care,0.5638583302497864,fnn_roberta
+22066,3,0,True,economy,0.22332412004470825,fnn_roberta
+17282,3,0,True,immigration;homeland security,0.5347946882247925,fnn_roberta
+2053,2,1,False,transportation,0.38931435346603394,fnn_roberta
+15843,1,1,False,immigration;facebook fact-checks,0.6396375894546509,fnn_roberta
+12245,3,0,True,immigration,0.6203341484069824,fnn_roberta
+18030,1,1,False,race and ethnicity;facebook fact-checks,0.779279887676239,fnn_roberta
+14558,3,0,True,candidate biography;taxes,0.3731617033481598,fnn_roberta
+12414,4,0,False,census;city government;population,0.5647587180137634,fnn_roberta
+480,5,0,False,foreign policy,0.3171420097351074,fnn_roberta
+5854,3,0,True,health care,0.23775286972522736,fnn_roberta
+13159,4,0,False,immigration;homeland security,0.4180434048175812,fnn_roberta
+22444,1,1,False,sports;facebook fact-checks;coronavirus,0.04507854953408241,fnn_roberta
+1868,1,1,False,candidate biography;history;foreign policy;states,0.46283721923828125,fnn_roberta
+4077,3,0,True,elections,0.466784805059433,fnn_roberta
+22820,3,0,True,nevada;florida;illinois;coronavirus;michigan,0.9605836272239685,fnn_roberta
+4408,3,0,True,state budget,0.24728238582611084,fnn_roberta
+5542,1,1,False,candidate biography,0.16827526688575745,fnn_roberta
+19452,1,1,False,congress;facebook fact-checks;coronavirus,0.1953253448009491,fnn_roberta
+15258,3,0,True,fake news;facebook fact-checks,0.7357840538024902,fnn_roberta
+1907,3,0,True,taxes,0.3319922387599945,fnn_roberta
+17170,3,0,True,facebook fact-checks,0.5432267785072327,fnn_roberta
+4459,2,1,False,city government;economy;transportation,0.2113354206085205,fnn_roberta
+12451,1,1,False,immigration,0.4988403618335724,fnn_roberta
+14729,4,0,False,health care;state budget;women,0.41377320885658264,fnn_roberta
+2819,1,1,False,public safety;pundits;technology;transportation,0.22746935486793518,fnn_roberta
+15958,4,0,False,children;health care;public health;women,0.32092103362083435,fnn_roberta
+11704,1,1,False,drugs;public health;veterans,0.698451578617096,fnn_roberta
+21430,1,1,False,facebook fact-checks;russia,0.9786514639854431,fnn_roberta
+7714,3,0,True,crime,0.25703591108322144,fnn_roberta
+14882,4,0,False,financial regulation;supreme court,0.47152742743492126,fnn_roberta
+15318,2,1,False,taxes,0.25830259919166565,fnn_roberta
+5780,2,1,False,campaign finance,0.48102718591690063,fnn_roberta
+13648,1,1,False,immigration;homeland security,0.5077508687973022,fnn_roberta
+12750,0,1,False,elections;fake news;punditfact,0.41935065388679504,fnn_roberta
+1307,4,0,False,abortion,0.3371626138687134,fnn_roberta
+15886,4,0,False,education,0.3274262845516205,fnn_roberta
+13198,0,1,False,fake news,0.6483306884765625,fnn_roberta
+18141,1,1,False,facebook fact-checks,0.6366355419158936,fnn_roberta
+3633,5,0,False,voting record,0.4131811261177063,fnn_roberta
+4015,1,1,False,deficit;federal budget,0.47377896308898926,fnn_roberta
+10936,5,0,False,taxes,0.22856517136096954,fnn_roberta
+16538,0,1,False,alcohol;candidate biography;facebook fact-checks,0.7523766160011292,fnn_roberta
+2637,1,1,False,transportation,0.7778488397598267,fnn_roberta
+17110,0,1,False,criminal justice;crime,0.36439579725265503,fnn_roberta
+21389,1,1,False,environment;energy;facebook fact-checks,0.18993394076824188,fnn_roberta
+14229,2,1,False,city government;corporations;economy;crime,0.2768004834651947,fnn_roberta
+7293,2,1,False,criminal justice;crime;government regulation;regulation;guns,0.4451676905155182,fnn_roberta
+21010,1,1,False,facebook fact-checks,0.5791029334068298,fnn_roberta
+21826,1,1,False,facebook fact-checks,0.9477207660675049,fnn_roberta
+7328,3,0,True,education;state budget,0.28181928396224976,fnn_roberta
+13203,1,1,False,global news service;fake news;race and ethnicity;workers,0.6756041049957275,fnn_roberta
+10689,5,0,False,abortion;health care;state budget;women,0.244723841547966,fnn_roberta
+779,1,1,False,elections,0.3510746657848358,fnn_roberta
+20727,1,1,False,facebook fact-checks,0.69012850522995,fnn_roberta
+13622,1,1,False,elections;fake news;punditfact,0.8247444033622742,fnn_roberta
+18041,1,1,False,civil rights;facebook fact-checks,0.9238331317901611,fnn_roberta
+2867,1,1,False,county budget;health care,0.45241495966911316,fnn_roberta
+17636,1,1,False,coronavirus,0.9652831554412842,fnn_roberta
+7885,2,1,False,economy;health care;jobs,0.46976351737976074,fnn_roberta
+14420,2,1,False,immigration;social security,0.4222067892551422,fnn_roberta
+8536,5,0,False,economy;families,0.4419138431549072,fnn_roberta
+14840,1,1,False,elections,0.9417077898979187,fnn_roberta
+1991,1,1,False,voting record,0.3238477110862732,fnn_roberta
+17723,2,1,False,small business,0.3001234531402588,fnn_roberta
+2981,1,1,False,education;federal budget;regulation;science;technology,0.4657519459724426,fnn_roberta
+2528,1,1,False,economy;jobs;message machine 2010;taxes,0.2731561064720154,fnn_roberta
+13639,2,1,False,economy,0.3306940495967865,fnn_roberta
+20343,1,1,False,health care;public health;coronavirus,0.37424740195274353,fnn_roberta
+23019,1,1,False,fake news,0.9873628616333008,fnn_roberta
+19357,1,1,False,corrections and updates;facebook fact-checks,0.730217695236206,fnn_roberta
+11870,2,1,False,corrections and updates;elections;legal issues,0.8553081154823303,fnn_roberta
+12853,2,1,False,immigration;education,0.8624675869941711,fnn_roberta
+6958,4,0,False,poverty;workers,0.4188157618045807,fnn_roberta
+2811,5,0,False,federal budget;health care;foreign policy,0.1549185961484909,fnn_roberta
+22476,1,1,False,afghanistan;iraq;foreign policy,0.30046969652175903,fnn_roberta
+7598,1,1,False,criminal justice;crime;race and ethnicity,0.7085151672363281,fnn_roberta
+12938,4,0,False,polls and public opinion,0.44836586713790894,fnn_roberta
+4630,5,0,False,economy,0.09388549625873566,fnn_roberta
+12796,0,1,False,immigration;fake news;punditfact,0.8501578569412231,fnn_roberta
+4084,0,1,False,jobs;workers,0.17245040833950043,fnn_roberta
+712,4,0,False,federal budget,0.4073334336280823,fnn_roberta
+7955,1,1,False,abortion,0.36545664072036743,fnn_roberta
+14287,0,1,False,elections;punditfact,0.9374975562095642,fnn_roberta
+7273,3,0,True,state budget,0.3241017162799835,fnn_roberta
+722,4,0,False,foreign policy,0.8418906927108765,fnn_roberta
+21176,0,1,False,abortion,0.05880357325077057,fnn_roberta
+19221,3,0,True,public health;facebook fact-checks;coronavirus,0.6601312756538391,fnn_roberta
+5093,5,0,False,immigration,0.23497669398784637,fnn_roberta
+12532,5,0,False,candidate biography;elections;negative campaigning,0.5809465050697327,fnn_roberta
+20182,1,1,False,afghanistan;facebook fact-checks,0.609698474407196,fnn_roberta
+15710,0,1,False,history;race and ethnicity;facebook fact-checks,0.5395291447639465,fnn_roberta
+1612,3,0,True,immigration,0.4963989853858948,fnn_roberta
+22826,0,1,False,facebook fact-checks,0.961713969707489,fnn_roberta
+380,1,1,False,religion,0.3258422613143921,fnn_roberta
+11410,5,0,False,economy;wealth,0.49896240234375,fnn_roberta
+16545,0,1,False,fake news;history;facebook fact-checks,0.7849379181861877,fnn_roberta
+22229,4,0,False,federal budget;medicare;social security;ad watch,0.3048866391181946,fnn_roberta
+17758,4,0,False,public health;coronavirus,0.05113009363412857,fnn_roberta
+593,5,0,False,federal budget,0.48358744382858276,fnn_roberta
+6455,1,1,False,campaign finance,0.5548925995826721,fnn_roberta
+8215,3,0,True,elections;women,0.5319388508796692,fnn_roberta
+13552,0,1,False,fake news;punditfact,0.9201462268829346,fnn_roberta
+4354,2,1,False,education;state budget,0.30472660064697266,fnn_roberta
+20544,5,0,False,infrastructure;technology,0.25074076652526855,fnn_roberta
+726,3,0,True,taxes,0.4469171166419983,fnn_roberta
+3800,3,0,True,candidate biography,0.14934518933296204,fnn_roberta
+6231,1,1,False,candidate biography;workers,0.41851866245269775,fnn_roberta
+14336,1,1,False,economy;guns,0.19792848825454712,fnn_roberta
+6377,3,0,True,federal budget,0.21153897047042847,fnn_roberta
+1998,3,0,True,message machine 2010;oil spill,0.6778972744941711,fnn_roberta
+8879,3,0,True,education,0.31939995288848877,fnn_roberta
+1301,2,1,False,corporations;elections;legal issues;supreme court,0.6158390045166016,fnn_roberta
+18953,0,1,False,facebook fact-checks,0.7668615579605103,fnn_roberta
+19160,2,1,False,immigration,0.5563393235206604,fnn_roberta
+19015,1,1,False,coronavirus,0.3122979402542114,fnn_roberta
+9553,1,1,False,elections;history,0.21311093866825104,fnn_roberta
+4097,3,0,True,polls and public opinion,0.2847437858581543,fnn_roberta
+13549,0,1,False,fake news;punditfact,0.2769837975502014,fnn_roberta
+6121,1,1,False,health care,0.34756478667259216,fnn_roberta
+23039,1,1,False,facebook fact-checks,0.9598374962806702,fnn_roberta
+7171,4,0,False,congress;federal budget;health care;taxes,0.13189834356307983,fnn_roberta
+2163,4,0,False,candidate biography;ethics;message machine 2010;state budget;taxes,0.26422783732414246,fnn_roberta
+13884,1,1,False,debt,0.49346959590911865,fnn_roberta
+2169,2,1,False,elections;pundits,0.6588566303253174,fnn_roberta
+10475,4,0,False,elections;transparency;punditfact,0.638074517250061,fnn_roberta
+9510,1,1,False,jobs,0.2604482173919678,fnn_roberta
+15278,0,1,False,immigration;elections;medicare;taxes,0.2445588856935501,fnn_roberta
+7691,4,0,False,environment;climate change;science,0.34540194272994995,fnn_roberta
+21226,1,1,False,children;public health;facebook fact-checks,0.3508104979991913,fnn_roberta
+22121,1,1,False,military;facebook fact-checks;ukraine;russia;politifact en español,0.8681575655937195,fnn_roberta
+8251,4,0,False,census;economy;housing;population,0.40157046914100647,fnn_roberta
+7130,1,1,False,economy,0.4212541878223419,fnn_roberta
+7755,2,1,False,health care,0.7064056396484375,fnn_roberta
+19729,1,1,False,israel;facebook fact-checks,0.3018377125263214,fnn_roberta
+18539,1,1,False,public health;facebook fact-checks;coronavirus,0.6456088423728943,fnn_roberta
+17764,1,1,False,candidate biography;race and ethnicity,0.2313210666179657,fnn_roberta
+22141,4,0,False,economy,0.041326649487018585,fnn_roberta
+15152,3,0,True,candidate biography;legal issues;women;workers,0.6042237877845764,fnn_roberta
+19874,1,1,False,government regulation;public health;facebook fact-checks;coronavirus,0.3167192041873932,fnn_roberta
+17490,4,0,False,facebook fact-checks;coronavirus,0.7546439170837402,fnn_roberta
+20307,2,1,False,public health;facebook fact-checks;coronavirus,0.28024688363075256,fnn_roberta
+15289,3,0,True,party support,0.5636782050132751,fnn_roberta
+19361,2,1,False,race and ethnicity,0.37189194560050964,fnn_roberta
+3650,4,0,False,natural disasters ,0.19999070465564728,fnn_roberta
+7549,1,1,False,elections,0.371963232755661,fnn_roberta
+21236,3,0,True,health care;public health,0.30321577191352844,fnn_roberta
+1464,0,1,False,health care;women,0.6163586974143982,fnn_roberta
+20476,0,1,False,immigration;border security,0.35815659165382385,fnn_roberta
+23069,1,1,False,facebook fact-checks,0.9738940596580505,fnn_roberta
+4221,3,0,True,jobs,0.19208428263664246,fnn_roberta
+21473,1,1,False,public health;facebook fact-checks,0.6226314902305603,fnn_roberta
+2791,3,0,True,campaign finance;elections,0.2162700593471527,fnn_roberta
+11924,3,0,True,jobs;trade,0.21889886260032654,fnn_roberta
+1682,4,0,False,campaign finance;candidate biography;elections;message machine 2010,0.3006172180175781,fnn_roberta
+5439,2,1,False,water;taxes,0.2613191604614258,fnn_roberta
+5555,2,1,False,city budget;city government;message machine 2012;taxes,0.2186276763677597,fnn_roberta
+11074,1,1,False,transportation,0.3347797095775604,fnn_roberta
+11817,4,0,False,state budget,0.3826892077922821,fnn_roberta
+11761,3,0,True,immigration;congress;criminal justice;crime;public safety,0.2862004041671753,fnn_roberta
+10852,4,0,False,criminal justice;crime;guns,0.6277230381965637,fnn_roberta
+18910,4,0,False,elections,0.422087699174881,fnn_roberta
+3453,1,1,False,abortion;deficit;federal budget,0.6122806668281555,fnn_roberta
+17530,3,0,True,public health;coronavirus,0.3482571244239807,fnn_roberta
+19787,1,1,False,public health;coronavirus,0.5333974361419678,fnn_roberta
+10449,0,1,False,education;state budget;taxes,0.5615754723548889,fnn_roberta
+18741,2,1,False,elections;pennsylvania,0.5878839492797852,fnn_roberta
+13541,2,1,False,criminal justice;crime;the 2018 california governor's race,0.653762698173523,fnn_roberta
+17854,0,1,False,race and ethnicity;facebook fact-checks,0.6663203239440918,fnn_roberta
+18014,1,1,False,public health;facebook fact-checks;coronavirus,0.42286208271980286,fnn_roberta
+4551,4,0,False,abortion;legal issues,0.43494123220443726,fnn_roberta
+7016,4,0,False,state budget;taxes,0.37777018547058105,fnn_roberta
+963,1,1,False,pundits;transportation,0.04086485132575035,fnn_roberta
+127,0,1,False,religion,0.5198259949684143,fnn_roberta
+13951,0,1,False,fake news;punditfact,0.7436802983283997,fnn_roberta
+7224,2,1,False,corrections and updates;guns,0.6782070994377136,fnn_roberta
+10587,2,1,False,abortion;families;federal budget;state budget,0.6791520714759827,fnn_roberta
+20124,1,1,False,facebook fact-checks,0.7361043095588684,fnn_roberta
+15337,1,1,False,negative campaigning,0.8139788508415222,fnn_roberta
+17152,1,1,False,public health;facebook fact-checks;coronavirus,0.49365267157554626,fnn_roberta
+3811,2,1,False,deficit;federal budget;new hampshire 2012,0.309356153011322,fnn_roberta
+17785,2,1,False,facebook fact-checks,0.9460012316703796,fnn_roberta
+8599,3,0,True,federal budget;infrastructure;transportation;weather,0.1891089230775833,fnn_roberta
+1874,3,0,True,education,0.35376298427581787,fnn_roberta
+6053,2,1,False,candidate biography;guns,0.2897420823574066,fnn_roberta
+2321,3,0,True,economy;federal budget;message machine 2010;stimulus;voting record;taxes,0.30985188484191895,fnn_roberta
+4373,2,1,False,jobs;labor;unions,0.25782346725463867,fnn_roberta
+6236,5,0,False,economy;jobs;science;workers,0.4021572768688202,fnn_roberta
+11440,1,1,False,supreme court;punditfact;guns,0.6856732964515686,fnn_roberta
+7368,1,1,False,debt;health care;taxes,0.44492650032043457,fnn_roberta
+9128,4,0,False,health care,0.2580965459346771,fnn_roberta
+9122,0,1,False,immigration;criminal justice;crime,0.8049047589302063,fnn_roberta
+3623,0,1,False,baseball,0.1556551605463028,fnn_roberta
+2784,1,1,False,corporations;taxes,0.4695202708244324,fnn_roberta
+19618,1,1,False,criminal justice,0.5656586289405823,fnn_roberta
+5251,1,1,False,families;crime;women,0.5065304040908813,fnn_roberta
+17526,3,0,True,ethics;medicare;public health;facebook fact-checks;coronavirus,0.6611575484275818,fnn_roberta
+2441,1,1,False,message machine 2010;taxes,0.22883974015712738,fnn_roberta
+5034,5,0,False,education;tourism,0.3849699795246124,fnn_roberta
+6742,2,1,False,income;labor;workers,0.36086902022361755,fnn_roberta
+10270,3,0,True,criminal justice;economy;jobs;race and ethnicity,0.43782350420951843,fnn_roberta
+21578,3,0,True,immigration,0.5265862345695496,fnn_roberta
+10109,4,0,False,candidate biography;punditfact,0.12498525530099869,fnn_roberta
+9605,1,1,False,education,0.36534345149993896,fnn_roberta
+8825,4,0,False,education,0.5242120027542114,fnn_roberta
+8519,0,1,False,corporations;economy;jobs,0.06578465551137924,fnn_roberta
+5769,1,1,False,economy;jobs,0.25494927167892456,fnn_roberta
+6853,4,0,False,elections,0.2567271590232849,fnn_roberta
+18578,2,1,False,children;ethics,0.7248215675354004,fnn_roberta
+437,5,0,False,economy,0.3054642081260681,fnn_roberta
+4851,4,0,False,economy;taxes,0.3769957721233368,fnn_roberta
+11158,1,1,False,abortion,0.6272451281547546,fnn_roberta
+20017,2,1,False,public health;facebook fact-checks;coronavirus,0.2944685220718384,fnn_roberta
+17106,0,1,False,animals,0.28953489661216736,fnn_roberta
+10415,0,1,False,immigration;candidate biography;history;punditfact,0.29084867238998413,fnn_roberta
+4822,5,0,False,pensions,0.17078442871570587,fnn_roberta
+4202,0,1,False,candidate biography,0.5403175950050354,fnn_roberta
+15994,1,1,False,health care;history;facebook fact-checks,0.12113884836435318,fnn_roberta
+7899,4,0,False,history;foreign policy;pundits,0.3693719506263733,fnn_roberta
+16101,5,0,False,legal issues,0.3435894846916199,fnn_roberta
+13498,3,0,True,elections;history;foreign policy,0.8579466938972473,fnn_roberta
+21283,1,1,False,china;ad watch,0.22176124155521393,fnn_roberta
+15295,1,1,False,immigration;fake news;facebook fact-checks,0.2612646520137787,fnn_roberta
+10195,2,1,False,health care;state budget;voting record,0.06699522584676743,fnn_roberta
+297,3,0,True,history,0.26837781071662903,fnn_roberta
+23031,4,0,False,education;state budget,0.015936993062496185,fnn_roberta
+18637,3,0,True,ethics;crime;military,0.5953161120414734,fnn_roberta
+10228,1,1,False,campaign finance;economy,0.4445647895336151,fnn_roberta
+11318,1,1,False,county budget,0.3913477957248688,fnn_roberta
+17619,2,1,False,corrections and updates;government regulation;religion;facebook fact-checks;coronavirus,0.26217272877693176,fnn_roberta
+19642,1,1,False,immigration;drugs;facebook fact-checks,0.5837966799736023,fnn_roberta
+2779,3,0,True,immigration;education;families;military,0.27349555492401123,fnn_roberta
+10486,3,0,True,animals;corrections and updates;elections,0.2032364159822464,fnn_roberta
+16749,0,1,False,fake news,0.7659874558448792,fnn_roberta
+3019,5,0,False,education;state budget,0.20637375116348267,fnn_roberta
+2550,1,1,False,candidate biography;message machine 2010,0.11441799253225327,fnn_roberta
+7604,5,0,False,deficit,0.24646534025669098,fnn_roberta
+17299,1,1,False,health care;public health;coronavirus,0.5417118668556213,fnn_roberta
+10148,2,1,False,congress;voting record,0.21276314556598663,fnn_roberta
+19782,3,0,True,elections,0.5397717356681824,fnn_roberta
+16078,1,1,False,congress;fake news;space;facebook fact-checks,0.3772681653499603,fnn_roberta
+11821,4,0,False,supreme court,0.5932558178901672,fnn_roberta
+17520,1,1,False,facebook fact-checks;coronavirus,0.9244834184646606,fnn_roberta
+8388,1,1,False,elections;punditfact,0.29948920011520386,fnn_roberta
+19945,0,1,False,elections;legal issues;party support;wisconsin,0.5406813025474548,fnn_roberta
+15944,0,1,False,fake news;religion;facebook fact-checks,0.8243559002876282,fnn_roberta
+23160,1,1,False,lgbtq,0.6594051122665405,fnn_roberta
+21702,0,1,False,criminal justice;facebook fact-checks,0.21541261672973633,fnn_roberta
+21230,1,1,False,immigration;ohio;elections,0.42161136865615845,fnn_roberta
+8711,1,1,False,health care;punditfact,0.6927978992462158,fnn_roberta
+8078,2,1,False,elections,0.7860896587371826,fnn_roberta
+20462,0,1,False,criminal justice;fake news,0.556037962436676,fnn_roberta
+6131,4,0,False,environment;economy;energy,0.35767966508865356,fnn_roberta
+21762,2,1,False,abortion;health care;women;arizona,0.41513592004776,fnn_roberta
+2362,5,0,False,bipartisanship;elections;lgbtq,0.5415300726890564,fnn_roberta
+16123,1,1,False,fake news;facebook fact-checks,0.09803613275289536,fnn_roberta
+5134,2,1,False,stimulus,0.45078244805336,fnn_roberta
+14717,4,0,False,candidate biography,0.3147214949131012,fnn_roberta
+6697,2,1,False,federal budget;health care;state budget,0.2173582911491394,fnn_roberta
+15952,2,1,False,taxes,0.4618054926395416,fnn_roberta
+7881,3,0,True,economy;federal budget;taxes,0.21571192145347595,fnn_roberta
+20646,1,1,False,corrections and updates;science;facebook fact-checks;coronavirus,0.5189118981361389,fnn_roberta
+22712,1,1,False,facebook fact-checks,0.43644189834594727,fnn_roberta
+19088,1,1,False,elections;facebook fact-checks,0.9078446626663208,fnn_roberta
+21295,1,1,False,foreign policy;facebook fact-checks;ukraine;russia,0.507567822933197,fnn_roberta
+10799,4,0,False,punditfact;guns,0.5996609330177307,fnn_roberta
+11201,1,1,False,health care,0.4582880735397339,fnn_roberta
+13491,0,1,False,elections;negative campaigning,0.5940803289413452,fnn_roberta
+8813,1,1,False,environment;climate change;corrections and updates;energy;science,0.618967592716217,fnn_roberta
+21486,4,0,False,congress;guns;texas,0.5511509776115417,fnn_roberta
+2959,4,0,False,candidate biography;state budget;taxes,0.9756466746330261,fnn_roberta
+9787,3,0,True,children;drugs;education;crime;polls and public opinion;public health;pundits;marijuana,0.5517548322677612,fnn_roberta
+13949,2,1,False,immigration;terrorism,0.16803622245788574,fnn_roberta
+6996,3,0,True,children;federal budget;health care;public health,0.4540484845638275,fnn_roberta
+16681,1,1,False,pop culture;facebook fact-checks,0.8610715270042419,fnn_roberta
+13014,1,1,False,global news service;agriculture;climate change;food,0.34324541687965393,fnn_roberta
+6636,3,0,True,corporations;jobs;message machine 2012;workers,0.2438618242740631,fnn_roberta
+8400,5,0,False,legal issues,0.58521968126297,fnn_roberta
+3790,5,0,False,housing;tourism;trade,0.5050047039985657,fnn_roberta
+18559,1,1,False,elections;pop culture;facebook fact-checks,0.5357664823532104,fnn_roberta
+655,4,0,False,environment,0.5318781137466431,fnn_roberta
+19055,1,1,False,elections;facebook fact-checks,0.8060523867607117,fnn_roberta
+22792,3,0,True,elections;legal issues;supreme court,0.5328505635261536,fnn_roberta
+45,5,0,False,,0.25968483090400696,fnn_roberta
+17667,1,1,False,government regulation;public health;privacy issues;facebook fact-checks;coronavirus,0.4093388617038727,fnn_roberta
+2724,5,0,False,foreign policy;military;this week - abc news,0.39793840050697327,fnn_roberta
+10300,5,0,False,state budget,0.21430066227912903,fnn_roberta
+9796,5,0,False,states;taxes,0.22559785842895508,fnn_roberta
+18628,1,1,False,public health;coronavirus,0.5990160703659058,fnn_roberta
+16369,2,1,False,history,0.953880250453949,fnn_roberta
+36,5,0,False,taxes,0.2819860577583313,fnn_roberta
+1683,1,1,False,candidate biography;elections;financial regulation;message machine 2010,0.17248523235321045,fnn_roberta
+11972,2,1,False,education,0.32641902565956116,fnn_roberta
+10016,4,0,False,education;technology;women,0.6041216254234314,fnn_roberta
+18409,0,1,False,candidate biography,0.7009075880050659,fnn_roberta
+14347,2,1,False,foreign policy;trade;punditfact,0.5986642241477966,fnn_roberta
+10452,2,1,False,immigration;crime,0.760205864906311,fnn_roberta
+10192,2,1,False,health care;medicaid;state budget,0.47718870639801025,fnn_roberta
+11949,2,1,False,trade,0.13689659535884857,fnn_roberta
+4491,1,1,False,,0.21996520459651947,fnn_roberta
+17081,4,0,False,federal budget;income,0.5705706477165222,fnn_roberta
+17319,0,1,False,fake news,0.8018970489501953,fnn_roberta
+19494,5,0,False,children;education;coronavirus,0.6245225667953491,fnn_roberta
+17807,1,1,False,crime;terrorism;facebook fact-checks,0.5541688799858093,fnn_roberta
+11094,2,1,False,campaign finance;legal issues,0.28826063871383667,fnn_roberta
+14358,5,0,False,economy;small business;states,0.3358680009841919,fnn_roberta
+5174,1,1,False,jobs;legal issues;women,0.42745646834373474,fnn_roberta
+258,5,0,False,,0.21988144516944885,fnn_roberta
+7862,4,0,False,immigration,0.5467381477355957,fnn_roberta
+18155,1,1,False,public health;coronavirus,0.6065567135810852,fnn_roberta
+21251,0,1,False,supreme court;facebook fact-checks,0.9213575720787048,fnn_roberta
+2491,3,0,True,message machine 2010;negative campaigning,0.2447633147239685,fnn_roberta
+20342,3,0,True,energy;trade,0.32033607363700867,fnn_roberta
+4546,2,1,False,taxes,0.30702030658721924,fnn_roberta
+10869,4,0,False,abortion;candidate biography;punditfact,0.41483959555625916,fnn_roberta
+21976,2,1,False,energy;gas prices;arizona,0.22082513570785522,fnn_roberta
+18405,1,1,False,race and ethnicity;facebook fact-checks;punditfact,0.21204330027103424,fnn_roberta
+7393,0,1,False,health care;religion,0.454714298248291,fnn_roberta
+22568,1,1,False,health care;facebook fact-checks,0.1625128984451294,fnn_roberta
+4652,4,0,False,jobs,0.25237685441970825,fnn_roberta
+9429,3,0,True,housing;income;message machine 2014;poverty;taxes,0.23104986548423767,fnn_roberta
+2450,4,0,False,legal issues;message machine 2010;public safety,0.33180275559425354,fnn_roberta
+2822,5,0,False,state budget;transportation,0.6939625144004822,fnn_roberta
+6028,2,1,False,transportation,0.1606277972459793,fnn_roberta
+15468,2,1,False,elections,0.3585776388645172,fnn_roberta
+6213,1,1,False,candidate biography;elections,0.5463145971298218,fnn_roberta
+20443,0,1,False,facebook fact-checks,0.28651848435401917,fnn_roberta
+5915,5,0,False,economy;jobs,0.3094213604927063,fnn_roberta
+16149,1,1,False,crime;guns,0.5460120439529419,fnn_roberta
+22913,0,1,False,congress;facebook fact-checks,0.610859751701355,fnn_roberta
+18078,1,1,False,criminal justice;foreign policy;facebook fact-checks,0.8258707523345947,fnn_roberta
+2379,5,0,False,county budget,0.2537685036659241,fnn_roberta
+9017,3,0,True,environment;bipartisanship;congress;federal budget;homeland security;infrastructure;public safety;voting record;weather,0.23618026077747345,fnn_roberta
+7323,4,0,False,federal budget;poverty;states;welfare,0.20775166153907776,fnn_roberta
+15110,0,1,False,supreme court;facebook fact-checks,0.9771755933761597,fnn_roberta
+10562,3,0,True,health care,0.6057479977607727,fnn_roberta
+1141,1,1,False,baseball;health care,0.6733527779579163,fnn_roberta
+18209,5,0,False,elections,0.41667795181274414,fnn_roberta
+22891,0,1,False,pop culture;facebook fact-checks,0.7725306749343872,fnn_roberta
+6717,4,0,False,poverty,0.36513829231262207,fnn_roberta
+10143,2,1,False,financial regulation;guns,0.4169747233390808,fnn_roberta
+8356,1,1,False,economy;federal budget;jobs;stimulus,0.22614210844039917,fnn_roberta
+1047,3,0,True,health care,0.555194079875946,fnn_roberta
+16481,2,1,False,public service;facebook fact-checks,0.34224170446395874,fnn_roberta
+9062,1,1,False,economy;jobs,0.12797923386096954,fnn_roberta
+23040,1,1,False,facebook fact-checks,0.41448405385017395,fnn_roberta
+22065,3,0,True,elections,0.7451666593551636,fnn_roberta
+10571,1,1,False,abortion;punditfact,0.7008436322212219,fnn_roberta
+1924,1,1,False,elections,0.5240902304649353,fnn_roberta
+12105,3,0,True,immigration,0.6027925610542297,fnn_roberta
+12386,5,0,False,criminal justice;history;crime,0.6296180486679077,fnn_roberta
+8484,1,1,False,federal budget;health care;medicaid;state budget,0.41685599088668823,fnn_roberta
+10835,2,1,False,education;state budget,0.2523610293865204,fnn_roberta
+3106,3,0,True,public health;public safety,0.2258218377828598,fnn_roberta
+15733,4,0,False,state budget,0.2590809762477875,fnn_roberta
+14666,2,1,False,taxes,0.05382450297474861,fnn_roberta
+18153,1,1,False,facebook fact-checks,0.9114558696746826,fnn_roberta
+21557,1,1,False,public health;facebook fact-checks,0.49517837166786194,fnn_roberta
+14511,1,1,False,crime,0.45350387692451477,fnn_roberta
+17198,0,1,False,facebook fact-checks;coronavirus,0.796173632144928,fnn_roberta
+9277,3,0,True,marijuana,0.4308955669403076,fnn_roberta
+4174,3,0,True,animals,0.7539198994636536,fnn_roberta
+19146,0,1,False,elections;pundits;punditfact,0.4968872368335724,fnn_roberta
+15141,4,0,False,guns,0.34119823575019836,fnn_roberta
+8320,1,1,False,taxes,0.2841350734233856,fnn_roberta
+14723,0,1,False,fake news;punditfact,0.9963071346282959,fnn_roberta
+14383,1,1,False,congress,0.28233838081359863,fnn_roberta
+13580,5,0,False,health care;medicare,0.4504198133945465,fnn_roberta
+19340,4,0,False,federal budget;facebook fact-checks;coronavirus,0.06281795352697372,fnn_roberta
+17592,1,1,False,china;elections;coronavirus,0.42715775966644287,fnn_roberta
+3597,0,1,False,deficit;federal budget;history,0.2091464400291443,fnn_roberta
+1330,3,0,True,federal budget;health care,0.17816808819770813,fnn_roberta
+11809,2,1,False,voting record,0.29038938879966736,fnn_roberta
+12701,3,0,True,immigration,0.8966140151023865,fnn_roberta
+11531,4,0,False,elections,0.3652302920818329,fnn_roberta
+2225,2,1,False,federal budget;message machine 2010;transportation,0.31236180663108826,fnn_roberta
+16623,3,0,True,economy,0.23178806900978088,fnn_roberta
+15873,0,1,False,education;fake news;religion;facebook fact-checks,0.7315982580184937,fnn_roberta
+11749,2,1,False,global news service;agriculture;children;public health;trade,0.23270224034786224,fnn_roberta
+5701,1,1,False,health care;lgbtq;sexuality,0.42316004633903503,fnn_roberta
+14850,0,1,False,campaign finance;fake news;punditfact,0.8618291616439819,fnn_roberta
+9730,0,1,False,criminal justice,0.7502784132957458,fnn_roberta
+10950,4,0,False,workers,0.5546513795852661,fnn_roberta
+8888,1,1,False,environment;climate change;economy;jobs;government regulation;regulation,0.27975931763648987,fnn_roberta
+5161,5,0,False,homeland security,0.4674533009529114,fnn_roberta
+12119,4,0,False,foreign policy;nuclear,0.7423283457756042,fnn_roberta
+19406,4,0,False,immigration;pundits;punditfact,0.5313310027122498,fnn_roberta
+15850,1,1,False,environment;facebook fact-checks,0.45223352313041687,fnn_roberta
+19561,2,1,False,guns,0.4184592664241791,fnn_roberta
+3491,4,0,False,gambling,0.8059760332107544,fnn_roberta
+11297,5,0,False,bipartisanship;congress;history;legal issues;supreme court,0.46447646617889404,fnn_roberta
+10220,2,1,False,criminal justice;crime;guns,0.4608347713947296,fnn_roberta
+12550,2,1,False,campaign finance;ethics;foreign policy,0.7586447596549988,fnn_roberta
+8177,0,1,False,education;islam,0.14620910584926605,fnn_roberta
+9443,4,0,False,iraq;military;religion;terrorism;punditfact,0.523603081703186,fnn_roberta
+957,5,0,False,immigration;elections;pundits,0.5649987459182739,fnn_roberta
+15541,4,0,False,agriculture;economy;trade,0.4562280774116516,fnn_roberta
+13063,1,1,False,education;race and ethnicity;urban,0.252787321805954,fnn_roberta
+14203,0,1,False,immigration;corrections and updates;states,0.8485961556434631,fnn_roberta
+20158,0,1,False,afghanistan;immigration;human rights;foreign policy;military;pundits;punditfact,0.7031419277191162,fnn_roberta
+4979,5,0,False,county government;jobs;state budget,0.2683957815170288,fnn_roberta
+10165,4,0,False,lgbtq;marriage,0.7135813236236572,fnn_roberta
+2838,3,0,True,federal budget;state budget,0.35142236948013306,fnn_roberta
+11005,5,0,False,foreign policy;terrorism,0.7442266941070557,fnn_roberta
+11745,0,1,False,elections,0.49218812584877014,fnn_roberta
+22316,0,1,False,elections;facebook fact-checks,0.5986055731773376,fnn_roberta
+19695,0,1,False,elections;facebook fact-checks,0.7506442070007324,fnn_roberta
+9506,1,1,False,environment;climate change;energy;message machine 2014,0.6521998643875122,fnn_roberta
+21263,0,1,False,crime;facebook fact-checks;new york;guns,0.7983047366142273,fnn_roberta
+4159,2,1,False,alcohol;government regulation,0.21200762689113617,fnn_roberta
+12200,2,1,False,abortion,0.6468088626861572,fnn_roberta
+6584,5,0,False,economy;gambling;state budget,0.15207158029079437,fnn_roberta
+8845,3,0,True,taxes,0.05313246324658394,fnn_roberta
+7227,0,1,False,taxes,0.22454394400119781,fnn_roberta
+20,3,0,True,abortion,0.6757646203041077,fnn_roberta
+8414,3,0,True,health care;medicaid;poverty,0.5695533752441406,fnn_roberta
+10048,4,0,False,legal issues;foreign policy,0.6217706203460693,fnn_roberta
+9806,1,1,False,pundits;punditfact,0.5560229420661926,fnn_roberta
+21075,1,1,False,facebook fact-checks,0.7807461023330688,fnn_roberta
+12039,4,0,False,candidate biography;debt;deficit;economy;history;state budget;states,0.3193137049674988,fnn_roberta
+21831,2,1,False,congress;taxes;facebook fact-checks,0.3631950318813324,fnn_roberta
+11541,5,0,False,civil rights;elections;crime;government regulation,0.7964903712272644,fnn_roberta
+14068,2,1,False,fake news;foreign policy;punditfact,0.8778437376022339,fnn_roberta
+20559,1,1,False,facebook fact-checks,0.2539130449295044,fnn_roberta
+12819,0,1,False,fake news;foreign policy;race and ethnicity;punditfact,0.6854758858680725,fnn_roberta
+14171,2,1,False,foreign policy,0.5197041630744934,fnn_roberta
+8384,1,1,False,health care;privacy issues;guns,0.8096525073051453,fnn_roberta
+3393,3,0,True,education,0.18895922601222992,fnn_roberta
+14056,1,1,False,crime,0.4975586235523224,fnn_roberta
+19235,1,1,False,education;facebook fact-checks,0.8598991632461548,fnn_roberta
+17230,1,1,False,debt;education;taxes;facebook fact-checks,0.2358555793762207,fnn_roberta
+301,4,0,False,,0.2680184245109558,fnn_roberta
+13824,4,0,False,taxes,0.16398024559020996,fnn_roberta
+5670,4,0,False,economy,0.35058116912841797,fnn_roberta
+20046,2,1,False,public health;facebook fact-checks;coronavirus,0.8108536005020142,fnn_roberta
+9925,5,0,False,health care;public health;punditfact,0.38002529740333557,fnn_roberta
+16702,1,1,False,immigration;homeland security,0.6525182127952576,fnn_roberta
+22698,2,1,False,transportation;facebook fact-checks,0.5078728795051575,fnn_roberta
+6175,1,1,False,education;state budget,0.46034952998161316,fnn_roberta
+8182,5,0,False,elections,0.43266257643699646,fnn_roberta
+3547,2,1,False,labor;state budget,0.6040486097335815,fnn_roberta
+14102,3,0,True,transportation,0.1490972340106964,fnn_roberta
+13714,2,1,False,corrections and updates;ethics;families;federal budget;taxes;punditfact,0.9066531658172607,fnn_roberta
+16109,4,0,False,elections;impeachment;crime,0.9088204503059387,fnn_roberta
+21601,1,1,False,energy,0.42482951283454895,fnn_roberta
+15887,0,1,False,candidate biography;facebook fact-checks,0.808672308921814,fnn_roberta
+7765,5,0,False,crime;guns,0.3706951439380646,fnn_roberta
+17426,1,1,False,facebook fact-checks;coronavirus,0.42907053232192993,fnn_roberta
+9726,4,0,False,state budget;taxes,0.3127552568912506,fnn_roberta
+19105,1,1,False,elections;facebook fact-checks,0.3872847259044647,fnn_roberta
+11289,2,1,False,candidate biography;criminal justice;crime,0.22811351716518402,fnn_roberta
+3516,5,0,False,medicare;social security,0.30483493208885193,fnn_roberta
+12722,2,1,False,candidate biography,0.8374539017677307,fnn_roberta
+3709,1,1,False,federal budget;medicare,0.12501195073127747,fnn_roberta
+21749,1,1,False,public health;facebook fact-checks;coronavirus,0.27690282464027405,fnn_roberta
+9747,2,1,False,crime;public safety,0.48944249749183655,fnn_roberta
+23109,1,1,False,elections,0.6579849720001221,fnn_roberta
+11203,2,1,False,women,0.10132236033678055,fnn_roberta
+15162,0,1,False,fake news;facebook fact-checks,0.14098547399044037,fnn_roberta
+16997,0,1,False,civil rights;crime;facebook fact-checks,0.4527173936367035,fnn_roberta
+13497,0,1,False,fake news;punditfact,0.2726050913333893,fnn_roberta
+10467,0,1,False,history;punditfact,0.9971495270729065,fnn_roberta
+21922,1,1,False,facebook fact-checks;coronavirus,0.5758861899375916,fnn_roberta
+14115,1,1,False,health care,0.3552294969558716,fnn_roberta
+6056,2,1,False,federal budget;medicare;message machine 2012,0.22929783165454865,fnn_roberta
+20440,3,0,True,economy;jobs,0.3351060152053833,fnn_roberta
+3946,5,0,False,economy;jobs;workers,0.39274436235427856,fnn_roberta
+22200,1,1,False,facebook fact-checks;coronavirus,0.04284217581152916,fnn_roberta
+950,0,1,False,economy;religion;stimulus,0.40556642413139343,fnn_roberta
+11624,4,0,False,elections;history;states,0.49566662311553955,fnn_roberta
+11673,3,0,True,government regulation;workers,0.6342035531997681,fnn_roberta
+10146,3,0,True,debt,0.2876599431037903,fnn_roberta
+10900,2,1,False,guns,0.6275518536567688,fnn_roberta
+10622,3,0,True,immigration;taxes,0.4661164879798889,fnn_roberta
+1995,4,0,False,economy;federal budget;military,0.2066337764263153,fnn_roberta
+9448,2,1,False,health care,0.44613271951675415,fnn_roberta
+13983,5,0,False,congress;religion,0.7621143460273743,fnn_roberta
+629,5,0,False,health care,0.3661363422870636,fnn_roberta
+3711,3,0,True,economy;jobs,0.2400723695755005,fnn_roberta
+11869,1,1,False,immigration;nbc;race and ethnicity;religion,0.7076573371887207,fnn_roberta
+19621,3,0,True,children;public health;facebook fact-checks;coronavirus,0.4689122438430786,fnn_roberta
+8732,0,1,False,elections;punditfact,0.3830064833164215,fnn_roberta
+12159,0,1,False,polls and public opinion,0.3748478889465332,fnn_roberta
+19955,3,0,True,criminal justice;crime;race and ethnicity;facebook fact-checks,0.6167050004005432,fnn_roberta
+7836,4,0,False,environment;housing;states;weather,0.2828209698200226,fnn_roberta
+9741,4,0,False,education,0.35355374217033386,fnn_roberta
+275,0,1,False,candidate biography,0.7091387510299683,fnn_roberta
+22183,0,1,False,sports;facebook fact-checks,0.9736696481704712,fnn_roberta
+21002,2,1,False,facebook fact-checks;coronavirus,0.9485372304916382,fnn_roberta
+12229,5,0,False,economy;jobs;states,0.3023524582386017,fnn_roberta
+12607,3,0,True,immigration;human rights;foreign policy;terrorism,0.7028998136520386,fnn_roberta
+1243,5,0,False,environment;climate change;energy,0.2140335589647293,fnn_roberta
+4839,4,0,False,deficit;economy;federal budget,0.20001022517681122,fnn_roberta
+10301,5,0,False,congress;elections;race and ethnicity;states;women,0.4180434048175812,fnn_roberta
+6504,5,0,False,state budget;transportation,0.1391037553548813,fnn_roberta
+191,2,1,False,immigration,0.30124640464782715,fnn_roberta
+4891,2,1,False,economy;history;jobs,0.5346124768257141,fnn_roberta
+15925,1,1,False,environment;energy;science;facebook fact-checks,0.11910043656826019,fnn_roberta
+5563,4,0,False,sports,0.39528006315231323,fnn_roberta
+1754,1,1,False,food safety,0.2285221517086029,fnn_roberta
+15049,2,1,False,food,0.34953272342681885,fnn_roberta
+19207,1,1,False,facebook fact-checks,0.8582143187522888,fnn_roberta
+18593,2,1,False,elections;facebook fact-checks,0.3088608384132385,fnn_roberta
+23330,1,1,False,facebook fact-checks,0.2408122569322586,fnn_roberta
+3609,4,0,False,elections;health care;technology,0.22458115220069885,fnn_roberta
+2374,2,1,False,economy;financial regulation;message machine 2010,0.2916487157344818,fnn_roberta
+11148,1,1,False,children;education;fake news;sexuality,0.24043308198451996,fnn_roberta
+18869,1,1,False,elections;facebook fact-checks,0.396287202835083,fnn_roberta
+2966,5,0,False,federal budget;this week - abc news,0.4056253135204315,fnn_roberta
+3957,5,0,False,transportation,0.3948424458503723,fnn_roberta
+10054,1,1,False,education;state budget,0.5308445692062378,fnn_roberta
+9711,2,1,False,elections;polls and public opinion,0.3553553521633148,fnn_roberta
+20165,5,0,False,infrastructure;transportation;taxes,0.44510743021965027,fnn_roberta
+2531,3,0,True,message machine 2010;voting record,0.2658626139163971,fnn_roberta
+755,1,1,False,abortion,0.5872923135757446,fnn_roberta
+14679,2,1,False,technology;privacy issues,0.16127069294452667,fnn_roberta
+2897,2,1,False,health care,0.39992883801460266,fnn_roberta
+23361,1,1,False,congress;pop culture;space,0.9297599792480469,fnn_roberta
+21257,1,1,False,facebook fact-checks;coronavirus,0.055951960384845734,fnn_roberta
+7074,4,0,False,elections;states,0.17377841472625732,fnn_roberta
+10496,5,0,False,abortion;candidate biography;civil rights;legal issues;women,0.3238477110862732,fnn_roberta
+21174,1,1,False,facebook fact-checks,0.9965301156044006,fnn_roberta
+5056,1,1,False,economy;jobs,0.27700212597846985,fnn_roberta
+14766,4,0,False,immigration;punditfact,0.6972354054450989,fnn_roberta
+21200,3,0,True,gas prices;transportation;taxes,0.26783886551856995,fnn_roberta
+21408,0,1,False,facebook fact-checks;coronavirus,0.8024007678031921,fnn_roberta
+11993,2,1,False,guns,0.4860265851020813,fnn_roberta
+2701,3,0,True,deficit;economy;health care,0.135575070977211,fnn_roberta
+14550,2,1,False,environment,0.6116284728050232,fnn_roberta
+21012,4,0,False,economy;federal budget;states;coronavirus,0.1737433522939682,fnn_roberta
+9906,3,0,True,criminal justice;crime,0.6123386025428772,fnn_roberta
+17911,0,1,False,food;facebook fact-checks,0.052473098039627075,fnn_roberta
+17064,2,1,False,taxes,0.1706807166337967,fnn_roberta
+12911,4,0,False,education,0.4098702073097229,fnn_roberta
+20644,4,0,False,economy;income,0.3672703206539154,fnn_roberta
+21645,1,1,False,facebook fact-checks,0.9166334867477417,fnn_roberta
+4532,1,1,False,county government;legal issues,0.46502307057380676,fnn_roberta
+2132,4,0,False,health care,0.3671000897884369,fnn_roberta
+11681,2,1,False,economy;jobs,0.23359708487987518,fnn_roberta
+6859,4,0,False,civil rights;crime;guns,0.553324282169342,fnn_roberta
+6248,5,0,False,economy;jobs,0.25091278553009033,fnn_roberta
+20924,1,1,False,race and ethnicity;facebook fact-checks,0.8719117641448975,fnn_roberta
+12813,4,0,False,health care,0.42563509941101074,fnn_roberta
+17953,1,1,False,coronavirus,0.7631750702857971,fnn_roberta
+3237,1,1,False,federal budget;medicare;social security,0.7172223329544067,fnn_roberta
+5756,1,1,False,deficit;message machine 2012;pensions,0.3842187523841858,fnn_roberta
+11950,2,1,False,candidate biography;history;women,0.6760320067405701,fnn_roberta
+18822,1,1,False,elections;facebook fact-checks,0.31961891055107117,fnn_roberta
+19294,1,1,False,climate change;facebook fact-checks,0.36386582255363464,fnn_roberta
+10961,5,0,False,taxes,0.40848320722579956,fnn_roberta
+6863,1,1,False,candidate biography;china;economy;energy,0.32213935256004333,fnn_roberta
+12827,3,0,True,economy;taxes,0.03050205297768116,fnn_roberta
+7951,2,1,False,deficit;federal budget;health care,0.23475733399391174,fnn_roberta
+14794,0,1,False,fake news;supreme court;punditfact,0.9145581126213074,fnn_roberta
+11,3,0,True,taxes,0.2920965552330017,fnn_roberta
+9502,4,0,False,education,0.3418982923030853,fnn_roberta
+22659,1,1,False,facebook fact-checks,0.5270731449127197,fnn_roberta
+6196,2,1,False,foreign policy;polls and public opinion,0.3056066632270813,fnn_roberta
+16052,1,1,False,children;technology;facebook fact-checks,0.0652465671300888,fnn_roberta
+20823,1,1,False,public health;sports;coronavirus,0.2888699173927307,fnn_roberta
+17696,2,1,False,economy;public health;facebook fact-checks;coronavirus,0.02588338777422905,fnn_roberta
+4854,2,1,False,candidate biography;economy;jobs,0.6379335522651672,fnn_roberta
+11323,3,0,True,immigration;candidate biography,0.7213630080223083,fnn_roberta
+8252,2,1,False,drugs;punditfact,0.5804114937782288,fnn_roberta
+13978,3,0,True,corrections and updates;education;taxes,0.47743234038352966,fnn_roberta
+13740,1,1,False,immigration,0.6347697377204895,fnn_roberta
+2973,3,0,True,immigration;economy,0.46623799204826355,fnn_roberta
+22410,0,1,False,facebook fact-checks,0.9923341274261475,fnn_roberta
+9641,2,1,False,abortion;legal issues;government regulation;states,0.4811490774154663,fnn_roberta
+11170,1,1,False,civil rights;history,0.4873073995113373,fnn_roberta
+3007,5,0,False,foreign policy;pundits,0.5404388308525085,fnn_roberta
+19793,1,1,False,history;race and ethnicity,0.3563346564769745,fnn_roberta
+4382,2,1,False,immigration;crime;public safety,0.2622450590133667,fnn_roberta
+6998,4,0,False,elections,0.3698270320892334,fnn_roberta
+8446,5,0,False,environment;energy;punditfact,0.4503291845321655,fnn_roberta
+10668,2,1,False,candidate biography,0.524820864200592,fnn_roberta
+10419,3,0,True,iraq;terrorism;punditfact,0.5610945224761963,fnn_roberta
+8548,4,0,False,polls and public opinion,0.28736767172813416,fnn_roberta
+21324,3,0,True,economy;legal issues;taxes,0.6554738879203796,fnn_roberta
+8049,3,0,True,economy;medicaid,0.2881604731082916,fnn_roberta
+20879,1,1,False,facebook fact-checks;coronavirus,0.18291762471199036,fnn_roberta
+15659,2,1,False,corporations;economy;income;jobs;workers,0.5282900333404541,fnn_roberta
+24,5,0,False,iraq,0.38886457681655884,fnn_roberta
+17050,0,1,False,fake news;facebook fact-checks,0.8291810154914856,fnn_roberta
+13292,1,1,False,legal issues;supreme court,0.6765531301498413,fnn_roberta
+12267,4,0,False,education,0.1823527216911316,fnn_roberta
+11883,3,0,True,bipartisanship;voting record,0.4348212480545044,fnn_roberta
+10561,1,1,False,economy,0.4015117585659027,fnn_roberta
+17889,1,1,False,elections;facebook fact-checks,0.22490550577640533,fnn_roberta
+10107,2,1,False,debt;deficit;federal budget,0.45150789618492126,fnn_roberta
+4515,4,0,False,labor,0.2654637098312378,fnn_roberta
+15066,2,1,False,immigration;voting record,0.581303060054779,fnn_roberta
+16646,3,0,True,immigration;health care;homeland security;facebook fact-checks,0.491150826215744,fnn_roberta
+13658,0,1,False,fake news;punditfact,0.980205237865448,fnn_roberta
+14376,3,0,True,elections;legal issues;guns,0.2045602947473526,fnn_roberta
+17798,2,1,False,criminal justice;crime;race and ethnicity;public safety,0.6721904873847961,fnn_roberta
+12367,4,0,False,candidate biography,0.40162912011146545,fnn_roberta
+22806,4,0,False,children;crime;guns,0.6708508729934692,fnn_roberta
+817,4,0,False,energy,0.1517806202173233,fnn_roberta
+11871,3,0,True,candidate biography;foreign policy;military,0.7173584699630737,fnn_roberta
+1428,1,1,False,health care,0.2839302718639374,fnn_roberta
+11234,2,1,False,immigration,0.7116689085960388,fnn_roberta
+8677,1,1,False,legal issues;women;workers,0.38443538546562195,fnn_roberta
+9070,0,1,False,environment;economy;history;pundits;recreation;state budget;tourism,0.6355900764465332,fnn_roberta
+15891,2,1,False,education,0.3349972665309906,fnn_roberta
+8754,2,1,False,economy;jobs,0.2942720055580139,fnn_roberta
+23026,1,1,False,economy;facebook fact-checks,0.12956786155700684,fnn_roberta
+3229,2,1,False,children;economy;education;families;health care;income;jobs;labor;marriage;poverty;women;workers,0.5265862345695496,fnn_roberta
+9265,5,0,False,candidate biography;economy;jobs;message machine 2014,0.18467560410499573,fnn_roberta
+23352,0,1,False,children;lgbtq;facebook fact-checks,0.6692519187927246,fnn_roberta
+15955,0,1,False,environment;facebook fact-checks,0.8822758197784424,fnn_roberta
+19090,2,1,False,candidate biography,0.8278629779815674,fnn_roberta
+4259,3,0,True,jobs,0.2709803283214569,fnn_roberta
+21513,1,1,False,facebook fact-checks;guns;texas,0.609117329120636,fnn_roberta
+6346,2,1,False,message machine 2012;taxes,0.2637416124343872,fnn_roberta
+2864,1,1,False,federal budget;history,0.20438158512115479,fnn_roberta
+22551,0,1,False,facebook fact-checks;ukraine;russia,0.9443310499191284,fnn_roberta
+4697,0,1,False,animals;polls and public opinion,0.7646060585975647,fnn_roberta
+21519,2,1,False,immigration;border security;homeland security,0.46411213278770447,fnn_roberta
+15699,1,1,False,history;race and ethnicity,0.675430178642273,fnn_roberta
+22110,0,1,False,facebook fact-checks,0.15726622939109802,fnn_roberta
+107,1,1,False,health care,0.05342802032828331,fnn_roberta
+13660,5,0,False,taxes,0.21448054909706116,fnn_roberta
+7662,2,1,False,federal budget;financial regulation;government regulation,0.22682645916938782,fnn_roberta
+19529,1,1,False,taxes;facebook fact-checks,0.15615314245224,fnn_roberta
+21358,1,1,False,national;elections;wisconsin;pennsylvania;michigan;arizona,0.5560982823371887,fnn_roberta
+7585,4,0,False,agriculture;economy;states,0.24068953096866608,fnn_roberta
+10566,4,0,False,environment;animals;punditfact,0.40421342849731445,fnn_roberta
+9721,4,0,False,economy;income;poverty,0.3031577169895172,fnn_roberta
+18151,0,1,False,facebook fact-checks,0.9835337996482849,fnn_roberta
+2267,3,0,True,message machine 2010,0.01716022938489914,fnn_roberta
+13038,3,0,True,crime;guns,0.7089939713478088,fnn_roberta
+3877,2,1,False,economy;jobs,0.29742372035980225,fnn_roberta
+595,5,0,False,foreign policy,0.6697043180465698,fnn_roberta
+22595,1,1,False,facebook fact-checks,0.5743350982666016,fnn_roberta
+15264,1,1,False,health care,0.1936424821615219,fnn_roberta
+962,2,1,False,pundits,0.6392294764518738,fnn_roberta
+17295,3,0,True,economy,0.09995236992835999,fnn_roberta
+22755,1,1,False,facebook fact-checks,0.8896247744560242,fnn_roberta
+588,2,1,False,taxes,0.23004291951656342,fnn_roberta
+9127,2,1,False,health care;supreme court,0.6069790124893188,fnn_roberta
+10209,2,1,False,guns,0.5229331254959106,fnn_roberta
+10454,4,0,False,environment;energy,0.2779504358768463,fnn_roberta
+4831,3,0,True,economy;jobs;new hampshire 2012;states;taxes,0.31785622239112854,fnn_roberta
+5469,1,1,False,elections,0.9773275852203369,fnn_roberta
+1283,4,0,False,immigration,0.7343100905418396,fnn_roberta
+7437,4,0,False,military,0.5662583708763123,fnn_roberta
+1571,1,1,False,bankruptcy;corporations;economy;federal budget;financial regulation;taxes,0.36954253911972046,fnn_roberta
+2455,4,0,False,,0.21430066227912903,fnn_roberta
+247,3,0,True,terrorism,0.259461909532547,fnn_roberta
+16727,3,0,True,health care;health check,0.544195830821991,fnn_roberta
+13701,4,0,False,children;civil rights;criminal justice;legal issues,0.447581022977829,fnn_roberta
+20244,3,0,True,homeless;housing,0.33812493085861206,fnn_roberta
+6219,5,0,False,economy,0.2608599364757538,fnn_roberta
+20715,3,0,True,drugs;public health;facebook fact-checks,0.4294891953468323,fnn_roberta
+16884,1,1,False,iran;facebook fact-checks,0.8459742665290833,fnn_roberta
+20294,1,1,False,public health;science;facebook fact-checks;coronavirus,0.9821169972419739,fnn_roberta
+1153,1,1,False,health care;guns,0.2554074823856354,fnn_roberta
+5604,3,0,True,campaign finance;legal issues;negative campaigning,0.16830943524837494,fnn_roberta
+6874,4,0,False,federal budget;taxes,0.39706137776374817,fnn_roberta
+2598,5,0,False,history;stimulus,0.3510885536670685,fnn_roberta
+2786,4,0,False,jobs;taxes,0.29893890023231506,fnn_roberta
+187,5,0,False,immigration,0.40942737460136414,fnn_roberta
+12257,3,0,True,negative campaigning,0.38866153359413147,fnn_roberta
+3960,2,1,False,redistricting,0.7728308439254761,fnn_roberta
+15284,2,1,False,campaign finance,0.4043898284435272,fnn_roberta
+20601,1,1,False,facebook fact-checks;coronavirus,0.7661624550819397,fnn_roberta
+18544,1,1,False,abortion;retirement;facebook fact-checks,0.3632515072822571,fnn_roberta
+1961,4,0,False,immigration,0.22728034853935242,fnn_roberta
+22607,0,1,False,military;ukraine,0.7515113949775696,fnn_roberta
+13096,0,1,False,civil rights;crime;polls and public opinion,0.3410610854625702,fnn_roberta
+18509,1,1,False,elections;pennsylvania,0.9862179160118103,fnn_roberta
+13838,5,0,False,city budget;corrections and updates,0.34514665603637695,fnn_roberta
+19132,0,1,False,facebook fact-checks,0.9020070433616638,fnn_roberta
+1195,1,1,False,elections,0.6750554442405701,fnn_roberta
+23270,0,1,False,facebook fact-checks,0.8494099378585815,fnn_roberta
+8326,4,0,False,health care;voting record,0.21366417407989502,fnn_roberta
+15419,4,0,False,elections;legal issues,0.5189118981361389,fnn_roberta
+3362,3,0,True,legal issues;foreign policy;military,0.5423179864883423,fnn_roberta
+11194,3,0,True,iraq;foreign policy;military;terrorism,0.20503740012645721,fnn_roberta
+10003,4,0,False,public health;veterans,0.47487467527389526,fnn_roberta
+9482,1,1,False,history;polls and public opinion;punditfact,0.5238466262817383,fnn_roberta
+20394,2,1,False,children;education;history;race and ethnicity;facebook fact-checks,0.35326087474823,fnn_roberta
+61,1,1,False,legal issues,0.30119502544403076,fnn_roberta
+16821,4,0,False,congress;impeachment,0.852874219417572,fnn_roberta
+18726,0,1,False,facebook fact-checks,0.5808870792388916,fnn_roberta
+3712,1,1,False,elections;legal issues,0.5652387738227844,fnn_roberta
+22579,1,1,False,climate change;science;facebook fact-checks,0.606789767742157,fnn_roberta
+261,4,0,False,,0.24698713421821594,fnn_roberta
+4975,2,1,False,candidate biography;economy;financial regulation;housing,0.3242671489715576,fnn_roberta
+16725,2,1,False,income;wealth;taxes,0.35302382707595825,fnn_roberta
+6641,2,1,False,abortion;federal budget;health care,0.43548133969306946,fnn_roberta
+11029,4,0,False,children;poverty,0.50054931640625,fnn_roberta
+20592,4,0,False,economy,0.6888871788978577,fnn_roberta
+18054,0,1,False,facebook fact-checks,0.9205042719841003,fnn_roberta
+5759,5,0,False,education;state budget,0.3775693476200104,fnn_roberta
+3575,1,1,False,religion,0.8602811098098755,fnn_roberta
+7442,5,0,False,campaign finance;elections,0.3703392446041107,fnn_roberta
+3899,1,1,False,labor;state budget,0.49481216073036194,fnn_roberta
+7112,4,0,False,guns,0.5187900066375732,fnn_roberta
+15085,2,1,False,candidate biography,0.15087133646011353,fnn_roberta
+20330,0,1,False,public health;science;coronavirus,0.5304189324378967,fnn_roberta
+16981,0,1,False,transportation;facebook fact-checks,0.29606878757476807,fnn_roberta
+18571,1,1,False,criminal justice;ad watch,0.24429962038993835,fnn_roberta
+7935,3,0,True,animals;education;health care;public health;science,0.44167301058769226,fnn_roberta
+17591,1,1,False,punditfact;coronavirus,0.671416699886322,fnn_roberta
+22333,1,1,False,elections;facebook fact-checks,0.11471516638994217,fnn_roberta
+10487,4,0,False,candidate biography;city government;education;taxes,0.1648523211479187,fnn_roberta
+19632,1,1,False,facebook fact-checks;coronavirus,0.6362259984016418,fnn_roberta
+2057,4,0,False,federal budget,0.2489733248949051,fnn_roberta
+8655,3,0,True,economy;jobs,0.48858842253685,fnn_roberta
+12757,5,0,False,foreign policy;military;terrorism,0.42259401082992554,fnn_roberta
+14567,4,0,False,city budget,0.22085140645503998,fnn_roberta
+1817,3,0,True,environment;climate change;energy;message machine 2010;oil spill,0.5823128819465637,fnn_roberta
+3008,0,1,False,education;federal budget;state budget,0.12046469002962112,fnn_roberta
+14572,1,1,False,drugs,0.40333181619644165,fnn_roberta
+7743,2,1,False,homeland security;guns,0.4399879574775696,fnn_roberta
+203,4,0,False,immigration,0.7217922210693359,fnn_roberta
+17532,1,1,False,facebook fact-checks;coronavirus,0.36438167095184326,fnn_roberta
+3241,5,0,False,city government,0.2586301267147064,fnn_roberta
+2608,1,1,False,health care,0.41324031352996826,fnn_roberta
+2019,2,1,False,cap and trade;climate change;economy;energy,0.263403981924057,fnn_roberta
+2520,5,0,False,economy;jobs,0.3199707269668579,fnn_roberta
+19640,1,1,False,facebook fact-checks,0.5641584992408752,fnn_roberta
+3924,0,1,False,medicare;retirement,0.2657018303871155,fnn_roberta
+14560,2,1,False,immigration;economy,0.4374029040336609,fnn_roberta
+6189,3,0,True,health care;taxes,0.2531333565711975,fnn_roberta
+16722,1,1,False,animals;fake news;facebook fact-checks,0.4797474145889282,fnn_roberta
+10761,5,0,False,elections;lgbtq;states,0.6975574493408203,fnn_roberta
+11815,3,0,True,labor,0.389836847782135,fnn_roberta
+8554,2,1,False,taxes,0.17455095052719116,fnn_roberta
+15842,4,0,False,marijuana,0.6629056334495544,fnn_roberta
+17909,1,1,False,health check,0.8237541317939758,fnn_roberta
+18178,1,1,False,facebook fact-checks,0.8881781101226807,fnn_roberta
+5659,5,0,False,jobs;pundits,0.3019985258579254,fnn_roberta
+1086,0,1,False,history,0.7539198994636536,fnn_roberta
+18671,3,0,True,education,0.24642565846443176,fnn_roberta
+22810,3,0,True,debt;economy,0.3227260708808899,fnn_roberta
+13931,1,1,False,health care;medicaid;medicare,0.4586517810821533,fnn_roberta
+15666,3,0,True,agriculture,0.4902355968952179,fnn_roberta
+18427,1,1,False,environment;climate change;facebook fact-checks,0.31265193223953247,fnn_roberta
+4031,3,0,True,state budget,0.24787932634353638,fnn_roberta
+225,3,0,True,taxes,0.2917795479297638,fnn_roberta
+4187,1,1,False,labor;retirement;unions,0.3036285638809204,fnn_roberta
+7746,1,1,False,ethics,0.9246196150779724,fnn_roberta
+2358,1,1,False,county budget;economy,0.14378780126571655,fnn_roberta
+22881,0,1,False,facebook fact-checks,0.7897611856460571,fnn_roberta
+11848,4,0,False,homeland security;crime;race and ethnicity;terrorism,0.8384814858436584,fnn_roberta
+12709,1,1,False,elections;women,0.491150826215744,fnn_roberta
+6119,3,0,True,health care;medicare;tampa bay 10 news,0.24142231047153473,fnn_roberta
+11649,3,0,True,foreign policy,0.7318738102912903,fnn_roberta
+11399,1,1,False,education,0.08137363940477371,fnn_roberta
+9759,1,1,False,public health;science;punditfact,0.650571346282959,fnn_roberta
+18407,1,1,False,children;crime;facebook fact-checks,0.02004261314868927,fnn_roberta
+7819,5,0,False,economy;pundits;workers,0.4487282335758209,fnn_roberta
+22461,1,1,False,facebook fact-checks,0.3121275305747986,fnn_roberta
+9738,0,1,False,criminal justice;race and ethnicity,0.5217757821083069,fnn_roberta
+13347,4,0,False,education;the 2018 california governor's race,0.4311799705028534,fnn_roberta
+16607,1,1,False,education,0.3160921037197113,fnn_roberta
+9037,3,0,True,taxes,0.18129943311214447,fnn_roberta
+2322,1,1,False,crime;message machine 2010,0.4195290505886078,fnn_roberta
+5746,5,0,False,guns,0.4370424747467041,fnn_roberta
+1095,1,1,False,health care,0.5775549411773682,fnn_roberta
+21549,0,1,False,facebook fact-checks,0.4898695647716522,fnn_roberta
+13229,1,1,False,homeland security;foreign policy;privacy issues,0.7971228957176208,fnn_roberta
+22962,4,0,False,corporations;corrections and updates;legal issues;recreation;technology,0.38173800706863403,fnn_roberta
+1652,3,0,True,pundits;religion,0.20758596062660217,fnn_roberta
+15438,4,0,False,congress;women,0.46866902709007263,fnn_roberta
+17284,1,1,False,facebook fact-checks;coronavirus,0.6208515167236328,fnn_roberta
+4490,0,1,False,history;space,0.6721972227096558,fnn_roberta
+14033,2,1,False,human rights;lgbtq,0.5495801568031311,fnn_roberta
+19764,1,1,False,health care;facebook fact-checks;coronavirus,0.12241824716329575,fnn_roberta
+9131,4,0,False,israel;foreign policy;water;punditfact,0.6269810795783997,fnn_roberta
+4670,4,0,False,retirement;state budget,0.4068325459957123,fnn_roberta
+18367,1,1,False,fires;facebook fact-checks,0.38670554757118225,fnn_roberta
+966,1,1,False,military;pundits,0.7753072381019592,fnn_roberta
+2007,0,1,False,candidate biography;obama birth certificate,0.4656912088394165,fnn_roberta
+4782,5,0,False,marriage,0.5739769339561462,fnn_roberta
+19926,1,1,False,facebook fact-checks;coronavirus,0.44089049100875854,fnn_roberta
+298,5,0,False,taxes,0.27589723467826843,fnn_roberta
+8059,1,1,False,elections,0.25494927167892456,fnn_roberta
+19674,0,1,False,china;debates;elections,0.5171441435813904,fnn_roberta
+17248,3,0,True,,0.29425302147865295,fnn_roberta
+21579,0,1,False,facebook fact-checks,0.9403530955314636,fnn_roberta
+18878,0,1,False,elections;pennsylvania;michigan,0.8331550359725952,fnn_roberta
+16402,0,1,False,drugs;food;food safety;facebook fact-checks,0.4122934937477112,fnn_roberta
+414,5,0,False,energy,0.7685595154762268,fnn_roberta
+15990,5,0,False,environment,0.5434690713882446,fnn_roberta
+10337,2,1,False,climate change;weather,0.28615057468414307,fnn_roberta
+13090,1,1,False,homeland security,0.9764680862426758,fnn_roberta
+17961,1,1,False,public health;facebook fact-checks;coronavirus,0.691419243812561,fnn_roberta
+6498,2,1,False,families;taxes,0.21669451892375946,fnn_roberta
+2532,0,1,False,economy;jobs,0.18955859541893005,fnn_roberta
+13281,0,1,False,candidate biography,0.8934953808784485,fnn_roberta
+8501,3,0,True,city government,0.14838624000549316,fnn_roberta
+12079,4,0,False,immigration,0.6362400650978088,fnn_roberta
+23373,1,1,False,facebook fact-checks,0.7166649699211121,fnn_roberta
+8169,5,0,False,elections;punditfact;guns,0.30820977687835693,fnn_roberta
+21820,1,1,False,facebook fact-checks,0.9493885040283203,fnn_roberta
+16625,0,1,False,fake news;history;women;facebook fact-checks,0.6201616525650024,fnn_roberta
+14504,5,0,False,immigration;criminal justice;homeland security;crime,0.6674999594688416,fnn_roberta
+21467,1,1,False,public health;facebook fact-checks,0.6941860318183899,fnn_roberta
+19382,2,1,False,health check;coronavirus,0.42476987838745117,fnn_roberta
+7657,0,1,False,education;technology,0.41134732961654663,fnn_roberta
+1388,4,0,False,health care,0.3270433843135834,fnn_roberta
+15652,0,1,False,death penalty,0.37920597195625305,fnn_roberta
+23247,0,1,False,animals;climate change;facebook fact-checks,0.5896573066711426,fnn_roberta
+21706,1,1,False,environment;climate change;history;facebook fact-checks,0.4122195541858673,fnn_roberta
+15399,1,1,False,fake news;facebook fact-checks,0.7417675852775574,fnn_roberta
+12380,4,0,False,abortion;immigration;climate change;education;lgbtq,0.418399840593338,fnn_roberta
+20065,1,1,False,facebook fact-checks,0.21890410780906677,fnn_roberta
+6215,5,0,False,abortion,0.21716108918190002,fnn_roberta
+22916,1,1,False,facebook fact-checks;coronavirus,0.2811141014099121,fnn_roberta
+15214,0,1,False,economy,0.4222067892551422,fnn_roberta
+18112,1,1,False,corrections and updates;facebook fact-checks;coronavirus,0.6739163994789124,fnn_roberta
+11256,4,0,False,legal issues,0.1942913681268692,fnn_roberta
+7284,2,1,False,immigration;jobs,0.19174353778362274,fnn_roberta
+10619,1,1,False,federal budget;military;poverty,0.22433146834373474,fnn_roberta
+22838,0,1,False,facebook fact-checks,0.9141375422477722,fnn_roberta
+10050,2,1,False,ethics;transparency;punditfact,0.2981783449649811,fnn_roberta
+17012,3,0,True,,0.5886526703834534,fnn_roberta
+15241,1,1,False,immigration,0.18273524940013885,fnn_roberta
+9342,1,1,False,punditfact;guns,0.5078118443489075,fnn_roberta
+1648,5,0,False,education;kagan nomination;lgbtq;military;supreme court,0.70335853099823,fnn_roberta
+11471,4,0,False,global news service;economy;foreign policy,0.2393493503332138,fnn_roberta
+19459,1,1,False,facebook fact-checks;coronavirus,0.5966681838035583,fnn_roberta
+16215,2,1,False,education;taxes,0.07507462054491043,fnn_roberta
+7683,1,1,False,congress;health care,0.3435481786727905,fnn_roberta
+3200,5,0,False,environment;education,0.3443194031715393,fnn_roberta
+4021,5,0,False,deficit;federal budget;taxes,0.4002217948436737,fnn_roberta
+14773,1,1,False,congress;fake news;crime;punditfact,0.9396369457244873,fnn_roberta
+10840,2,1,False,city government;criminal justice;crime,0.3836990296840668,fnn_roberta
+21440,1,1,False,facebook fact-checks;ukraine;russia,0.7800767421722412,fnn_roberta
+18334,0,1,False,candidate biography;elections;facebook fact-checks;california,0.6053325533866882,fnn_roberta
+18761,5,0,False,agriculture,0.5641584992408752,fnn_roberta
+4536,0,1,False,elections;message machine 2012,0.5957277417182922,fnn_roberta
+8445,4,0,False,housing;weather;punditfact,0.2723509967327118,fnn_roberta
+2512,2,1,False,environment;recreation,0.3464307188987732,fnn_roberta
+12050,4,0,False,immigration;crime,0.7242368459701538,fnn_roberta
+532,1,1,False,taxes,0.3164006173610687,fnn_roberta
+22084,1,1,False,facebook fact-checks;ukraine;russia,0.6736212372779846,fnn_roberta
+22527,1,1,False,corrections and updates;public health;coronavirus,0.2231653779745102,fnn_roberta
+10688,1,1,False,israel;foreign policy,0.7371079325675964,fnn_roberta
+3874,1,1,False,candidate biography;elections,0.17418189346790314,fnn_roberta
+1208,3,0,True,cap and trade;climate change;energy,0.2615135908126831,fnn_roberta
+22867,0,1,False,facebook fact-checks,0.7886238694190979,fnn_roberta
+12362,1,1,False,congress;public health;voting record,0.24864248931407928,fnn_roberta
+16470,2,1,False,polls and public opinion;guns,0.47079741954803467,fnn_roberta
+6872,3,0,True,jobs,0.19513355195522308,fnn_roberta
+8027,2,1,False,economy;health care;jobs,0.32965296506881714,fnn_roberta
+30,4,0,False,military,0.17356818914413452,fnn_roberta
+9545,2,1,False,economy;education;stimulus,0.5383158326148987,fnn_roberta
+20386,0,1,False,public health;science;facebook fact-checks;coronavirus,0.25342193245887756,fnn_roberta
+14762,0,1,False,immigration;fake news;punditfact,0.6352224349975586,fnn_roberta
+14018,1,1,False,education;taxes,0.21846090257167816,fnn_roberta
+12191,1,1,False,bipartisanship;bush administration;congress;economy;history;jobs;labor;foreign policy;trade;workers;punditfact,0.8040599822998047,fnn_roberta
+18693,2,1,False,criminal justice;drugs;crime,0.302846759557724,fnn_roberta
+2571,2,1,False,economy;jobs,0.35779187083244324,fnn_roberta
+9025,5,0,False,veterans,0.2270941436290741,fnn_roberta
+8830,1,1,False,candidate biography;punditfact,0.9201462268829346,fnn_roberta
+21535,1,1,False,,0.2839721441268921,fnn_roberta
+11900,2,1,False,city government;race and ethnicity;women,0.3597155511379242,fnn_roberta
+22013,0,1,False,fake news;facebook fact-checks,0.9006609320640564,fnn_roberta
+20210,1,1,False,afghanistan;facebook fact-checks,0.891999363899231,fnn_roberta
+21902,2,1,False,elections;food;voter id laws,0.3091279864311218,fnn_roberta
+11167,4,0,False,climate change;science,0.65663081407547,fnn_roberta
+12033,1,1,False,candidate biography,0.5805304050445557,fnn_roberta
+23313,1,1,False,facebook fact-checks,0.41134732961654663,fnn_roberta
+13759,0,1,False,environment;fake news;punditfact,0.8123840689659119,fnn_roberta
+17715,1,1,False,fake news;facebook fact-checks;coronavirus,0.500732421875,fnn_roberta
+21020,1,1,False,facebook fact-checks;ukraine;russia,0.5991920232772827,fnn_roberta
+21656,1,1,False,facebook fact-checks,0.6814486384391785,fnn_roberta
+16656,2,1,False,public health;marijuana,0.5723044872283936,fnn_roberta
+18257,4,0,False,criminal justice;crime,0.587824821472168,fnn_roberta
+792,4,0,False,economy,0.5569418668746948,fnn_roberta
+13367,0,1,False,education;crime;guns,0.34365829825401306,fnn_roberta
+19773,1,1,False,facebook fact-checks;coronavirus,0.2270030975341797,fnn_roberta
+237,3,0,True,energy,0.3624895215034485,fnn_roberta
+9676,1,1,False,health care,0.16676019132137299,fnn_roberta
+3757,4,0,False,science;technology,0.27190372347831726,fnn_roberta
+20709,2,1,False,coronavirus,0.32119378447532654,fnn_roberta
+14136,2,1,False,federal budget;crime;public safety;urban,0.6706082820892334,fnn_roberta
+17477,0,1,False,facebook fact-checks;coronavirus,0.6310829520225525,fnn_roberta
+9910,3,0,True,health care;public health;punditfact,0.6470180153846741,fnn_roberta
+14390,2,1,False,government regulation;polls and public opinion;guns,0.5101304054260254,fnn_roberta
+10191,2,1,False,federal budget;punditfact,0.26667943596839905,fnn_roberta
+7067,2,1,False,economy;jobs,0.23979413509368896,fnn_roberta
+3717,1,1,False,economy;jobs;taxes,0.1606277972459793,fnn_roberta
+8840,0,1,False,corrections and updates;education;lgbtq,0.5061641931533813,fnn_roberta
+7555,3,0,True,abortion;health care,0.6829967498779297,fnn_roberta
+13524,3,0,True,corrections and updates;health care,0.4330221712589264,fnn_roberta
+7931,4,0,False,jobs,0.28709277510643005,fnn_roberta
+16676,1,1,False,fake news;facebook fact-checks,0.9018775224685669,fnn_roberta
+22801,1,1,False,facebook fact-checks;russia,0.964655876159668,fnn_roberta
+14616,3,0,True,health care,0.43206340074539185,fnn_roberta
+3870,0,1,False,military;veterans,0.7502784132957458,fnn_roberta
+558,3,0,True,guns,0.7164542078971863,fnn_roberta
+21682,2,1,False,families;legal issues;lgbtq;sexuality,0.5195213556289673,fnn_roberta
+13026,1,1,False,climate change;energy;fake news;punditfact,0.6820842027664185,fnn_roberta
+15075,1,1,False,immigration;candidate biography;homeland security,0.5798168182373047,fnn_roberta
+18961,1,1,False,elections;states,0.6650163531303406,fnn_roberta
+16340,1,1,False,punditfact;guns,0.2071395367383957,fnn_roberta
+1311,3,0,True,federal budget,0.2726172208786011,fnn_roberta
+11877,4,0,False,candidate biography,0.7913780212402344,fnn_roberta
+5865,4,0,False,state budget;taxes,0.1935662478208542,fnn_roberta
+3825,1,1,False,economy;new hampshire 2012,0.19754603505134583,fnn_roberta
+20384,0,1,False,facebook fact-checks,0.8086345195770264,fnn_roberta
+4426,3,0,True,immigration,0.5292633771896362,fnn_roberta
+14293,5,0,False,economy,0.30200979113578796,fnn_roberta
+4379,4,0,False,bipartisanship;candidate biography,0.7301936745643616,fnn_roberta
+6469,2,1,False,agriculture;taxes,0.5056149959564209,fnn_roberta
+7892,1,1,False,congress;health care,0.22720132768154144,fnn_roberta
+11657,4,0,False,abortion;congress;voting record,0.3838145136833191,fnn_roberta
+5614,1,1,False,health care,0.6937713027000427,fnn_roberta
+1720,4,0,False,health care;message machine 2010,0.3345605731010437,fnn_roberta
+22536,0,1,False,sports;facebook fact-checks,0.3775406777858734,fnn_roberta
+18251,1,1,False,,0.4529593586921692,fnn_roberta
+19020,4,0,False,corrections and updates;education,0.23871652781963348,fnn_roberta
+6838,5,0,False,guns,0.7252596020698547,fnn_roberta
+8737,1,1,False,candidate biography;small business;stimulus,0.2654339671134949,fnn_roberta
+10855,4,0,False,campaign finance;criminal justice;elections;ethics;legal issues;crime,0.44414281845092773,fnn_roberta
+2272,2,1,False,education,0.07316471636295319,fnn_roberta
+5666,3,0,True,elections,0.4150766432285309,fnn_roberta
+10647,3,0,True,federal budget;health care;welfare;taxes,0.19314737617969513,fnn_roberta
+9084,3,0,True,legal issues;punditfact,0.6696031093597412,fnn_roberta
+14996,2,1,False,fake news;space;punditfact,0.44101086258888245,fnn_roberta
+66,1,1,False,health care,0.46156278252601624,fnn_roberta
+13695,1,1,False,economy;jobs;workers,0.27227240800857544,fnn_roberta
+12542,0,1,False,debates;elections;polls and public opinion,0.2705284059047699,fnn_roberta
+7950,4,0,False,economy;small business,0.4118794798851013,fnn_roberta
+6835,5,0,False,history;state budget,0.214115709066391,fnn_roberta
+9996,5,0,False,foreign policy;nuclear;punditfact,0.4968262016773224,fnn_roberta
+16733,1,1,False,legal issues;veterans,0.7476620078086853,fnn_roberta
+6059,4,0,False,immigration,0.14250017702579498,fnn_roberta
+15967,4,0,False,health care;public health;veterans,0.39741209149360657,fnn_roberta
+11340,3,0,True,terrorism,0.6476032137870789,fnn_roberta
+2168,4,0,False,corporations;message machine 2010;taxes,0.6116864681243896,fnn_roberta
+677,0,1,False,candidate biography,0.9380673170089722,fnn_roberta
+10067,2,1,False,education,0.5738575458526611,fnn_roberta
+18126,4,0,False,public health;health check;coronavirus,0.35840919613838196,fnn_roberta
+5958,0,1,False,elections;negative campaigning,0.37771281599998474,fnn_roberta
+12908,2,1,False,campaign finance;health care,0.5742753744125366,fnn_roberta
+20106,1,1,False,facebook fact-checks;coronavirus,0.24759350717067719,fnn_roberta
+16261,1,1,False,city budget;drugs;facebook fact-checks,0.31814080476760864,fnn_roberta
+12385,5,0,False,ethics,0.5385585427284241,fnn_roberta
+5494,0,1,False,environment;corporations;energy;message machine 2012;stimulus,0.19452078640460968,fnn_roberta
+9054,5,0,False,immigration;children;human rights,0.6125704050064087,fnn_roberta
+1820,3,0,True,economy;housing,0.36212286353111267,fnn_roberta
+18649,0,1,False,facebook fact-checks;coronavirus,0.1953013390302658,fnn_roberta
+7367,4,0,False,legal issues;taxes,0.5714078545570374,fnn_roberta
+22493,1,1,False,facebook fact-checks;coronavirus,0.08325465023517609,fnn_roberta
+6537,3,0,True,congress;oil spill,0.42859211564064026,fnn_roberta
+18063,4,0,False,income;workers,0.3460853099822998,fnn_roberta
+1226,2,1,False,health care;pundits;taxes,0.4962769150733948,fnn_roberta
+8071,2,1,False,health care,0.41739019751548767,fnn_roberta
+11769,3,0,True,immigration;congress;corrections and updates;drugs;elections,0.4806615114212036,fnn_roberta
+12417,3,0,True,congress;voting record,0.6241790056228638,fnn_roberta
+2200,3,0,True,taxes,0.45895490050315857,fnn_roberta
+2964,3,0,True,environment,0.2643643021583557,fnn_roberta
+22163,1,1,False,immigration;border security;elections;ad watch,0.4134179353713989,fnn_roberta
+21011,2,1,False,immigration;border security,0.4737180769443512,fnn_roberta
+12637,3,0,True,candidate biography,0.9782188534736633,fnn_roberta
+1499,1,1,False,health care;taxes,0.18937113881111145,fnn_roberta
+497,2,1,False,candidate biography,0.30377697944641113,fnn_roberta
+12814,2,1,False,government regulation;punditfact,0.7307584881782532,fnn_roberta
+8334,1,1,False,education;health care;legal issues;women,0.44137200713157654,fnn_roberta
+22014,1,1,False,criminal justice;facebook fact-checks,0.7733019590377808,fnn_roberta
+1987,2,1,False,corporations;economy;financial regulation;pundits,0.358002245426178,fnn_roberta
+14877,4,0,False,housing,0.5086660981178284,fnn_roberta
+14149,3,0,True,economy,0.05831901729106903,fnn_roberta
+18824,1,1,False,elections;facebook fact-checks,0.6316511034965515,fnn_roberta
+16633,5,0,False,impeachment;punditfact,0.8562121987342834,fnn_roberta
+3278,5,0,False,state budget;taxes,0.06954174488782883,fnn_roberta
+9042,4,0,False,economy;income;labor;pensions;unions;workers;taxes,0.1538667529821396,fnn_roberta
+16591,4,0,False,taxes,0.5446197390556335,fnn_roberta
+22462,1,1,False,facebook fact-checks,0.2303822785615921,fnn_roberta
+5354,4,0,False,agriculture;energy,0.2284199595451355,fnn_roberta
+20345,4,0,False,corrections and updates;religion;coronavirus,0.6160122752189636,fnn_roberta
+2708,3,0,True,education;jobs,0.2965826392173767,fnn_roberta
+8607,4,0,False,corrections and updates;economy;elections;income;poverty;wealth,0.33368638157844543,fnn_roberta
+8336,3,0,True,infrastructure;states;transportation,0.216342493891716,fnn_roberta
+10703,4,0,False,congress;federal budget;history,0.3189622461795807,fnn_roberta
+22470,1,1,False,crime;facebook fact-checks,0.6254380941390991,fnn_roberta
+8051,5,0,False,health care;medicare;retirement;technology,0.28703030943870544,fnn_roberta
+4484,2,1,False,government regulation;guns,0.6524628400802612,fnn_roberta
+13080,3,0,True,criminal justice;crime;sexuality,0.2194211184978485,fnn_roberta
+19546,5,0,False,immigration;border security,0.40874868631362915,fnn_roberta
+19735,1,1,False,gas prices,0.32753387093544006,fnn_roberta
+13370,1,1,False,health care;public health,0.5626571178436279,fnn_roberta
+23146,1,1,False,climate change;fires;weather;facebook fact-checks,0.6712079644203186,fnn_roberta
+3479,1,1,False,education,0.1870584338903427,fnn_roberta
+7002,2,1,False,lgbtq;marriage,0.7643203735351562,fnn_roberta
+20540,1,1,False,elections;history,0.5751704573631287,fnn_roberta
+20410,1,1,False,congress;elections;facebook fact-checks,0.33657634258270264,fnn_roberta
+5830,0,1,False,environment;state budget;water;taxes,0.3367330729961395,fnn_roberta
+13596,1,1,False,education;history;population,0.3650887608528137,fnn_roberta
+9427,2,1,False,history;military;punditfact,0.8529354333877563,fnn_roberta
+16461,4,0,False,economy;punditfact,0.5678467154502869,fnn_roberta
+14283,0,1,False,fake news;transportation,0.9616780281066895,fnn_roberta
+15028,2,1,False,elections,0.2658447325229645,fnn_roberta
+6005,0,1,False,campaign finance,0.7972018122673035,fnn_roberta
+14662,2,1,False,education;federal budget;crime;guns,0.15380319952964783,fnn_roberta
+21792,1,1,False,elections;facebook fact-checks,0.6224162578582764,fnn_roberta
+1535,0,1,False,census,0.6900502443313599,fnn_roberta
+18853,1,1,False,elections;facebook fact-checks,0.8201455473899841,fnn_roberta
+10990,0,1,False,terrorism,0.4689730405807495,fnn_roberta
+8132,5,0,False,health care;religion;sexuality,0.47213584184646606,fnn_roberta
+22408,0,1,False,facebook fact-checks,0.769859790802002,fnn_roberta
+11207,0,1,False,city government;housing;poverty;public safety;urban,0.15002882480621338,fnn_roberta
+4848,3,0,True,education;state budget,0.2004011571407318,fnn_roberta
+8703,0,1,False,bankruptcy;candidate biography,0.7304521203041077,fnn_roberta
+108,5,0,False,health care,0.17560875415802002,fnn_roberta
+21880,5,0,False,congress;facebook fact-checks,0.30759197473526,fnn_roberta
+4009,4,0,False,candidate biography;voting record,0.4350612759590149,fnn_roberta
+8471,1,1,False,health care;medicaid,0.28878217935562134,fnn_roberta
+20152,1,1,False,afghanistan;facebook fact-checks,0.351311057806015,fnn_roberta
+7608,3,0,True,economy;jobs,0.3229328691959381,fnn_roberta
+11720,3,0,True,civil rights;lgbtq;polls and public opinion;sexuality,0.5412876009941101,fnn_roberta
+7597,3,0,True,health care,0.29799318313598633,fnn_roberta
+15418,1,1,False,elections;fake news;facebook fact-checks,0.5649987459182739,fnn_roberta
+13981,2,1,False,ethics,0.38323724269866943,fnn_roberta
+11951,1,1,False,corrections and updates;ethics;foreign policy;technology,0.7367321848869324,fnn_roberta
+21300,1,1,False,facebook fact-checks;ukraine,0.9198227524757385,fnn_roberta
+22591,1,1,False,debt;deficit;federal budget;taxes,0.26967406272888184,fnn_roberta
+633,3,0,True,iraq,0.5033568739891052,fnn_roberta
+14737,1,1,False,immigration;children;fake news;punditfact,0.4095749855041504,fnn_roberta
+2890,3,0,True,health care;state budget,0.07592666149139404,fnn_roberta
+11342,3,0,True,israel,0.5833219885826111,fnn_roberta
+3949,5,0,False,elections,0.49328649044036865,fnn_roberta
+2887,0,1,False,education,0.7165782451629639,fnn_roberta
+16641,0,1,False,impeachment,0.8567823767662048,fnn_roberta
+5873,2,1,False,health care;taxes,0.2933032512664795,fnn_roberta
+3674,2,1,False,energy;oil spill;regulation,0.509276270866394,fnn_roberta
+16483,1,1,False,history,0.4063907265663147,fnn_roberta
+13575,4,0,False,city government;housing;population,0.3961849808692932,fnn_roberta
+20539,0,1,False,drugs;polls and public opinion;public health;sexuality,0.8813087940216064,fnn_roberta
+16586,1,1,False,fake news;history;facebook fact-checks,0.7943450808525085,fnn_roberta
+1904,3,0,True,health care,0.434101402759552,fnn_roberta
+18569,1,1,False,taxes,0.23792991042137146,fnn_roberta
+15876,1,1,False,military;facebook fact-checks,0.33084943890571594,fnn_roberta
+10520,3,0,True,military;patriotism;punditfact,0.4010205566883087,fnn_roberta
+2665,0,1,False,stimulus,0.14128142595291138,fnn_roberta
+16930,1,1,False,pop culture;facebook fact-checks,0.3366580903530121,fnn_roberta
+7727,2,1,False,health care,0.4083947539329529,fnn_roberta
+3878,3,0,True,state budget;taxes,0.19997116923332214,fnn_roberta
+9076,2,1,False,federal budget,0.16010180115699768,fnn_roberta
+5791,5,0,False,immigration,0.35386067628860474,fnn_roberta
+20929,1,1,False,drugs;science;facebook fact-checks;coronavirus,0.1880256086587906,fnn_roberta
+3658,2,1,False,deficit;federal budget,0.4330221712589264,fnn_roberta
+2161,4,0,False,economy;pundits;this week - abc news;workers,0.34879761934280396,fnn_roberta
+14259,0,1,False,economy;fake news;punditfact,0.815011739730835,fnn_roberta
+13866,3,0,True,health care;medicaid;medicare;taxes,0.29456204175949097,fnn_roberta
+2759,3,0,True,crime,0.3078780174255371,fnn_roberta
+1136,2,1,False,economy,0.6857028603553772,fnn_roberta
+22850,2,1,False,food;food safety;facebook fact-checks,0.15589596331119537,fnn_roberta
+6193,1,1,False,social security,0.20384617149829865,fnn_roberta
+17307,1,1,False,public health;facebook fact-checks;coronavirus,0.823257327079773,fnn_roberta
+1296,1,1,False,corporations;economy;small business;taxes,0.1881001740694046,fnn_roberta
+23011,4,0,False,social security;florida,0.5484921336174011,fnn_roberta
+17383,2,1,False,elections;pennsylvania,0.8545511364936829,fnn_roberta
+12919,0,1,False,candidate biography,0.5257341265678406,fnn_roberta
+2405,2,1,False,economy;federal budget;military;voting record,0.20315366983413696,fnn_roberta
+14337,2,1,False,abortion;women,0.50006103515625,fnn_roberta
+20337,5,0,False,corrections and updates;public health;coronavirus,0.4005734920501709,fnn_roberta
+11896,1,1,False,immigration,0.20236435532569885,fnn_roberta
+16739,2,1,False,campaign finance,0.48944249749183655,fnn_roberta
+17391,0,1,False,public health;coronavirus,0.42280250787734985,fnn_roberta
+12997,3,0,True,state budget;tourism,0.47420504689216614,fnn_roberta
+11101,0,1,False,civil rights;race and ethnicity,0.3874005973339081,fnn_roberta
+17366,1,1,False,public health;pundits;punditfact;coronavirus,0.2605540454387665,fnn_roberta
+742,3,0,True,taxes,0.3283073306083679,fnn_roberta
+5522,1,1,False,economy,0.14475229382514954,fnn_roberta
+13892,5,0,False,taxes,0.3069748282432556,fnn_roberta
+12213,2,1,False,deficit;federal budget;military,0.4089847207069397,fnn_roberta
+8407,3,0,True,congress;wealth;punditfact,0.43515127897262573,fnn_roberta
+14733,1,1,False,immigration;children;criminal justice;crime,0.4540484845638275,fnn_roberta
+5172,3,0,True,economy;jobs,0.15291562676429749,fnn_roberta
+6365,2,1,False,abortion;message machine 2012,0.8104413747787476,fnn_roberta
+9604,2,1,False,elections;race and ethnicity,0.3057750463485718,fnn_roberta
+15079,1,1,False,population;taxes,0.18493306636810303,fnn_roberta
+7103,2,1,False,environment,0.44480592012405396,fnn_roberta
+8444,0,1,False,sports;punditfact,0.45598581433296204,fnn_roberta
+20136,4,0,False,legal issues;guns,0.5133025646209717,fnn_roberta
+6162,4,0,False,education;state budget,0.12705571949481964,fnn_roberta
+14231,3,0,True,economy;jobs;taxes,0.21029967069625854,fnn_roberta
+3534,4,0,False,health care,0.20930802822113037,fnn_roberta
+15313,4,0,False,health care,0.27410081028938293,fnn_roberta
+7347,3,0,True,economy;jobs,0.22395998239517212,fnn_roberta
+9016,4,0,False,federal budget,0.21560868620872498,fnn_roberta
+20901,0,1,False,facebook fact-checks,0.2201380431652069,fnn_roberta
+3341,1,1,False,federal budget;medicare;social security,0.29512834548950195,fnn_roberta
+7409,3,0,True,taxes,0.31186550855636597,fnn_roberta
+8755,5,0,False,criminal justice;crime;public safety,0.5855159759521484,fnn_roberta
+3735,1,1,False,economy;jobs,0.3615168333053589,fnn_roberta
+9272,3,0,True,,0.33358463644981384,fnn_roberta
+15518,0,1,False,fake news;facebook fact-checks,0.592961311340332,fnn_roberta
+2255,3,0,True,economy;energy,0.30704623460769653,fnn_roberta
+8013,4,0,False,jobs;workers;punditfact,0.39001110196113586,fnn_roberta
+1574,0,1,False,health care,0.18032306432724,fnn_roberta
+4040,1,1,False,environment,0.24498900771141052,fnn_roberta
+20365,1,1,False,homeland security;terrorism;facebook fact-checks,0.851952850818634,fnn_roberta
+9838,2,1,False,poverty;welfare,0.4273369610309601,fnn_roberta
+10510,4,0,False,crime;public safety,0.39291903376579285,fnn_roberta
+6138,4,0,False,city government,0.23196201026439667,fnn_roberta
+8440,5,0,False,history;punditfact,0.8675976395606995,fnn_roberta
+22715,0,1,False,science;space;facebook fact-checks,0.5119606256484985,fnn_roberta
+5663,5,0,False,history,0.3073515295982361,fnn_roberta
+11655,4,0,False,global news service;education;foreign policy;women,0.32838132977485657,fnn_roberta
+9158,1,1,False,children;education;federal budget;jobs;poverty;taxes,0.5804114937782288,fnn_roberta
+9412,5,0,False,state budget,0.16579560935497284,fnn_roberta
+22653,1,1,False,facebook fact-checks,0.6336511373519897,fnn_roberta
+1910,5,0,False,environment;energy,0.4380638897418976,fnn_roberta
+2913,0,1,False,environment;energy,0.3361539840698242,fnn_roberta
+20941,1,1,False,china;ad watch;coronavirus,0.9087799787521362,fnn_roberta
+3756,3,0,True,federal budget;health care;medicare;retirement,0.32227930426597595,fnn_roberta
+9013,0,1,False,immigration;children;punditfact,0.8850862979888916,fnn_roberta
+7264,5,0,False,economy;state budget;workers,0.4154323637485504,fnn_roberta
+284,5,0,False,poverty,0.4573184847831726,fnn_roberta
+19393,1,1,False,food;gas prices;government regulation;facebook fact-checks,0.4469774663448334,fnn_roberta
+15346,4,0,False,poverty,0.3443056344985962,fnn_roberta
+10657,4,0,False,state budget;taxes,0.1538667529821396,fnn_roberta
+9061,1,1,False,economy;jobs,0.06527634710073471,fnn_roberta
+2067,3,0,True,voting record,0.11671367287635803,fnn_roberta
+3935,2,1,False,federal budget;polls and public opinion;taxes,0.3491356074810028,fnn_roberta
+13025,2,1,False,congress;polls and public opinion,0.6571397185325623,fnn_roberta
+10091,1,1,False,economy;jobs,0.23689118027687073,fnn_roberta
+6813,3,0,True,federal budget;taxes,0.38384339213371277,fnn_roberta
+19074,1,1,False,elections;facebook fact-checks,0.6452875733375549,fnn_roberta
+15588,1,1,False,immigration,0.3375719487667084,fnn_roberta
+11306,3,0,True,history;supreme court;voting record,0.47755417227745056,fnn_roberta
+20578,2,1,False,financial regulation,0.07568719983100891,fnn_roberta
+192,1,1,False,immigration,0.16267912089824677,fnn_roberta
+8683,2,1,False,census;states,0.3072085976600647,fnn_roberta
+6164,1,1,False,economy;federal budget;income,0.12137298285961151,fnn_roberta
+7724,4,0,False,county budget;county government;debt;state budget;taxes,0.28327304124832153,fnn_roberta
+6652,5,0,False,county budget;county government;education;taxes,0.26952382922172546,fnn_roberta
+3433,4,0,False,civil rights;labor;state budget,0.4965820908546448,fnn_roberta
+6625,0,1,False,negative campaigning,0.2798469662666321,fnn_roberta
+8922,2,1,False,candidate biography;elections,0.6818856596946716,fnn_roberta
+161,1,1,False,,0.37160685658454895,fnn_roberta
+15819,4,0,False,environment;climate change;military,0.3333336412906647,fnn_roberta
+17608,1,1,False,public health;facebook fact-checks;punditfact;coronavirus,0.1654919534921646,fnn_roberta
+2762,4,0,False,deficit;federal budget;health care,0.29555225372314453,fnn_roberta
+4731,1,1,False,jobs,0.3320937752723694,fnn_roberta
+21032,2,1,False,energy;foreign policy;pundits;punditfact;russia,0.29228588938713074,fnn_roberta
+18877,0,1,False,elections,0.7804952263832092,fnn_roberta
+5238,5,0,False,retirement;social security,0.543893039226532,fnn_roberta
+7556,1,1,False,environment;county budget;water,0.1796024888753891,fnn_roberta
+7912,0,1,False,city budget;city government;taxes,0.3529541492462158,fnn_roberta
+4816,3,0,True,corporations;economy;message machine 2012;taxes,0.23759803175926208,fnn_roberta
+4796,3,0,True,legal issues;crime;public safety;guns,0.48523378372192383,fnn_roberta
+19922,0,1,False,environment;energy,0.1184360682964325,fnn_roberta
+12383,5,0,False,economy;families;income;race and ethnicity;population;poverty,0.5612749457359314,fnn_roberta
+23295,0,1,False,criminal justice;facebook fact-checks,0.5557968616485596,fnn_roberta
+22242,0,1,False,facebook fact-checks;coronavirus,0.9792153835296631,fnn_roberta
+11425,5,0,False,elections,0.6507863998413086,fnn_roberta
+7594,3,0,True,afghanistan;federal budget;iraq;military,0.30010420083999634,fnn_roberta
+10221,4,0,False,health care;medicaid;state budget,0.45217305421829224,fnn_roberta
+3750,4,0,False,public safety;unions,0.3956010639667511,fnn_roberta
+2977,2,1,False,economy,0.2309631109237671,fnn_roberta
+11660,5,0,False,economy;income;population;states,0.27241751551628113,fnn_roberta
+19079,0,1,False,elections;public safety;jan. 6,0.9791356921195984,fnn_roberta
+2297,2,1,False,economy;message machine 2010;retirement,0.5576044321060181,fnn_roberta
+7600,0,1,False,legal issues;pop culture,0.3731902539730072,fnn_roberta
+20038,1,1,False,race and ethnicity;science;facebook fact-checks,0.2885565757751465,fnn_roberta
+5990,1,1,False,federal budget;health care;medicaid;medicare;state budget;states,0.4265305697917938,fnn_roberta
+5525,1,1,False,children;education,0.3680081367492676,fnn_roberta
+8505,2,1,False,education,0.1138748973608017,fnn_roberta
+21150,1,1,False,military;facebook fact-checks,0.9850572943687439,fnn_roberta
+16973,1,1,False,fake news;facebook fact-checks,0.21526308357715607,fnn_roberta
+11394,1,1,False,environment;climate change,0.20721471309661865,fnn_roberta
+2711,3,0,True,,0.49072372913360596,fnn_roberta
+7343,3,0,True,debt;deficit;federal budget;health care;medicaid,0.30816909670829773,fnn_roberta
+13153,2,1,False,city government;housing,0.1732182651758194,fnn_roberta
+14684,2,1,False,wealth;taxes,0.3413628935813904,fnn_roberta
+20983,0,1,False,food;facebook fact-checks,0.026759283617138863,fnn_roberta
+19135,1,1,False,elections;facebook fact-checks,0.8647679686546326,fnn_roberta
+17545,0,1,False,fake news;facebook fact-checks;coronavirus,0.48139286041259766,fnn_roberta
+6566,3,0,True,economy;jobs;veterans,0.33270323276519775,fnn_roberta
+4619,3,0,True,education;public health,0.2688334584236145,fnn_roberta
+6106,2,1,False,,0.30847662687301636,fnn_roberta
+12151,2,1,False,state budget,0.39082449674606323,fnn_roberta
+5194,2,1,False,history,0.3565026819705963,fnn_roberta
+5975,3,0,True,economy;jobs,0.0838903859257698,fnn_roberta
+12117,3,0,True,economy;jobs,0.3717493712902069,fnn_roberta
+8878,3,0,True,corrections and updates;health care;legal issues,0.7118817567825317,fnn_roberta
+20927,0,1,False,children;drugs;education;public health;ad watch;coronavirus,0.35874611139297485,fnn_roberta
+17597,1,1,False,public health,0.2222883552312851,fnn_roberta
+9678,3,0,True,crime;taxes,0.400192528963089,fnn_roberta
+14399,0,1,False,fake news;iran;punditfact,0.6109758615493774,fnn_roberta
+22299,0,1,False,facebook fact-checks,0.3401015102863312,fnn_roberta
+16736,0,1,False,fake news;facebook fact-checks,0.672035813331604,fnn_roberta
+12779,0,1,False,elections,0.7291824221611023,fnn_roberta
+5544,5,0,False,taxes,0.3354188799858093,fnn_roberta
+21469,2,1,False,children;trade;facebook fact-checks,0.5069575309753418,fnn_roberta
+6516,5,0,False,debates;energy,0.04238400608301163,fnn_roberta
+2392,1,1,False,public service,0.3179686963558197,fnn_roberta
+16047,2,1,False,public health;marijuana,0.45719730854034424,fnn_roberta
+6682,4,0,False,states;taxes,0.3150177597999573,fnn_roberta
+1938,0,1,False,immigration,0.17834687232971191,fnn_roberta
+20001,1,1,False,public health;facebook fact-checks,0.6553360223770142,fnn_roberta
+3001,1,1,False,environment;energy,0.4348812401294708,fnn_roberta
+21527,1,1,False,education;facebook fact-checks,0.047315701842308044,fnn_roberta
+7670,3,0,True,civil rights;elections;history;human rights;legal issues,0.482063353061676,fnn_roberta
+14615,2,1,False,supreme court,0.50146484375,fnn_roberta
+18413,2,1,False,poverty;public health;coronavirus,0.10576342046260834,fnn_roberta
+10147,5,0,False,islam;religion;punditfact,0.7765805721282959,fnn_roberta
+842,0,1,False,taxes,0.3720630407333374,fnn_roberta
+21849,0,1,False,fake news;facebook fact-checks,0.8664153218269348,fnn_roberta
+20398,0,1,False,facebook fact-checks;coronavirus,0.5868780016899109,fnn_roberta
+20958,0,1,False,facebook fact-checks,0.36046090722084045,fnn_roberta
+20435,0,1,False,facebook fact-checks,0.8181926608085632,fnn_roberta
+14154,4,0,False,economy;jobs,0.2719218134880066,fnn_roberta
+14650,1,1,False,elections;legal issues,0.7962924242019653,fnn_roberta
+4439,3,0,True,health care;poverty,0.35066279768943787,fnn_roberta
+21916,1,1,False,facebook fact-checks;ukraine,0.7092708945274353,fnn_roberta
+8192,5,0,False,federal budget;health care;medicare;punditfact,0.3297625780105591,fnn_roberta
+19709,1,1,False,elections;facebook fact-checks,0.4866364598274231,fnn_roberta
+1685,4,0,False,bipartisanship;candidate biography;message machine 2010,0.10781264305114746,fnn_roberta
+19617,0,1,False,facebook fact-checks,0.5873515009880066,fnn_roberta
+10964,4,0,False,terrorism,0.3836124539375305,fnn_roberta
+5490,5,0,False,health care;military,0.3520764708518982,fnn_roberta
+20393,3,0,True,public health;facebook fact-checks;coronavirus,0.32167303562164307,fnn_roberta
+12077,5,0,False,terrorism,0.3307008445262909,fnn_roberta
+2074,2,1,False,children;education;families;federal budget;health care;states;stimulus;taxes,0.1292378008365631,fnn_roberta
+21296,1,1,False,lgbtq,0.7757322788238525,fnn_roberta
+6941,5,0,False,congress;women,0.24915024638175964,fnn_roberta
+21269,1,1,False,crime;facebook fact-checks;new york,0.4829777479171753,fnn_roberta
+4639,3,0,True,education,0.187151238322258,fnn_roberta
+1245,3,0,True,economy;stimulus,0.26215651631355286,fnn_roberta
+11161,0,1,False,polls and public opinion;pundits;punditfact,0.5069575309753418,fnn_roberta
+2536,2,1,False,abortion;message machine 2010,0.3423791229724884,fnn_roberta
+19491,2,1,False,immigration;border security;homeland security,0.33972492814064026,fnn_roberta
+23139,1,1,False,fires;facebook fact-checks,0.4684258699417114,fnn_roberta
+22925,1,1,False,israel;religion;facebook fact-checks,0.8282105922698975,fnn_roberta
+5344,5,0,False,immigration;education;states,0.34298405051231384,fnn_roberta
+8307,2,1,False,elections,0.4690946340560913,fnn_roberta
+175,3,0,True,health care,0.46818268299102783,fnn_roberta
+18861,0,1,False,elections,0.7089687585830688,fnn_roberta
+12277,4,0,False,crime,0.3218245506286621,fnn_roberta
+5421,4,0,False,government regulation,0.4866974651813507,fnn_roberta
+16440,1,1,False,congress;history;income;facebook fact-checks,0.49145591259002686,fnn_roberta
+23332,1,1,False,children;education;facebook fact-checks,0.8868131041526794,fnn_roberta
+8408,2,1,False,economy;history;poverty;social security;workers;punditfact,0.4877344071865082,fnn_roberta
+6664,3,0,True,jobs,0.18097352981567383,fnn_roberta
+19318,1,1,False,energy;pundits;facebook fact-checks;punditfact,0.7261344194412231,fnn_roberta
+1012,4,0,False,health care,0.5624769330024719,fnn_roberta
+11825,4,0,False,elections,0.38731369376182556,fnn_roberta
+10846,0,1,False,polls and public opinion;punditfact,0.8865187168121338,fnn_roberta
+5213,4,0,False,wealth;taxes,0.530722975730896,fnn_roberta
+12139,2,1,False,congress,0.6911131143569946,fnn_roberta
+8473,3,0,True,guns,0.5655986666679382,fnn_roberta
+5583,4,0,False,education;jobs,0.28290143609046936,fnn_roberta
+15196,2,1,False,city government;natural disasters ,0.5851011276245117,fnn_roberta
+5424,5,0,False,congress;polls and public opinion,0.24576321244239807,fnn_roberta
+3688,5,0,False,,0.26489877700805664,fnn_roberta
+2507,2,1,False,message machine 2010;state budget,0.26181426644325256,fnn_roberta
+13656,1,1,False,corporations;taxes,0.5350984334945679,fnn_roberta
+12349,2,1,False,education,0.3060925602912903,fnn_roberta
+6843,5,0,False,economy;jobs,0.2893277704715729,fnn_roberta
+10084,1,1,False,environment;climate change,0.7332608699798584,fnn_roberta
+14621,4,0,False,abortion,0.31956416368484497,fnn_roberta
+11223,3,0,True,economy;income;workers,0.5034789443016052,fnn_roberta
+19675,0,1,False,facebook fact-checks,0.54449862241745,fnn_roberta
+13069,4,0,False,labor;state budget,0.24844299256801605,fnn_roberta
+5146,3,0,True,economy;message machine 2012;poverty,0.5220194458961487,fnn_roberta
+15181,1,1,False,immigration;corrections and updates,0.3652302920818329,fnn_roberta
+3424,1,1,False,polls and public opinion;pundits,0.3621281683444977,fnn_roberta
+22137,1,1,False,elections;facebook fact-checks,0.7708100080490112,fnn_roberta
+12356,1,1,False,foreign policy;religion;terrorism,0.8506858348846436,fnn_roberta
+13224,5,0,False,death penalty;legal issues;states,0.6927199363708496,fnn_roberta
+17401,1,1,False,city budget;county budget;education,0.35014358162879944,fnn_roberta
+12885,1,1,False,elections;crime;foreign policy;technology,0.6952507495880127,fnn_roberta
+14120,4,0,False,infrastructure,0.34204936027526855,fnn_roberta
+16209,1,1,False,elections;facebook fact-checks,0.4539274573326111,fnn_roberta
+8794,0,1,False,islam;legal issues;religion,0.855790913105011,fnn_roberta
+4289,0,1,False,immigration,0.8045978546142578,fnn_roberta
+22037,1,1,False,facebook fact-checks;ukraine;russia,0.9420285820960999,fnn_roberta
+6877,1,1,False,elections,0.6403548121452332,fnn_roberta
+21710,4,0,False,economy;energy;gas prices;jobs,0.3694145679473877,fnn_roberta
+22221,1,1,False,military;facebook fact-checks,0.7812471985816956,fnn_roberta
+14969,1,1,False,federal budget;health care;public health;sexuality,0.6119474172592163,fnn_roberta
+6170,3,0,True,taxes,0.29610058665275574,fnn_roberta
+12518,1,1,False,health care,0.2058544158935547,fnn_roberta
+10079,3,0,True,environment;agriculture;animals;consumer safety;economy;government regulation;public health;science;technology,0.3870530128479004,fnn_roberta
+21661,1,1,False,government regulation;facebook fact-checks;guns,0.8207928538322449,fnn_roberta
+16179,0,1,False,fake news;facebook fact-checks,0.850995659828186,fnn_roberta
+12110,4,0,False,taxes,0.17918919026851654,fnn_roberta
+13196,2,1,False,global news service;federal budget;foreign policy,0.6856864094734192,fnn_roberta
+20467,1,1,False,public health;facebook fact-checks;coronavirus,0.17582091689109802,fnn_roberta
+4082,5,0,False,infrastructure;technology,0.6065276265144348,fnn_roberta
+14396,1,1,False,punditfact;guns,0.3035430610179901,fnn_roberta
+9293,1,1,False,punditfact;guns,0.4154323637485504,fnn_roberta
+19449,1,1,False,ethics;facebook fact-checks,0.45259642601013184,fnn_roberta
+15658,5,0,False,candidate biography;military,0.3254987895488739,fnn_roberta
+5181,2,1,False,education;taxes,0.3526753783226013,fnn_roberta
+6371,0,1,False,health care;lgbtq;religion,0.9515490531921387,fnn_roberta
+17203,1,1,False,china;public health;facebook fact-checks;coronavirus,0.06776228547096252,fnn_roberta
+10015,1,1,False,health care;public health,0.35200682282447815,fnn_roberta
+22496,1,1,False,criminal justice;elections;technology;facebook fact-checks,0.19081825017929077,fnn_roberta
+10277,2,1,False,iraq,0.47244006395339966,fnn_roberta
+1553,4,0,False,health care;legal issues,0.5547719597816467,fnn_roberta
+14373,5,0,False,guns,0.8145327568054199,fnn_roberta
+22787,0,1,False,facebook fact-checks,0.6216557621955872,fnn_roberta
+680,0,1,False,education,0.21914944052696228,fnn_roberta
+2145,2,1,False,transportation;taxes,0.20063598453998566,fnn_roberta
+12923,2,1,False,crime,0.7252839207649231,fnn_roberta
+13228,3,0,True,environment,0.28160929679870605,fnn_roberta
+13058,3,0,True,corrections and updates;elections;legal issues,0.4717707931995392,fnn_roberta
+20842,1,1,False,medicare;facebook fact-checks,0.11333402246236801,fnn_roberta
+8974,5,0,False,terrorism;punditfact,0.6027632355690002,fnn_roberta
+3663,1,1,False,deficit;federal budget;history,0.26078933477401733,fnn_roberta
+23236,4,0,False,economy;jobs,0.2167566865682602,fnn_roberta
+20689,3,0,True,congress;debt;medicare,0.37605011463165283,fnn_roberta
+3061,5,0,False,health care;pundits,0.20426252484321594,fnn_roberta
+19072,0,1,False,criminal justice;elections;crime,0.8815129995346069,fnn_roberta
+22524,1,1,False,facebook fact-checks,0.4218495190143585,fnn_roberta
+20565,4,0,False,disability;elections;legal issues,0.7669488191604614,fnn_roberta
+2475,4,0,False,message machine 2010;religion;taxes,0.2321033924818039,fnn_roberta
+15814,1,1,False,drugs;crime;marijuana,0.5009765625,fnn_roberta
+13193,1,1,False,education,0.4017465114593506,fnn_roberta
+5953,0,1,False,economy;religion,0.2545943856239319,fnn_roberta
+10609,2,1,False,financial regulation,0.3550477623939514,fnn_roberta
+10781,3,0,True,israel;foreign policy;terrorism,0.4538669288158417,fnn_roberta
+8149,4,0,False,economy;poverty;workers,0.47554439306259155,fnn_roberta
+15334,0,1,False,fake news;facebook fact-checks,0.9517737030982971,fnn_roberta
+15394,2,1,False,criminal justice;crime,0.2507866322994232,fnn_roberta
+11226,3,0,True,candidate biography;history;trade,0.3806510269641876,fnn_roberta
+14933,2,1,False,education;legal issues,0.33323195576667786,fnn_roberta
+6858,2,1,False,poverty,0.42113515734672546,fnn_roberta
+1777,1,1,False,energy;oil spill,0.5315741300582886,fnn_roberta
+11742,4,0,False,global news service;public health;sports,0.5974317193031311,fnn_roberta
+20932,1,1,False,abortion;facebook fact-checks,0.5910742878913879,fnn_roberta
+12347,2,1,False,education;voting record,0.10706345736980438,fnn_roberta
+8608,3,0,True,medicaid;state budget,0.16892549395561218,fnn_roberta
+1475,3,0,True,candidate biography;elections;florida amendments,0.22329238057136536,fnn_roberta
+1138,4,0,False,health care;taxes,0.2504255473613739,fnn_roberta
+11888,3,0,True,candidate biography;economy;stimulus,0.4653419256210327,fnn_roberta
+12254,5,0,False,voting record,0.3171139359474182,fnn_roberta
+6517,4,0,False,debates;women,0.4079229235649109,fnn_roberta
+17133,1,1,False,facebook fact-checks,0.48535576462745667,fnn_roberta
+21222,1,1,False,race and ethnicity;military;facebook fact-checks,0.4275161921977997,fnn_roberta
+11008,5,0,False,abortion;corrections and updates;women,0.5730811953544617,fnn_roberta
+7883,1,1,False,environment;federal budget,0.9293763041496277,fnn_roberta
+483,5,0,False,bush administration,0.5070796012878418,fnn_roberta
+2732,5,0,False,families;crime,0.5104964971542358,fnn_roberta
+18599,0,1,False,crime;facebook fact-checks,0.616070032119751,fnn_roberta
+4432,4,0,False,environment,0.2324625700712204,fnn_roberta
+22403,1,1,False,elections,0.5313917994499207,fnn_roberta
+13149,1,1,False,congress;federal budget;health care,0.3602006733417511,fnn_roberta
+23246,5,0,False,animals;good enough to be true,0.29639965295791626,fnn_roberta
+5218,2,1,False,civil rights;income;jobs;legal issues;women;workers,0.517327070236206,fnn_roberta
+2801,5,0,False,taxes,0.4760315418243408,fnn_roberta
+47,3,0,True,,0.22443769872188568,fnn_roberta
+10707,4,0,False,candidate biography,0.49005258083343506,fnn_roberta
+15546,2,1,False,immigration,0.48657548427581787,fnn_roberta
+9672,5,0,False,elections,0.41834044456481934,fnn_roberta
+1036,5,0,False,health care;veterans,0.4811490774154663,fnn_roberta
+2152,5,0,False,federal budget;pundits,0.34111592173576355,fnn_roberta
+1808,4,0,False,baseball;economy,0.34119823575019836,fnn_roberta
+17104,4,0,False,facebook fact-checks,0.8307315111160278,fnn_roberta
+15671,4,0,False,guns,0.5037841200828552,fnn_roberta
+3916,4,0,False,lgbtq;science,0.7600278258323669,fnn_roberta
+14285,1,1,False,candidate biography;consumer safety;corporations;legal issues,0.21227285265922546,fnn_roberta
+12574,1,1,False,transportation,0.24601219594478607,fnn_roberta
+18924,1,1,False,elections;states,0.7479497790336609,fnn_roberta
+5827,2,1,False,social security,0.2420712411403656,fnn_roberta
+316,4,0,False,federal budget,0.25338008999824524,fnn_roberta
+1833,3,0,True,kagan nomination;legal issues,0.2762815058231354,fnn_roberta
+16054,3,0,True,china;trade;punditfact,0.30172199010849,fnn_roberta
+8277,5,0,False,congress;drugs,0.13262686133384705,fnn_roberta
+1346,5,0,False,economy,0.16079244017601013,fnn_roberta
+8361,4,0,False,candidate biography;homeland security;crime;public safety;state budget,0.3977629542350769,fnn_roberta
+7872,4,0,False,health care;medicare;polls and public opinion,0.36494022607803345,fnn_roberta
+11414,0,1,False,guns,0.43614163994789124,fnn_roberta
+13854,1,1,False,elections,0.39035964012145996,fnn_roberta
+5281,5,0,False,children;medicaid,0.45816686749458313,fnn_roberta
+4832,0,1,False,economy;new hampshire 2012;regulation,0.4217602014541626,fnn_roberta
+17908,3,0,True,technology;facebook fact-checks;coronavirus,0.876264214515686,fnn_roberta
+21375,5,0,False,abortion,0.497802734375,fnn_roberta
+15844,1,1,False,history;facebook fact-checks,0.5691941976547241,fnn_roberta
+6716,2,1,False,education;government regulation;state budget;taxes,0.16803622245788574,fnn_roberta
+19774,2,1,False,education;federal budget;science,0.2930060625076294,fnn_roberta
+23107,4,0,False,congress;debt,0.17407655715942383,fnn_roberta
+2771,5,0,False,agriculture;economy;taxes,0.38317957520484924,fnn_roberta
+16411,1,1,False,immigration;homeland security;facebook fact-checks,0.967563807964325,fnn_roberta
+10171,4,0,False,elections;history,0.5960217714309692,fnn_roberta
+21781,1,1,False,facebook fact-checks,0.43434131145477295,fnn_roberta
+5176,3,0,True,education,0.17834687232971191,fnn_roberta
+7590,3,0,True,legal issues,0.48108816146850586,fnn_roberta
+13856,3,0,True,crime;government regulation;guns,0.5365557670593262,fnn_roberta
+17918,1,1,False,candidate biography;history;race and ethnicity;military;facebook fact-checks,0.45078244805336,fnn_roberta
+22624,1,1,False,space;facebook fact-checks,0.8353492617607117,fnn_roberta
+5610,5,0,False,criminal justice,0.3342497944831848,fnn_roberta
+8103,1,1,False,health care;punditfact,0.3074294924736023,fnn_roberta
+6845,5,0,False,education;state budget,0.18886570632457733,fnn_roberta
+1096,1,1,False,health care,0.7368624210357666,fnn_roberta
+5735,5,0,False,legal issues,0.8645965456962585,fnn_roberta
+12086,3,0,True,federal budget;terrorism,0.7854732275009155,fnn_roberta
+9858,5,0,False,city government;infrastructure;transportation,0.37336161732673645,fnn_roberta
+8749,0,1,False,pundits;punditfact,0.3118458390235901,fnn_roberta
+21729,1,1,False,health care;medicare;health check,0.38566383719444275,fnn_roberta
+11893,1,1,False,history;crime,0.7206140756607056,fnn_roberta
+19456,0,1,False,facebook fact-checks,0.8467679023742676,fnn_roberta
+13540,4,0,False,candidate biography,0.4576517641544342,fnn_roberta
+21223,1,1,False,facebook fact-checks;ukraine;russia,0.6977633833885193,fnn_roberta
+20233,1,1,False,abortion,0.6588703393936157,fnn_roberta
+21087,1,1,False,facebook fact-checks;russia,0.517936646938324,fnn_roberta
+20291,4,0,False,economy;states;taxes,0.37062394618988037,fnn_roberta
+19534,3,0,True,legal issues;public health;coronavirus,0.14832454919815063,fnn_roberta
+10962,3,0,True,health care,0.5506677627563477,fnn_roberta
+12670,1,1,False,corrections and updates;jobs,0.23759803175926208,fnn_roberta
+20606,1,1,False,race and ethnicity;facebook fact-checks,0.2880931794643402,fnn_roberta
+5816,0,1,False,health care;pundits,0.38841500878334045,fnn_roberta
+2914,5,0,False,education,0.294246643781662,fnn_roberta
+15320,2,1,False,taxes,0.2682100534439087,fnn_roberta
+13760,2,1,False,children;education;sexuality,0.19814659655094147,fnn_roberta
+21022,1,1,False,china;federal budget;trade;ad watch,0.06605525314807892,fnn_roberta
+9860,4,0,False,economy,0.19547885656356812,fnn_roberta
+14747,2,1,False,elections,0.5054318904876709,fnn_roberta
+18120,1,1,False,sports;facebook fact-checks,0.9514138102531433,fnn_roberta
+14043,3,0,True,taxes,0.4723183810710907,fnn_roberta
+13484,3,0,True,health care;government regulation;public health,0.5163516402244568,fnn_roberta
+11349,0,1,False,candidate biography,0.7564474940299988,fnn_roberta
+20484,4,0,False,federal budget;wealth;taxes;facebook fact-checks,0.4374029040336609,fnn_roberta
+452,4,0,False,foreign policy,0.8320661187171936,fnn_roberta
+18947,2,1,False,supreme court,0.765812337398529,fnn_roberta
+8624,1,1,False,bipartisanship;elections;jobs;labor;states,0.18436333537101746,fnn_roberta
+10697,3,0,True,elections;punditfact,0.34764784574508667,fnn_roberta
+21234,1,1,False,gas prices;history;facebook fact-checks,0.3041708171367645,fnn_roberta
+10402,4,0,False,history;race and ethnicity;states;punditfact,0.5656586289405823,fnn_roberta
+20392,2,1,False,trade;facebook fact-checks;california;coronavirus,0.3647775948047638,fnn_roberta
+12937,2,1,False,immigration;homeland security,0.5240293145179749,fnn_roberta
+22846,0,1,False,elections;florida,0.5565803647041321,fnn_roberta
+9394,4,0,False,housing;income;poverty,0.35314929485321045,fnn_roberta
+9302,2,1,False,ebola;message machine 2014;public health;voting record,0.33588162064552307,fnn_roberta
+13006,4,0,False,food;poverty;workers,0.2972276508808136,fnn_roberta
+19162,5,0,False,education;state budget,0.11080747842788696,fnn_roberta
+18346,1,1,False,facebook fact-checks;coronavirus,0.2800561189651489,fnn_roberta
+20737,1,1,False,facebook fact-checks,0.19942490756511688,fnn_roberta
+20588,1,1,False,religion;science;facebook fact-checks,0.7065702080726624,fnn_roberta
+3116,2,1,False,income;taxes,0.5606736540794373,fnn_roberta
+19518,0,1,False,facebook fact-checks,0.2114371508359909,fnn_roberta
+21871,1,1,False,facebook fact-checks,0.5857529640197754,fnn_roberta
+22514,1,1,False,facebook fact-checks,0.8696592450141907,fnn_roberta
+2989,1,1,False,health care;privacy issues;guns,0.45048025250434875,fnn_roberta
+15569,1,1,False,elections;legal issues,0.41584742069244385,fnn_roberta
+22048,1,1,False,corrections and updates;facebook fact-checks,0.4813319444656372,fnn_roberta
+5903,2,1,False,economy;jobs,0.23070302605628967,fnn_roberta
+2974,4,0,False,guns,0.08852434903383255,fnn_roberta
+167,1,1,False,,0.5952131748199463,fnn_roberta
+13831,1,1,False,congress;health care,0.3194580078125,fnn_roberta
+16141,0,1,False,fake news;veterans;facebook fact-checks,0.8742920160293579,fnn_roberta
+7159,4,0,False,education,0.36268696188926697,fnn_roberta
+18182,0,1,False,drugs;health care;facebook fact-checks;coronavirus,0.7392224669456482,fnn_roberta
+20892,1,1,False,economy;stimulus;facebook fact-checks,0.1837034374475479,fnn_roberta
+10733,3,0,True,city budget;city government;county budget;county government;public safety,0.314800500869751,fnn_roberta
+14321,3,0,True,legal issues;government regulation;public health;guns,0.4238753318786621,fnn_roberta
+11063,1,1,False,climate change;energy;foreign policy;terrorism,0.26264676451683044,fnn_roberta
+3889,4,0,False,health care;state budget,0.3522087633609772,fnn_roberta
+22508,2,1,False,health care;lgbtq;facebook fact-checks,0.6587331295013428,fnn_roberta
+9634,2,1,False,congress;message machine 2014,0.9317424893379211,fnn_roberta
+6448,5,0,False,health care;women,0.3214799463748932,fnn_roberta
+11184,2,1,False,candidate biography,0.9596109390258789,fnn_roberta
+23304,1,1,False,public health;facebook fact-checks;coronavirus,0.7403621077537537,fnn_roberta
+18967,1,1,False,history;facebook fact-checks,0.4365620017051697,fnn_roberta
+4404,4,0,False,civil rights;consumer safety;corporations;health care;legal issues;government regulation;public health,0.32428890466690063,fnn_roberta
+16995,1,1,False,fake news;facebook fact-checks,0.5995437502861023,fnn_roberta
+23211,1,1,False,facebook fact-checks,0.366306334733963,fnn_roberta
+5646,1,1,False,federal budget,0.19147881865501404,fnn_roberta
+2794,5,0,False,environment;oil spill,0.3061574101448059,fnn_roberta
+1045,1,1,False,health care,0.4521125853061676,fnn_roberta
+8429,3,0,True,elections;health care;medicare,0.27322277426719666,fnn_roberta
+14770,2,1,False,fake news;punditfact,0.9296960830688477,fnn_roberta
+38,2,1,False,abortion,0.3561387062072754,fnn_roberta
+21265,4,0,False,guns;ad watch,0.38511449098587036,fnn_roberta
+15032,1,1,False,government regulation;medicare,0.6103954315185547,fnn_roberta
+10289,1,1,False,federal budget;military;taxes,0.4352412819862366,fnn_roberta
+4403,3,0,True,health care;medicare;social security,0.3550757169723511,fnn_roberta
+5879,3,0,True,state budget,0.467939555644989,fnn_roberta
+15626,0,1,False,fake news;facebook fact-checks,0.8036365509033203,fnn_roberta
+16393,3,0,True,criminal justice,0.3493107259273529,fnn_roberta
+21282,3,0,True,immigration;corrections and updates;homeland security,0.30569085478782654,fnn_roberta
+7820,2,1,False,state budget;states,0.3923950493335724,fnn_roberta
+15282,3,0,True,fake news;facebook fact-checks,0.7843602895736694,fnn_roberta
+8342,4,0,False,economy;history;income;workers,0.23942714929580688,fnn_roberta
+7792,1,1,False,corporations;debt;federal budget;taxes,0.3097279369831085,fnn_roberta
+9254,2,1,False,,0.3238610625267029,fnn_roberta
+15559,5,0,False,elections,0.2585950195789337,fnn_roberta
+9532,4,0,False,city budget;debt;economy;history;labor;pensions;retirement;workers;taxes,0.2978336215019226,fnn_roberta
+3187,5,0,False,education;labor;state budget,0.2686775028705597,fnn_roberta
+11860,2,1,False,education,0.39338502287864685,fnn_roberta
+10820,1,1,False,county government;taxes,0.20085139572620392,fnn_roberta
+14778,3,0,True,elections;legal issues;states,0.3558308780193329,fnn_roberta
+6883,3,0,True,animals;consumer safety;government regulation;public safety,0.5865228176116943,fnn_roberta
+8826,3,0,True,islam;punditfact,0.3637598752975464,fnn_roberta
+15388,1,1,False,environment;energy,0.4371025562286377,fnn_roberta
+6678,3,0,True,jobs;taxes,0.23283304274082184,fnn_roberta
+16150,1,1,False,fake news;facebook fact-checks,0.46089544892311096,fnn_roberta
+979,1,1,False,economy;stimulus,0.26562443375587463,fnn_roberta
+16050,1,1,False,economy;foreign policy;trade,0.5302973389625549,fnn_roberta
+4626,4,0,False,elections,0.3954843282699585,fnn_roberta
+20654,1,1,False,environment;facebook fact-checks,0.5077508687973022,fnn_roberta
+20805,2,1,False,economy;income,0.38120517134666443,fnn_roberta
+23197,1,1,False,legal issues;crime;lgbtq,0.687197208404541,fnn_roberta
+20928,2,1,False,drugs;public health,0.5484316945075989,fnn_roberta
+2102,4,0,False,crime,0.36043277382850647,fnn_roberta
+14758,2,1,False,immigration,0.8442164063453674,fnn_roberta
+11529,3,0,True,health care,0.3979969024658203,fnn_roberta
+1805,3,0,True,energy;foreign policy;oil spill,0.3553833067417145,fnn_roberta
+18939,0,1,False,elections;state budget,0.583737313747406,fnn_roberta
+19762,0,1,False,economy;transportation;facebook fact-checks,0.8713654279708862,fnn_roberta
+21961,1,1,False,facebook fact-checks,0.9887771010398865,fnn_roberta
+168,3,0,True,education,0.39187130331993103,fnn_roberta
+13707,2,1,False,legal issues,0.7279754281044006,fnn_roberta
+16743,4,0,False,immigration;border security;infrastructure,0.8226882219314575,fnn_roberta
+10818,1,1,False,economy;jobs,0.23394691944122314,fnn_roberta
+8892,5,0,False,education,0.27090194821357727,fnn_roberta
+12063,4,0,False,military,0.36903080344200134,fnn_roberta
+19563,0,1,False,facebook fact-checks,0.9317114353179932,fnn_roberta
+6930,4,0,False,health care;pundits,0.2793920636177063,fnn_roberta
+7379,4,0,False,taxes,0.49157798290252686,fnn_roberta
+13397,0,1,False,immigration;criminal justice;crime,0.4882223606109619,fnn_roberta
+19786,1,1,False,crime;facebook fact-checks,0.294170618057251,fnn_roberta
+20377,1,1,False,facebook fact-checks;coronavirus,0.39035964012145996,fnn_roberta
+428,2,1,False,energy,0.499755859375,fnn_roberta
+15301,3,0,True,corporations;income;taxes,0.35580289363861084,fnn_roberta
+21531,1,1,False,gas prices,0.14384792745113373,fnn_roberta
+12142,2,1,False,criminal justice;crime;population;guns,0.7285552024841309,fnn_roberta
+6337,2,1,False,campaign finance;congress;message machine 2012;negative campaigning,0.5619961619377136,fnn_roberta
+18950,0,1,False,public health;facebook fact-checks;coronavirus,0.5770187377929688,fnn_roberta
+17811,1,1,False,technology;privacy issues;facebook fact-checks,0.9298236966133118,fnn_roberta
+1272,5,0,False,crime,0.2840978503227234,fnn_roberta
+18380,1,1,False,fires;facebook fact-checks;new york,0.6862649321556091,fnn_roberta
+22311,1,1,False,elections;facebook fact-checks,0.5941980481147766,fnn_roberta
+2854,4,0,False,education,0.28857535123825073,fnn_roberta
+11314,3,0,True,taxes,0.5728422403335571,fnn_roberta
+14192,0,1,False,fake news,0.6017106175422668,fnn_roberta
+280,4,0,False,ethics,0.3253597617149353,fnn_roberta
+14271,2,1,False,voting record,0.42024266719818115,fnn_roberta
+12336,0,1,False,bush administration;congress;fake news;history;voting record,0.4866364598274231,fnn_roberta
+4094,4,0,False,economy;federal budget;history,0.32025471329689026,fnn_roberta
+13904,3,0,True,immigration;homeland security,0.48194143176078796,fnn_roberta
+434,4,0,False,terrorism,0.5088491439819336,fnn_roberta
+10512,1,1,False,jobs;labor;unions,0.23941601812839508,fnn_roberta
+21190,0,1,False,religion;facebook fact-checks,0.7949029207229614,fnn_roberta
+976,2,1,False,economy;health care;workers,0.29529979825019836,fnn_roberta
+14209,2,1,False,state budget;transportation,0.16404719650745392,fnn_roberta
+11610,1,1,False,sports,0.3300122022628784,fnn_roberta
+16893,1,1,False,medicare;social security,0.20916661620140076,fnn_roberta
+23093,1,1,False,food;facebook fact-checks,0.17242753505706787,fnn_roberta
+21457,1,1,False,education,0.9129031896591187,fnn_roberta
+10020,3,0,True,taxes,0.2798823416233063,fnn_roberta
+6430,3,0,True,guns,0.5193384885787964,fnn_roberta
+21254,2,1,False,economy;taxes,0.2766706943511963,fnn_roberta
+17465,2,1,False,elections;coronavirus,0.32721129059791565,fnn_roberta
+12895,0,1,False,fake news;punditfact,0.8642245531082153,fnn_roberta
+2147,5,0,False,candidate biography;economy;families;federal budget;poverty,0.2563662827014923,fnn_roberta
+6771,3,0,True,education,0.2647324204444885,fnn_roberta
+9180,1,1,False,jobs;state budget,0.18754154443740845,fnn_roberta
+7179,3,0,True,guns,0.8058996796607971,fnn_roberta
+5296,3,0,True,health care;message machine 2012;small business;workers,0.5937860012054443,fnn_roberta
+19938,1,1,False,immigration;border security,0.8603104948997498,fnn_roberta
+17575,2,1,False,facebook fact-checks;coronavirus,0.805134654045105,fnn_roberta
+2092,5,0,False,social security,0.4630800187587738,fnn_roberta
+20671,0,1,False,health care;public health;coronavirus,0.8566324710845947,fnn_roberta
+21745,0,1,False,science;space;facebook fact-checks,0.5247600078582764,fnn_roberta
+7449,5,0,False,legal issues,0.22180336713790894,fnn_roberta
+6084,3,0,True,candidate biography;energy;government regulation;voting record,0.25647100806236267,fnn_roberta
+18796,1,1,False,facebook fact-checks,0.8117133975028992,fnn_roberta
+10021,4,0,False,taxes,0.38954654335975647,fnn_roberta
+3988,3,0,True,deficit;federal budget,0.17628131806850433,fnn_roberta
+16471,2,1,False,health care,0.3826026916503906,fnn_roberta
+8017,3,0,True,history;foreign policy,0.6928693652153015,fnn_roberta
+14306,2,1,False,foreign policy,0.8153427839279175,fnn_roberta
+17003,0,1,False,consumer safety;fake news;public health;facebook fact-checks;coronavirus,0.2098337709903717,fnn_roberta
+14236,5,0,False,elections,0.3446364104747772,fnn_roberta
+20775,1,1,False,facebook fact-checks,0.32405489683151245,fnn_roberta
+3770,4,0,False,economy;jobs,0.12477180361747742,fnn_roberta
+42,3,0,True,immigration,0.4601069688796997,fnn_roberta
+20219,4,0,False,health care;public health;coronavirus,0.2093888521194458,fnn_roberta
+18098,0,1,False,facebook fact-checks,0.4033905863761902,fnn_roberta
+22136,1,1,False,criminal justice;race and ethnicity;pop culture,0.49597176909446716,fnn_roberta
+22818,1,1,False,climate change;economy;facebook fact-checks,0.7188781499862671,fnn_roberta
+13307,4,0,False,history,0.5716620087623596,fnn_roberta
+8670,5,0,False,economy;families;income,0.39782145619392395,fnn_roberta
+12137,0,1,False,pundits;punditfact,0.6265099048614502,fnn_roberta
+16499,2,1,False,energy,0.3105963468551636,fnn_roberta
+3777,5,0,False,drugs;homeland security;crime,0.6580467820167542,fnn_roberta
+5657,1,1,False,animals;corrections and updates;health care;stimulus,0.5526000261306763,fnn_roberta
+6389,2,1,False,taxes,0.6448124051094055,fnn_roberta
+4759,1,1,False,message machine 2012;new hampshire 2012,0.6230328679084778,fnn_roberta
+13956,1,1,False,immigration;homeland security,0.5835593938827515,fnn_roberta
+799,4,0,False,elections,0.35142236948013306,fnn_roberta
+12889,1,1,False,candidate biography;polls and public opinion,0.9629179239273071,fnn_roberta
+9311,1,1,False,immigration;crime,0.5865228176116943,fnn_roberta
+2,1,1,False,environment;climate change,0.6316511034965515,fnn_roberta
+4983,3,0,True,jobs,0.2243739515542984,fnn_roberta
+2677,0,1,False,small business;taxes,0.44739994406700134,fnn_roberta
+3903,1,1,False,homeland security;transportation,0.47865068912506104,fnn_roberta
+20984,1,1,False,economy;history;facebook fact-checks,0.613062858581543,fnn_roberta
+9994,5,0,False,state budget;transportation,0.23313842713832855,fnn_roberta
+22049,0,1,False,weather;facebook fact-checks,0.8667540550231934,fnn_roberta
+12547,4,0,False,welfare;marijuana,0.3224993050098419,fnn_roberta
+20491,2,1,False,climate change,0.36138126254081726,fnn_roberta
+5256,3,0,True,health care;message machine 2012,0.44492650032043457,fnn_roberta
+501,4,0,False,federal budget,0.751921534538269,fnn_roberta
+19784,1,1,False,constitutional amendments;public health;facebook fact-checks,0.7363235950469971,fnn_roberta
+10529,0,1,False,foreign policy;military;nuclear;terrorism,0.3885020315647125,fnn_roberta
+19108,1,1,False,elections;pundits;punditfact,0.4611380994319916,fnn_roberta
+22537,3,0,True,congress,0.7710255980491638,fnn_roberta
+22034,1,1,False,environment;race and ethnicity;facebook fact-checks,0.11001615226268768,fnn_roberta
+22358,1,1,False,children;facebook fact-checks;coronavirus,0.8066623210906982,fnn_roberta
+16249,3,0,True,health care,0.5944924354553223,fnn_roberta
+3304,4,0,False,labor;small business;workers,0.29279589653015137,fnn_roberta
+11931,0,1,False,candidate biography,0.8966140151023865,fnn_roberta
+15752,1,1,False,civil rights;punditfact,0.3464773893356323,fnn_roberta
+8910,4,0,False,education,0.23607566952705383,fnn_roberta
+17275,1,1,False,pop culture;facebook fact-checks;coronavirus,0.899739682674408,fnn_roberta
+15717,2,1,False,agriculture;bankruptcy;punditfact,0.5990160703659058,fnn_roberta
+16532,4,0,False,energy,0.3885020315647125,fnn_roberta
+11608,2,1,False,income;taxes;punditfact,0.4582274854183197,fnn_roberta
+20142,2,1,False,health care;public health;facebook fact-checks;coronavirus,0.015663649886846542,fnn_roberta
+6008,3,0,True,candidate biography;taxes,0.6734601855278015,fnn_roberta
+5849,3,0,True,jobs,0.23335674405097961,fnn_roberta
+3236,1,1,False,environment,0.44287747144699097,fnn_roberta
+17766,1,1,False,criminal justice;facebook fact-checks,0.9304267168045044,fnn_roberta
+9392,2,1,False,immigration;homeland security;iraq;terrorism,0.6748277544975281,fnn_roberta
+7091,3,0,True,environment;climate change;state budget;workers,0.2639431357383728,fnn_roberta
+3972,5,0,False,elections;redistricting,0.1071101501584053,fnn_roberta
+7210,3,0,True,civil rights;criminal justice;crime;guns,0.35548117756843567,fnn_roberta
+13011,0,1,False,fake news;punditfact,0.5032958388328552,fnn_roberta
+9418,1,1,False,ebola;iraq;foreign policy;military;public health;terrorism;punditfact,0.3293108344078064,fnn_roberta
+7068,5,0,False,guns,0.33313021063804626,fnn_roberta
+6474,4,0,False,campaign finance;criminal justice;crime,0.6522414088249207,fnn_roberta
+7107,5,0,False,consumer safety;corrections and updates;government regulation;regulation;states;supreme court;workers,0.6979049444198608,fnn_roberta
+15865,1,1,False,taxes,0.3021851181983948,fnn_roberta
+2610,4,0,False,elections,0.2831987142562866,fnn_roberta
+4981,3,0,True,state budget;taxes,0.26977625489234924,fnn_roberta
+4694,2,1,False,taxes,0.22488421201705933,fnn_roberta
+17789,1,1,False,crime;facebook fact-checks,0.8353157043457031,fnn_roberta
+19193,1,1,False,elections;facebook fact-checks,0.5330328941345215,fnn_roberta
+20020,2,1,False,facebook fact-checks,0.2820972800254822,fnn_roberta
+17328,0,1,False,fake news;facebook fact-checks;coronavirus,0.8555194735527039,fnn_roberta
+1716,4,0,False,immigration;pundits,0.3460438847541809,fnn_roberta
+13808,2,1,False,candidate biography;sexuality,0.3437202274799347,fnn_roberta
+22679,1,1,False,facebook fact-checks,0.16779744625091553,fnn_roberta
+5003,5,0,False,alcohol;drugs,0.5136684775352478,fnn_roberta
+1794,5,0,False,immigration,0.7788596153259277,fnn_roberta
+6964,5,0,False,environment,0.28083205223083496,fnn_roberta
+13523,1,1,False,congress,0.3968275785446167,fnn_roberta
+17913,4,0,False,coronavirus,0.24056825041770935,fnn_roberta
+12311,2,1,False,immigration;children;debt;deficit;economy;families;federal budget;health care;history;homeland security;jobs;legal issues;medicaid;medicare;retirement;social security,0.2333458513021469,fnn_roberta
+17822,1,1,False,terrorism;facebook fact-checks,0.8068906664848328,fnn_roberta
+9795,4,0,False,human rights;foreign policy,0.37143582105636597,fnn_roberta
+5678,2,1,False,environment;energy,0.49334755539894104,fnn_roberta
+8314,0,1,False,health care,0.49353063106536865,fnn_roberta
+18689,3,0,True,health care;medicare;health check,0.7578391432762146,fnn_roberta
+16795,1,1,False,elections;impeachment,0.8519220352172852,fnn_roberta
+12591,5,0,False,elections;history;homeland security;foreign policy,0.853241503238678,fnn_roberta
+22711,1,1,False,religion;facebook fact-checks,0.6991260647773743,fnn_roberta
+16090,1,1,False,climate change;facebook fact-checks,0.07996143400669098,fnn_roberta
+7728,5,0,False,environment;climate change;energy;transportation,0.07644214481115341,fnn_roberta
+22058,1,1,False,facebook fact-checks;coronavirus,0.2208041548728943,fnn_roberta
+8952,3,0,True,congress;race and ethnicity;religion;punditfact,0.31827983260154724,fnn_roberta
+14854,2,1,False,candidate biography;history,0.6598162651062012,fnn_roberta
+11956,4,0,False,global news service;economy;foreign policy,0.36840569972991943,fnn_roberta
+15692,3,0,True,immigration;federal budget,0.18546724319458008,fnn_roberta
+8954,4,0,False,homeland security;iraq;islam;military;terrorism,0.957277774810791,fnn_roberta
+11995,3,0,True,crime;population;public safety;urban,0.5269514322280884,fnn_roberta
+4280,3,0,True,trade,0.3618127703666687,fnn_roberta
+6550,1,1,False,federal budget;health care;medicare,0.2709803283214569,fnn_roberta
+10036,2,1,False,economy;jobs,0.443660706281662,fnn_roberta
+17583,0,1,False,coronavirus,0.7647598385810852,fnn_roberta
+17454,2,1,False,legal issues;technology;privacy issues;coronavirus,0.7117190361022949,fnn_roberta
+17904,5,0,False,coronavirus,0.44797343015670776,fnn_roberta
+12413,1,1,False,global news service;consumer safety;corrections and updates;public health,0.1852092146873474,fnn_roberta
+21480,1,1,False,crime;sexuality;facebook fact-checks;guns,0.6821371912956238,fnn_roberta
+14657,1,1,False,immigration;homeland security;crime,0.5582667589187622,fnn_roberta
+8162,3,0,True,corrections and updates;debt;financial regulation;health care;taxes,0.2252993881702423,fnn_roberta
+17611,1,1,False,coronavirus,0.6066732406616211,fnn_roberta
+3357,5,0,False,economy;jobs;labor;this week - abc news,0.37955087423324585,fnn_roberta
+9579,3,0,True,education;federal budget,0.20222647488117218,fnn_roberta
+2279,3,0,True,state budget,0.16224725544452667,fnn_roberta
+5263,1,1,False,abortion;health care,0.6220002174377441,fnn_roberta
+5984,4,0,False,economy;education,0.2557152211666107,fnn_roberta
+3225,0,1,False,criminal justice;jobs;labor;legal issues;crime,0.18908554315567017,fnn_roberta
+15983,0,1,False,fake news;facebook fact-checks,0.7319695949554443,fnn_roberta
+11477,5,0,False,economy;trade,0.2516189515590668,fnn_roberta
+10681,5,0,False,candidate biography;taxes,0.43770331144332886,fnn_roberta
+16360,5,0,False,health care;public health,0.7260372638702393,fnn_roberta
+18130,1,1,False,weather;facebook fact-checks,0.6656687259674072,fnn_roberta
+13572,2,1,False,elections;legal issues;punditfact,0.8764230012893677,fnn_roberta
+16853,0,1,False,medicare;social security;facebook fact-checks,0.3180878758430481,fnn_roberta
+5519,3,0,True,economy;jobs;workers,0.2780607044696808,fnn_roberta
+1135,4,0,False,economy,0.39475494623184204,fnn_roberta
+18830,0,1,False,elections;facebook fact-checks;florida,0.2078973650932312,fnn_roberta
+73,5,0,False,iraq,0.849597156047821,fnn_roberta
+3123,4,0,False,state budget,0.47250092029571533,fnn_roberta
+20860,0,1,False,immigration;border security;elections;health care,0.4258440136909485,fnn_roberta
+11546,4,0,False,elections;legal issues;states,0.815232515335083,fnn_roberta
+9959,4,0,False,criminal justice;crime;sexuality;women,0.5476455092430115,fnn_roberta
+14123,2,1,False,economy;jobs;taxes,0.23174458742141724,fnn_roberta
+16458,1,1,False,fake news;facebook fact-checks,0.4001045823097229,fnn_roberta
+13862,1,1,False,elections;redistricting,0.4273967146873474,fnn_roberta
+2062,5,0,False,message machine 2010;state budget,0.6784634590148926,fnn_roberta
+19912,0,1,False,congress;criminal justice;crime;military;facebook fact-checks,0.1373877376317978,fnn_roberta
+5707,4,0,False,deficit;federal budget,0.26088348031044006,fnn_roberta
+18418,1,1,False,facebook fact-checks,0.5724837779998779,fnn_roberta
+21354,1,1,False,pundits;technology;punditfact,0.7204911708831787,fnn_roberta
+9461,0,1,False,supreme court;guns,0.40165847539901733,fnn_roberta
+2564,3,0,True,economy;jobs;legal issues;message machine 2010;small business,0.8174651861190796,fnn_roberta
+5789,2,1,False,history,0.34251657128334045,fnn_roberta
+15515,1,1,False,immigration;fake news;homeland security;facebook fact-checks,0.7364953756332397,fnn_roberta
+18576,1,1,False,history;facebook fact-checks,0.5332759022712708,fnn_roberta
+11506,2,1,False,education,0.4645978808403015,fnn_roberta
+22393,4,0,False,crime;guns,0.5732006430625916,fnn_roberta
+17671,4,0,False,environment;coronavirus,0.6481741070747375,fnn_roberta
+12751,5,0,False,campaign finance;corrections and updates;ethics,0.8726732134819031,fnn_roberta
+12457,3,0,True,federal budget;veterans,0.26643332839012146,fnn_roberta
+4489,4,0,False,transportation,0.37975209951400757,fnn_roberta
+18486,1,1,False,crime;supreme court;taxes;facebook fact-checks,0.616070032119751,fnn_roberta
+14128,0,1,False,corrections and updates;fake news;pop culture;punditfact,0.9862841367721558,fnn_roberta
+3309,4,0,False,privacy issues;guns,0.49255427718162537,fnn_roberta
+19899,1,1,False,history;facebook fact-checks,0.475848913192749,fnn_roberta
+5087,5,0,False,elections,0.231570765376091,fnn_roberta
+22195,1,1,False,facebook fact-checks;ukraine;russia,0.5848047733306885,fnn_roberta
+20132,5,0,False,children;health care;public health;women,0.777595579624176,fnn_roberta
+21992,1,1,False,facebook fact-checks,0.3081902265548706,fnn_roberta
+2663,5,0,False,,0.3637598752975464,fnn_roberta
+8628,5,0,False,climate change;federal budget;science,0.14928317070007324,fnn_roberta
+13839,3,0,True,taxes,0.33064004778862,fnn_roberta
+11967,4,0,False,candidate biography;elections;history;polls and public opinion,0.2976166605949402,fnn_roberta
+14965,4,0,False,elections,0.50115966796875,fnn_roberta
+634,1,1,False,foreign policy,0.36744052171707153,fnn_roberta
+21658,4,0,False,abortion;health care,0.5685356259346008,fnn_roberta
+2585,2,1,False,,0.5187900066375732,fnn_roberta
+15916,1,1,False,elections;history;race and ethnicity;punditfact,0.62846440076828,fnn_roberta
+16950,1,1,False,debates;elections;facebook fact-checks,0.330626517534256,fnn_roberta
+20975,1,1,False,facebook fact-checks;coronavirus,0.9036349058151245,fnn_roberta
+23336,0,1,False,facebook fact-checks,0.9417614340782166,fnn_roberta
+6687,1,1,False,elections,0.2690194249153137,fnn_roberta
+22560,1,1,False,facebook fact-checks,0.8764230012893677,fnn_roberta
+479,3,0,True,candidate biography,0.7212035059928894,fnn_roberta
+14334,3,0,True,education,0.3201567232608795,fnn_roberta
+11164,0,1,False,corrections and updates;health care,0.277289479970932,fnn_roberta
+17349,3,0,True,disability;workers;facebook fact-checks,0.5116556286811829,fnn_roberta
+10610,2,1,False,federal budget;jobs;social security,0.31636926531791687,fnn_roberta
+2031,4,0,False,economy;small business,0.10984892398118973,fnn_roberta
+9761,5,0,False,criminal justice;punditfact,0.5454673171043396,fnn_roberta
+18991,1,1,False,public health;pundits;punditfact;coronavirus,0.7350714802742004,fnn_roberta
+13475,5,0,False,elections;history;legal issues;redistricting,0.7893961071968079,fnn_roberta
+16197,1,1,False,fake news;facebook fact-checks,0.6470180153846741,fnn_roberta
+6037,0,1,False,federal budget;health care;medicare;poverty;retirement,0.2203109860420227,fnn_roberta
+9824,2,1,False,environment;energy,0.10172321647405624,fnn_roberta
+3817,0,1,False,children;federal budget;health care;poverty;women;taxes,0.16184942424297333,fnn_roberta
+16081,4,0,False,sports;taxes,0.29009392857551575,fnn_roberta
+22602,1,1,False,china;facebook fact-checks,0.9337335228919983,fnn_roberta
+19508,1,1,False,public health;coronavirus;virginia,0.46672406792640686,fnn_roberta
+19289,1,1,False,environment;public health;water,0.42024266719818115,fnn_roberta
+16214,2,1,False,public safety,0.41241180896759033,fnn_roberta
+18943,2,1,False,candidate biography;religion,0.18010665476322174,fnn_roberta
+19236,0,1,False,facebook fact-checks,0.31675219535827637,fnn_roberta
+15024,2,1,False,congress;legal issues,0.74390709400177,fnn_roberta
+4602,2,1,False,gambling;poverty,0.5805898904800415,fnn_roberta
+6583,1,1,False,federal budget;medicare;message machine 2012;social security,0.11124120652675629,fnn_roberta
+14353,0,1,False,fake news;punditfact,0.9884250164031982,fnn_roberta
+6831,4,0,False,immigration,0.5336405038833618,fnn_roberta
+18597,1,1,False,lgbtq;religion;facebook fact-checks,0.7440989017486572,fnn_roberta
+10326,5,0,False,agriculture;children;federal budget,0.472257524728775,fnn_roberta
+19429,2,1,False,campaign finance;elections,0.15304216742515564,fnn_roberta
+20125,1,1,False,facebook fact-checks;coronavirus,0.15691065788269043,fnn_roberta
+18271,5,0,False,legal issues;wisconsin,0.6476728916168213,fnn_roberta
+3144,3,0,True,retirement;social security;state budget,0.22996723651885986,fnn_roberta
+9407,3,0,True,candidate biography;city budget;city government;message machine 2014,0.27623268961906433,fnn_roberta
+8021,3,0,True,education;unions,0.29624053835868835,fnn_roberta
+12777,0,1,False,elections;government regulation;voting record,0.7449811697006226,fnn_roberta
+22848,2,1,False,crime;lgbtq,0.5227503776550293,fnn_roberta
+3833,1,1,False,redistricting,0.6248087286949158,fnn_roberta
+2642,0,1,False,deficit;economy;taxes,0.48456302285194397,fnn_roberta
+2001,0,1,False,elections,0.7951813340187073,fnn_roberta
+11353,2,1,False,immigration,0.32253265380859375,fnn_roberta
+17780,0,1,False,public safety;facebook fact-checks,0.7857609391212463,fnn_roberta
+1522,3,0,True,energy,0.5943747162818909,fnn_roberta
+18485,3,0,True,elections;taxes,0.6017106175422668,fnn_roberta
+12230,4,0,False,health care;public health,0.5308445692062378,fnn_roberta
+5989,4,0,False,pensions;retirement,0.3424203097820282,fnn_roberta
+14521,0,1,False,congress,0.15002882480621338,fnn_roberta
+11411,4,0,False,elections;legal issues;race and ethnicity,0.48590460419654846,fnn_roberta
+70,3,0,True,iraq,0.2731742858886719,fnn_roberta
+22335,1,1,False,facebook fact-checks;coronavirus,0.40874868631362915,fnn_roberta
+12015,5,0,False,guns,0.5790433287620544,fnn_roberta
+8054,5,0,False,health care;public health,0.2475096583366394,fnn_roberta
+2199,4,0,False,elections;history;pundits;this week - abc news,0.3822711408138275,fnn_roberta
+13055,4,0,False,economy;states,0.19206534326076508,fnn_roberta
+17448,0,1,False,facebook fact-checks;coronavirus,0.7999507188796997,fnn_roberta
+6773,5,0,False,education;state budget,0.3481186032295227,fnn_roberta
+15008,5,0,False,candidate biography;city budget;city government,0.19930800795555115,fnn_roberta
+10387,1,1,False,military;nuclear,0.6316084861755371,fnn_roberta
+878,1,1,False,abortion,0.14820122718811035,fnn_roberta
+2984,5,0,False,abortion,0.6059885025024414,fnn_roberta
+3736,4,0,False,health care;small business;stimulus;taxes,0.29052144289016724,fnn_roberta
+3284,3,0,True,economy,0.2905026078224182,fnn_roberta
+22479,2,1,False,abortion,0.15728241205215454,fnn_roberta
+14946,3,0,True,children;elections;legal issues,0.37949338555336,fnn_roberta
+1355,3,0,True,federal budget;stimulus,0.21812759339809418,fnn_roberta
+5586,4,0,False,transportation,0.29913556575775146,fnn_roberta
+11123,4,0,False,economy;income,0.36940035223960876,fnn_roberta
+8982,3,0,True,campaign finance;ethics;income;transparency,0.6276374459266663,fnn_roberta
+15352,2,1,False,crime,0.2626704275608063,fnn_roberta
+3942,3,0,True,,0.3179885745048523,fnn_roberta
+19231,1,1,False,energy;facebook fact-checks,0.7609172463417053,fnn_roberta
+382,2,1,False,taxes,0.4670279026031494,fnn_roberta
+3360,5,0,False,criminal justice;crime;state budget,0.3139584958553314,fnn_roberta
+13731,5,0,False,congress;disability;legal issues,0.4808443486690521,fnn_roberta
+7797,3,0,True,economy;jobs,0.4053898751735687,fnn_roberta
+9640,4,0,False,elections;women,0.51994788646698,fnn_roberta
+16075,1,1,False,civil rights;history;facebook fact-checks,0.4664810299873352,fnn_roberta
+3164,4,0,False,abortion,0.6797967553138733,fnn_roberta
+21093,3,0,True,environment;economy;trade;taxes,0.4670279026031494,fnn_roberta
+6197,3,0,True,education,0.1881747543811798,fnn_roberta
+7146,3,0,True,city government;transparency,0.2142595499753952,fnn_roberta
+5082,2,1,False,economy;labor;states;unions;workers,0.31887444853782654,fnn_roberta
+3704,3,0,True,abortion,0.9007918834686279,fnn_roberta
+15511,0,1,False,legal issues,0.8763172030448914,fnn_roberta
+15895,4,0,False,abortion,0.7481223940849304,fnn_roberta
+11669,0,1,False,polls and public opinion;women,0.46241235733032227,fnn_roberta
+7446,1,1,False,pensions,0.5667979717254639,fnn_roberta
+1084,5,0,False,abortion;health care,0.3046813905239105,fnn_roberta
+21701,1,1,False,facebook fact-checks,0.9709919095039368,fnn_roberta
+7768,5,0,False,education;state budget,0.2926521599292755,fnn_roberta
+6250,2,1,False,city budget;city government;debt;deficit;economy;legal issues;transparency,0.606381893157959,fnn_roberta
+10650,0,1,False,abortion;women,0.6944581270217896,fnn_roberta
+7196,4,0,False,economy;jobs;states,0.4313446283340454,fnn_roberta
+13137,3,0,True,bipartisanship;congress;health care,0.1652560532093048,fnn_roberta
+20007,0,1,False,elections;facebook fact-checks,0.23200549185276031,fnn_roberta
+17866,0,1,False,civil rights;facebook fact-checks,0.8993868231773376,fnn_roberta
+2717,1,1,False,state budget,0.07280132919549942,fnn_roberta
+4939,4,0,False,health care;legal issues,0.25701841711997986,fnn_roberta
+17467,3,0,True,technology;facebook fact-checks;coronavirus,0.31035465002059937,fnn_roberta
+2036,4,0,False,stimulus,0.0507759191095829,fnn_roberta
+8948,4,0,False,candidate biography;legal issues,0.6403548121452332,fnn_roberta
+14103,1,1,False,economy;jobs,0.20511703193187714,fnn_roberta
+17639,1,1,False,fake news;facebook fact-checks,0.524394690990448,fnn_roberta
+3646,3,0,True,agriculture;gas prices,0.1025291457772255,fnn_roberta
+20159,1,1,False,afghanistan;facebook fact-checks,0.8100660443305969,fnn_roberta
+17863,1,1,False,civil rights;facebook fact-checks,0.7836575508117676,fnn_roberta
+20653,1,1,False,public health;facebook fact-checks;coronavirus,0.15720152854919434,fnn_roberta
+2778,5,0,False,criminal justice;state budget,0.42847251892089844,fnn_roberta
+5902,2,1,False,health care,0.41270768642425537,fnn_roberta
+8631,2,1,False,bipartisanship;campaign finance;candidate biography,0.5512717962265015,fnn_roberta
+11645,4,0,False,bankruptcy;corrections and updates;punditfact,0.34835413098335266,fnn_roberta
+19177,1,1,False,facebook fact-checks;punditfact,0.3847676217556,fnn_roberta
+23331,1,1,False,environment;consumer safety;energy,0.053280044347047806,fnn_roberta
+291,3,0,True,military,0.3646078407764435,fnn_roberta
+14754,5,0,False,income;state budget;taxes,0.2183775156736374,fnn_roberta
+6807,0,1,False,economy;tourism;transportation,0.3150029182434082,fnn_roberta
+9890,4,0,False,guns,0.7520239949226379,fnn_roberta
+14855,1,1,False,fake news;crime;punditfact,0.991355836391449,fnn_roberta
+5405,0,1,False,energy;gas prices,0.4843190908432007,fnn_roberta
+14040,4,0,False,economy;states,0.2958907186985016,fnn_roberta
+1400,3,0,True,health care,0.3245079517364502,fnn_roberta
+19868,2,1,False,redistricting,0.6706217527389526,fnn_roberta
+18577,2,1,False,city budget;crime,0.6692857146263123,fnn_roberta
+3585,3,0,True,economy;families,0.24786792695522308,fnn_roberta
+1495,5,0,False,candidate biography,0.33357784152030945,fnn_roberta
+1260,4,0,False,federal budget;florida,0.16990457475185394,fnn_roberta
+11443,5,0,False,criminal justice,0.40107184648513794,fnn_roberta
+11310,4,0,False,education;state budget;taxes,0.33497005701065063,fnn_roberta
+19892,3,0,True,border security;drugs;homeland security,0.5237857699394226,fnn_roberta
+17023,1,1,False,public health;facebook fact-checks;coronavirus,0.1791173815727234,fnn_roberta
+18627,5,0,False,north carolina;coronavirus,0.3450500965118408,fnn_roberta
+10725,4,0,False,energy;trade,0.7273707389831543,fnn_roberta
+1193,5,0,False,abortion;health care,0.3210274875164032,fnn_roberta
+1123,2,1,False,elections,0.42274293303489685,fnn_roberta
+11797,3,0,True,economy;jobs;poverty,0.31708255410194397,fnn_roberta
+6526,4,0,False,china;debates;pensions;taxes,0.5086660981178284,fnn_roberta
+15877,0,1,False,fake news;facebook fact-checks,0.48553869128227234,fnn_roberta
+21671,0,1,False,facebook fact-checks,0.8807458281517029,fnn_roberta
+19251,4,0,False,state budget,0.4195290505886078,fnn_roberta
+19242,1,1,False,elections;crime;pundits;punditfact;jan. 6,0.5905430912971497,fnn_roberta
+8209,0,1,False,transportation,0.3802697956562042,fnn_roberta
+11532,4,0,False,debt;economy;education,0.13189834356307983,fnn_roberta
+15648,1,1,False,immigration;homeland security,0.3230513334274292,fnn_roberta
+16805,0,1,False,public safety;guns,0.50201416015625,fnn_roberta
+17540,3,0,True,race and ethnicity;public health;coronavirus,0.4141286015510559,fnn_roberta
+11527,3,0,True,agriculture;human rights;poverty;workers,0.17171993851661682,fnn_roberta
+9455,2,1,False,corrections and updates;education;regulation,0.2529948949813843,fnn_roberta
+5326,3,0,True,congress;elections;stimulus,0.19049803912639618,fnn_roberta
+830,1,1,False,economy;stimulus,0.3201766312122345,fnn_roberta
+20968,1,1,False,criminal justice;elections;foreign policy;pundits;technology;punditfact,0.8757338523864746,fnn_roberta
+21000,1,1,False,science;facebook fact-checks;coronavirus,0.24296119809150696,fnn_roberta
+11412,5,0,False,drugs,0.48889341950416565,fnn_roberta
+7945,2,1,False,education,0.4204806089401245,fnn_roberta
+3230,5,0,False,economy;poverty;state budget,0.4940188527107239,fnn_roberta
+15153,0,1,False,legal issues;facebook fact-checks,0.3534560799598694,fnn_roberta
+8822,5,0,False,message machine 2014;voting record,0.3582969009876251,fnn_roberta
+19372,1,1,False,facebook fact-checks,0.9723359942436218,fnn_roberta
+7812,0,1,False,health care;privacy issues,0.5831440091133118,fnn_roberta
+5341,4,0,False,history;taxes,0.3854903280735016,fnn_roberta
+15253,3,0,True,health care,0.36064383387565613,fnn_roberta
+6466,3,0,True,agriculture;taxes,0.4767623543739319,fnn_roberta
+7485,4,0,False,health care;lgbtq;marriage;state budget;women;workers,0.4501780867576599,fnn_roberta
+22062,1,1,False,energy;facebook fact-checks,0.22242555022239685,fnn_roberta
+5489,3,0,True,city government;message machine 2012;women,0.25652194023132324,fnn_roberta
+8796,4,0,False,county government;elections;infrastructure,0.19320446252822876,fnn_roberta
+9725,4,0,False,immigration;history,0.5582065582275391,fnn_roberta
+20959,1,1,False,health care;public health;facebook fact-checks;coronavirus,0.8180474042892456,fnn_roberta
+16469,2,1,False,environment;natural disasters ;facebook fact-checks,0.4881614148616791,fnn_roberta
+1940,5,0,False,environment;energy;oil spill,0.3566426932811737,fnn_roberta
+19838,0,1,False,legal issues;military;facebook fact-checks,0.7707668542861938,fnn_roberta
+10463,5,0,False,criminal justice;crime;taxes,0.3278296887874603,fnn_roberta
+7455,2,1,False,immigration;economy;education;state budget;workers;taxes,0.45078244805336,fnn_roberta
+10666,2,1,False,history;taxes,0.07046359032392502,fnn_roberta
+7875,3,0,True,abortion,0.735214114189148,fnn_roberta
+13791,3,0,True,legal issues;race and ethnicity,0.5195822715759277,fnn_roberta
+14834,1,1,False,jobs,0.32758763432502747,fnn_roberta
+9498,3,0,True,education;state budget,0.3558868169784546,fnn_roberta
+4850,4,0,False,economy;jobs,0.26123079657554626,fnn_roberta
+9018,4,0,False,health care;supreme court;punditfact,0.7476850152015686,fnn_roberta
+17689,0,1,False,facebook fact-checks,0.8772666454315186,fnn_roberta
+16257,1,1,False,immigration;census;punditfact,0.7142794132232666,fnn_roberta
+19519,1,1,False,environment;consumer safety;facebook fact-checks,0.3412531018257141,fnn_roberta
+9452,2,1,False,education;federal budget,0.4431183934211731,fnn_roberta
+4703,0,1,False,history;pop culture;pundits;religion,0.2596730589866638,fnn_roberta
+13722,1,1,False,infrastructure,0.2534392774105072,fnn_roberta
+20797,1,1,False,facebook fact-checks,0.8568122982978821,fnn_roberta
+6295,5,0,False,education;population,0.3639293909072876,fnn_roberta
+3551,4,0,False,immigration;crime,0.3707093894481659,fnn_roberta
+8398,4,0,False,jobs,0.6555565595626831,fnn_roberta
+11684,4,0,False,abortion;immigration;health care;human rights;islam;foreign policy;religion;terrorism;guns,0.46050116419792175,fnn_roberta
+12054,4,0,False,candidate biography;trade,0.3692013621330261,fnn_roberta
+17509,2,1,False,alcohol;coronavirus,0.33182305097579956,fnn_roberta
+3125,1,1,False,labor;state budget,0.20900514721870422,fnn_roberta
+11732,4,0,False,history;taxes;punditfact,0.6075467467308044,fnn_roberta
+3015,3,0,True,environment,0.2866932153701782,fnn_roberta
+10692,3,0,True,gas prices;taxes,0.641394317150116,fnn_roberta
+3089,1,1,False,economy;federal budget,0.2986239790916443,fnn_roberta
+3920,3,0,True,deficit;federal budget;social security,0.279779314994812,fnn_roberta
+22485,2,1,False,facebook fact-checks;jan. 6,0.1347474455833435,fnn_roberta
+18161,3,0,True,social security;taxes;facebook fact-checks,0.23737698793411255,fnn_roberta
+10930,3,0,True,health care;punditfact,0.40892574191093445,fnn_roberta
+3152,4,0,False,immigration;education,0.4399277865886688,fnn_roberta
+2636,4,0,False,criminal justice;crime;public safety,0.3750338554382324,fnn_roberta
+8077,3,0,True,state budget,0.3002115488052368,fnn_roberta
+6904,3,0,True,drugs;health care;marijuana,0.6360282301902771,fnn_roberta
+12568,3,0,True,labor;women,0.43047651648521423,fnn_roberta
+11978,2,1,False,campaign finance,0.5409238338470459,fnn_roberta
+17054,1,1,False,corrections and updates;public health;facebook fact-checks;coronavirus,0.31523507833480835,fnn_roberta
+15047,0,1,False,immigration;crime,0.5497010350227356,fnn_roberta
+1871,4,0,False,immigration;this week - abc news;workers,0.31031543016433716,fnn_roberta
+19308,2,1,False,health check;coronavirus,0.6201041340827942,fnn_roberta
+17801,1,1,False,fake news,0.9465966820716858,fnn_roberta
+5979,0,1,False,congress;transportation,0.264583945274353,fnn_roberta
+14599,3,0,True,education;income;jobs,0.18920256197452545,fnn_roberta
+12762,5,0,False,criminal justice;education;crime;state budget;states,0.4175683259963989,fnn_roberta
+18086,1,1,False,homeland security;facebook fact-checks,0.9764904975891113,fnn_roberta
+3294,5,0,False,children;consumer safety,0.5239684581756592,fnn_roberta
+20541,1,1,False,public health;coronavirus,0.5435296297073364,fnn_roberta
+13000,4,0,False,criminal justice;crime,0.571647047996521,fnn_roberta
+7113,5,0,False,immigration,0.3790909945964813,fnn_roberta
+11789,2,1,False,income,0.4532618820667267,fnn_roberta
+16637,0,1,False,crime,0.17816808819770813,fnn_roberta
+20362,0,1,False,education;public safety,0.7820805311203003,fnn_roberta
+13675,0,1,False,fake news;punditfact,0.5093982815742493,fnn_roberta
+20513,2,1,False,jan. 6,0.6882851123809814,fnn_roberta
+13077,3,0,True,trade,0.4807834029197693,fnn_roberta
+4572,2,1,False,income;small business;taxes,0.40615516901016235,fnn_roberta
+21876,0,1,False,elections;legal issues;supreme court,0.5763035416603088,fnn_roberta
+14311,2,1,False,elections;guns,0.29969412088394165,fnn_roberta
+16543,2,1,False,criminal justice;impeachment;foreign policy;punditfact,0.9464978575706482,fnn_roberta
+20186,1,1,False,public health;facebook fact-checks;coronavirus,0.824603259563446,fnn_roberta
+23185,2,1,False,,0.865195631980896,fnn_roberta
+19077,2,1,False,elections;facebook fact-checks,0.5043334364891052,fnn_roberta
+19359,1,1,False,lgbtq;facebook fact-checks,0.4892594516277313,fnn_roberta
+5324,3,0,True,jobs,0.28422820568084717,fnn_roberta
+20114,3,0,True,elections;government regulation;public health;facebook fact-checks;coronavirus,0.677087128162384,fnn_roberta
+15366,5,0,False,economy;housing,0.19752183556556702,fnn_roberta
+2010,5,0,False,candidate biography;elections;message machine 2010,0.4051545262336731,fnn_roberta
+22295,1,1,False,elections,0.7040838003158569,fnn_roberta
+11876,2,1,False,candidate biography;elections,0.7408780455589294,fnn_roberta
+2160,5,0,False,health care;taxes,0.3464031219482422,fnn_roberta
+21512,1,1,False,education;public safety;facebook fact-checks;guns,0.2848743498325348,fnn_roberta
+8583,3,0,True,education;lgbtq,0.30243614315986633,fnn_roberta
+18189,2,1,False,elections;race and ethnicity,0.7101511359214783,fnn_roberta
+4881,1,1,False,bipartisanship;message machine 2012;voting record,0.3768523931503296,fnn_roberta
+15043,2,1,False,taxes,0.6359434723854065,fnn_roberta
+7716,1,1,False,campaign finance;ethics;history,0.5435901880264282,fnn_roberta
+4003,5,0,False,deficit;federal budget,0.27456405758857727,fnn_roberta
+11663,2,1,False,abortion,0.5729617476463318,fnn_roberta
+18758,3,0,True,health care;supreme court;iowa,0.22253113985061646,fnn_roberta
+6878,5,0,False,state budget,0.25609874725341797,fnn_roberta
+21158,1,1,False,facebook fact-checks;ukraine;russia,0.3681217133998871,fnn_roberta
+8699,2,1,False,pundits;punditfact,0.6718474626541138,fnn_roberta
+17135,2,1,False,crime,0.342557817697525,fnn_roberta
+18229,1,1,False,corrections and updates;facebook fact-checks,0.8355170488357544,fnn_roberta
+2064,1,1,False,immigration;message machine 2010,0.6554463505744934,fnn_roberta
+20251,3,0,True,elections;facebook fact-checks;punditfact,0.6905102133750916,fnn_roberta
+6677,5,0,False,taxes,0.16769517958164215,fnn_roberta
+471,5,0,False,elections;ethics,0.47871163487434387,fnn_roberta
+16776,0,1,False,candidate biography;facebook fact-checks,0.28458842635154724,fnn_roberta
+15246,2,1,False,energy;taxes,0.37433314323425293,fnn_roberta
+19521,5,0,False,congress;facebook fact-checks;florida,0.1848042756319046,fnn_roberta
+5123,4,0,False,disability;health care,0.48858842253685,fnn_roberta
+17550,5,0,False,elections;coronavirus,0.45150789618492126,fnn_roberta
+379,1,1,False,iraq,0.7564812898635864,fnn_roberta
+22743,0,1,False,city government;race and ethnicity,0.875308096408844,fnn_roberta
+18724,4,0,False,drugs;public health,0.4169747233390808,fnn_roberta
+12689,5,0,False,city government;elections;states,0.20238405466079712,fnn_roberta
+3936,4,0,False,deficit;federal budget;polls and public opinion,0.42161136865615845,fnn_roberta
+9739,3,0,True,sports,0.5065914392471313,fnn_roberta
+9375,5,0,False,iraq;terrorism;punditfact,0.6897890567779541,fnn_roberta
+1804,0,1,False,afghanistan;military;pundits,0.3548102378845215,fnn_roberta
+14708,2,1,False,city budget;education,0.20042072236537933,fnn_roberta
+3771,2,1,False,elections,0.47651877999305725,fnn_roberta
+14648,0,1,False,fake news;punditfact,0.9184802770614624,fnn_roberta
+14853,1,1,False,fake news;crime,0.46265512704849243,fnn_roberta
+443,3,0,True,energy,0.4173605442047119,fnn_roberta
+18510,1,1,False,debates;health care;punditfact,0.5959041118621826,fnn_roberta
+13081,0,1,False,fake news;punditfact,0.8274450302124023,fnn_roberta
+2365,2,1,False,crime;message machine 2010,0.4059196412563324,fnn_roberta
+12998,3,0,True,congress;supreme court,0.48944249749183655,fnn_roberta
+19045,0,1,False,coronavirus,0.8733229041099548,fnn_roberta
+14075,3,0,True,legal issues;women,0.5203744769096375,fnn_roberta
+19128,1,1,False,military;facebook fact-checks,0.5571828484535217,fnn_roberta
+22264,4,0,False,energy,0.20738521218299866,fnn_roberta
+17446,0,1,False,elections,0.3208213150501251,fnn_roberta
+4198,4,0,False,environment;income,0.0463998056948185,fnn_roberta
+2218,0,1,False,message machine 2010;social security,0.5203135013580322,fnn_roberta
+13412,2,1,False,civil rights;elections;government regulation;states,0.5249426960945129,fnn_roberta
+11638,2,1,False,drugs;government regulation;regulation;science;marijuana,0.4602889120578766,fnn_roberta
+14612,3,0,True,immigration;education;homeland security,0.47791963815689087,fnn_roberta
+4949,5,0,False,voting record,0.44595175981521606,fnn_roberta
+13955,5,0,False,housing;recreation,0.20605404675006866,fnn_roberta
+19523,1,1,False,public health;facebook fact-checks;coronavirus,0.5240902304649353,fnn_roberta
+12181,4,0,False,elections;legal issues;redistricting;states,0.45048025250434875,fnn_roberta
+4990,3,0,True,history;taxes,0.24936726689338684,fnn_roberta
+20325,2,1,False,national;congress;federal budget;arizona,0.24061286449432373,fnn_roberta
+17344,2,1,False,coronavirus,0.37416163086891174,fnn_roberta
+803,1,1,False,health care,0.303867369890213,fnn_roberta
+13874,0,1,False,fake news;punditfact,0.9203612804412842,fnn_roberta
+16680,1,1,False,fake news;history;facebook fact-checks,0.4916999638080597,fnn_roberta
+15786,4,0,False,income,0.4296088218688965,fnn_roberta
+13120,2,1,False,corporations;health care;income;taxes,0.4302670359611511,fnn_roberta
+23302,1,1,False,immigration;children;criminal justice;facebook fact-checks,0.48553869128227234,fnn_roberta
+171,4,0,False,taxes,0.27833035588264465,fnn_roberta
+5976,5,0,False,state budget,0.25994303822517395,fnn_roberta
+13351,1,1,False,history,0.1146160438656807,fnn_roberta
+15000,0,1,False,education;fake news;punditfact,0.08973339200019836,fnn_roberta
+22356,1,1,False,immigration;facebook fact-checks,0.5285942554473877,fnn_roberta
+10470,4,0,False,income;labor;women;workers,0.28717243671417236,fnn_roberta
+22433,1,1,False,public health;sports;facebook fact-checks;coronavirus,0.5106795430183411,fnn_roberta
+20255,0,1,False,elections,0.28951606154441833,fnn_roberta
+9657,1,1,False,health care,0.8244265913963318,fnn_roberta
+7494,5,0,False,agriculture;poverty,0.20967188477516174,fnn_roberta
+5465,3,0,True,economy;families,0.4484263062477112,fnn_roberta
+12390,3,0,True,criminal justice,0.4251278042793274,fnn_roberta
+9008,3,0,True,history;wealth;punditfact,0.5029296278953552,fnn_roberta
+15374,2,1,False,health care,0.5276816487312317,fnn_roberta
+21515,0,1,False,elections,0.49249324202537537,fnn_roberta
+16576,1,1,False,fake news;punditfact,0.7556426525115967,fnn_roberta
+6906,3,0,True,criminal justice;crime;government regulation;guns,0.6440012454986572,fnn_roberta
+7642,5,0,False,health care,0.3080991506576538,fnn_roberta
+8199,3,0,True,punditfact,0.8134608268737793,fnn_roberta
+22232,0,1,False,crime;facebook fact-checks,0.8035594820976257,fnn_roberta
+19417,1,1,False,facebook fact-checks;punditfact,0.8345755338668823,fnn_roberta
+15391,3,0,True,economy;jobs;guns,0.2696545720100403,fnn_roberta
+16479,0,1,False,fake news;facebook fact-checks,0.642993152141571,fnn_roberta
+20751,0,1,False,,0.3588443994522095,fnn_roberta
+4582,3,0,True,health care,0.4509637951850891,fnn_roberta
+2866,0,1,False,health care;state budget;states,0.26579707860946655,fnn_roberta
+4560,1,1,False,elections,0.37417590618133545,fnn_roberta
+16604,5,0,False,foreign policy;military;punditfact,0.536737859249115,fnn_roberta
+17731,0,1,False,coronavirus;pennsylvania,0.3703392446041107,fnn_roberta
+18416,0,1,False,supreme court;facebook fact-checks,0.8881781101226807,fnn_roberta
+22500,0,1,False,facebook fact-checks,0.49481216073036194,fnn_roberta
+23249,1,1,False,public health;facebook fact-checks,0.7312985062599182,fnn_roberta
+4887,4,0,False,city budget;state budget;unions,0.19295722246170044,fnn_roberta
+15108,3,0,True,criminal justice;crime,0.24058496952056885,fnn_roberta
+15207,1,1,False,population;veterans,0.37393298745155334,fnn_roberta
+11661,1,1,False,city budget;city government;transportation;taxes,0.4379436671733856,fnn_roberta
+470,2,1,False,economy,0.3644382059574127,fnn_roberta
+971,5,0,False,consumer safety,0.3355821669101715,fnn_roberta
+1087,4,0,False,health care,0.3754345178604126,fnn_roberta
+15148,4,0,False,congress,0.4854167401790619,fnn_roberta
+14104,0,1,False,elections;fake news;punditfact,0.5651187300682068,fnn_roberta
+10364,3,0,True,criminal justice;crime;punditfact,0.31968361139297485,fnn_roberta
+2566,5,0,False,economy;jobs;stimulus,0.30699917674064636,fnn_roberta
+19584,1,1,False,facebook fact-checks,0.2920902371406555,fnn_roberta
+3538,5,0,False,state budget,0.228006049990654,fnn_roberta
+8482,4,0,False,economy;population;poverty,0.5265253186225891,fnn_roberta
+1358,1,1,False,patriotism,0.07227573543787003,fnn_roberta
+8296,0,1,False,federal budget;crime;medicaid;medicare;welfare;taxes,0.3893723785877228,fnn_roberta
+2382,2,1,False,taxes,0.22322887182235718,fnn_roberta
+1563,3,0,True,ethics;human rights;military,0.14257478713989258,fnn_roberta
+22434,3,0,True,health care,0.5664382576942444,fnn_roberta
+18137,4,0,False,coronavirus,0.21280403435230255,fnn_roberta
+9694,2,1,False,health care,0.2556382417678833,fnn_roberta
+6976,5,0,False,history;sports,0.5045164823532104,fnn_roberta
+13068,3,0,True,health care,0.5088491439819336,fnn_roberta
+7725,1,1,False,guns,0.5821940898895264,fnn_roberta
+14486,2,1,False,ethics,0.7412176728248596,fnn_roberta
+12072,4,0,False,families;jobs;women,0.5368592739105225,fnn_roberta
+19444,1,1,False,pundits;facebook fact-checks,0.2418137490749359,fnn_roberta
+1946,3,0,True,legal issues,0.07713444530963898,fnn_roberta
+7093,1,1,False,public safety,0.9014011025428772,fnn_roberta
+2798,2,1,False,human rights;crime,0.3077414631843567,fnn_roberta
+10038,1,1,False,immigration;taxes,0.34892240166664124,fnn_roberta
+4103,1,1,False,federal budget,0.6104534864425659,fnn_roberta
+12835,1,1,False,fake news;punditfact,0.7626893520355225,fnn_roberta
+16794,2,1,False,corrections and updates;poverty,0.17370830476284027,fnn_roberta
+8245,5,0,False,economy;jobs;labor,0.49011358618736267,fnn_roberta
+4665,1,1,False,health care;public health;states;supreme court,0.6358727812767029,fnn_roberta
+7780,1,1,False,education,0.1887909173965454,fnn_roberta
+20651,1,1,False,facebook fact-checks;coronavirus,0.6951957941055298,fnn_roberta
+6774,4,0,False,crime;guns,0.7010099291801453,fnn_roberta
+4959,1,1,False,infrastructure;transportation,0.10634206980466843,fnn_roberta
+17759,2,1,False,coronavirus;pennsylvania,0.5118386149406433,fnn_roberta
+10897,3,0,True,poverty,0.5655386447906494,fnn_roberta
+17761,3,0,True,food;coronavirus,0.482368141412735,fnn_roberta
+21739,1,1,False,climate change;weather;facebook fact-checks,0.8238604664802551,fnn_roberta
+4036,3,0,True,deficit;federal budget;history,0.24484793841838837,fnn_roberta
+10361,3,0,True,religion;punditfact,0.8299749493598938,fnn_roberta
+20955,0,1,False,facebook fact-checks,0.8403244614601135,fnn_roberta
+1739,5,0,False,women,0.23036739230155945,fnn_roberta
+9830,4,0,False,education,0.334548681974411,fnn_roberta
+8720,3,0,True,civil rights;elections,0.44420307874679565,fnn_roberta
+14031,0,1,False,fake news;religion;punditfact,0.7055314779281616,fnn_roberta
+15638,4,0,False,education,0.24876224994659424,fnn_roberta
+3368,4,0,False,ethics;federal budget;voting record;workers,0.4843800961971283,fnn_roberta
+5273,3,0,True,message machine 2012;transportation,0.5186071395874023,fnn_roberta
+19127,0,1,False,elections;pennsylvania;jan. 6,0.8780530691146851,fnn_roberta
+2551,3,0,True,florida amendments,0.3609394133090973,fnn_roberta
+1473,3,0,True,federal budget;health care,0.10101157426834106,fnn_roberta
+6875,0,1,False,guns,0.568355917930603,fnn_roberta
+4051,2,1,False,education;state budget,0.33315736055374146,fnn_roberta
+11456,1,1,False,elections,0.8609547019004822,fnn_roberta
+1705,1,1,False,legal issues;message machine 2010,0.2112540453672409,fnn_roberta
+308,3,0,True,federal budget,0.3854035437107086,fnn_roberta
+7666,1,1,False,taxes,0.22083565592765808,fnn_roberta
+15723,0,1,False,terrorism;veterans;facebook fact-checks,0.2966797351837158,fnn_roberta
+5533,4,0,False,candidate biography;civil rights;supreme court;women,0.4405896067619324,fnn_roberta
+11856,2,1,False,guns,0.42560523748397827,fnn_roberta
+12207,3,0,True,immigration,0.6207078099250793,fnn_roberta
+7418,1,1,False,debt;economy;education,0.3529402017593384,fnn_roberta
+18983,1,1,False,elections,0.5835593938827515,fnn_roberta
+10306,5,0,False,health care;punditfact,0.2661605179309845,fnn_roberta
+13218,1,1,False,civil rights;government regulation;lgbtq;sexuality;states,0.45132651925086975,fnn_roberta
+13095,0,1,False,fake news;punditfact,0.8845389485359192,fnn_roberta
+12718,4,0,False,legal issues;military;negative campaigning;patriotism;veterans,0.6747139096260071,fnn_roberta
+17118,4,0,False,children;families;health care;women,0.3925114870071411,fnn_roberta
+1727,1,1,False,foreign policy;pundits;this week - abc news,0.5491570830345154,fnn_roberta
+23006,1,1,False,facebook fact-checks;health check,0.35149887204170227,fnn_roberta
+5021,3,0,True,economy;jobs,0.3324390947818756,fnn_roberta
+19283,2,1,False,energy;government regulation;facebook fact-checks,0.22265787422657013,fnn_roberta
+18296,0,1,False,criminal justice;federal budget,0.11008787900209427,fnn_roberta
+1184,4,0,False,health care,0.46004629135131836,fnn_roberta
+21019,1,1,False,environment;climate change;facebook fact-checks,0.9152424335479736,fnn_roberta
+16488,1,1,False,crime;public safety;guns,0.6915233731269836,fnn_roberta
+12128,2,1,False,city government;corrections and updates;transportation,0.36096760630607605,fnn_roberta
+12509,2,1,False,campaign finance,0.09451042860746384,fnn_roberta
+8247,0,1,False,climate change;weather;punditfact,0.7288327217102051,fnn_roberta
+18123,1,1,False,facebook fact-checks;coronavirus,0.8319978713989258,fnn_roberta
+14661,1,1,False,fake news;punditfact,0.9884918928146362,fnn_roberta
+7762,4,0,False,small business;taxes,0.3337949514389038,fnn_roberta
+19905,1,1,False,facebook fact-checks,0.6423904299736023,fnn_roberta
+2167,4,0,False,environment,0.1465141326189041,fnn_roberta
+16211,2,1,False,education;race and ethnicity,0.4723183810710907,fnn_roberta
+8472,0,1,False,polls and public opinion;punditfact,0.37126484513282776,fnn_roberta
+8102,5,0,False,punditfact,0.6114979386329651,fnn_roberta
+11474,4,0,False,jobs,0.6498078107833862,fnn_roberta
+494,2,1,False,taxes,0.22691208124160767,fnn_roberta
+22652,0,1,False,facebook fact-checks,0.43614163994789124,fnn_roberta
+4290,5,0,False,labor;unions,0.13117322325706482,fnn_roberta
+8179,1,1,False,lgbtq;religion;workers,0.37995338439941406,fnn_roberta
+14652,3,0,True,jobs,0.4251278042793274,fnn_roberta
+5481,2,1,False,message machine 2012;taxes,0.3447191119194031,fnn_roberta
+5138,1,1,False,drugs;welfare,0.8738621473312378,fnn_roberta
+17428,3,0,True,economy;jobs;public health;facebook fact-checks;coronavirus,0.41786524653434753,fnn_roberta
+17673,1,1,False,public health;facebook fact-checks;coronavirus,0.2417578250169754,fnn_roberta
+4203,4,0,False,transportation,0.3115904927253723,fnn_roberta
+11805,4,0,False,climate change;foreign policy,0.7746260166168213,fnn_roberta
+6306,2,1,False,economy,0.34405073523521423,fnn_roberta
+8644,2,1,False,medicaid;state budget,0.28373175859451294,fnn_roberta
+5954,2,1,False,candidate biography,0.20913003385066986,fnn_roberta
+560,1,1,False,iraq,0.6428109407424927,fnn_roberta
+20740,1,1,False,health care;public health,0.36438167095184326,fnn_roberta
+19371,1,1,False,health care;sexuality;facebook fact-checks,0.4661164879798889,fnn_roberta
+5008,1,1,False,campaign finance;candidate biography,0.38444983959198,fnn_roberta
+6400,2,1,False,health care;taxes,0.35110247135162354,fnn_roberta
+11795,5,0,False,animals,0.8361201882362366,fnn_roberta
+18592,3,0,True,campaign finance;taxes,0.40609627962112427,fnn_roberta
+16164,1,1,False,candidate biography;facebook fact-checks,0.6893317699432373,fnn_roberta
+19434,1,1,False,immigration;facebook fact-checks,0.5917085409164429,fnn_roberta
+2851,2,1,False,environment,0.27105116844177246,fnn_roberta
+2881,3,0,True,polls and public opinion,0.3862062692642212,fnn_roberta
+5921,3,0,True,education,0.3159997761249542,fnn_roberta
+19883,1,1,False,coronavirus,0.25652194023132324,fnn_roberta
+6666,5,0,False,elections;polls and public opinion,0.38312187790870667,fnn_roberta
+3807,3,0,True,medicaid;state budget,0.0921553373336792,fnn_roberta
+158,1,1,False,economy,0.34240660071372986,fnn_roberta
+22497,1,1,False,facebook fact-checks;coronavirus,0.3033963143825531,fnn_roberta
+12551,2,1,False,history;foreign policy;terrorism,0.4355413615703583,fnn_roberta
+1130,4,0,False,taxes,0.39326852560043335,fnn_roberta
+4859,3,0,True,economy;housing,0.4119386076927185,fnn_roberta
+4559,5,0,False,candidate biography;transparency,0.34383729100227356,fnn_roberta
+9505,3,0,True,islam;terrorism;punditfact,0.9071890115737915,fnn_roberta
+6284,3,0,True,israel,0.1641811579465866,fnn_roberta
+2483,3,0,True,economy;education;message machine 2010,0.28131306171417236,fnn_roberta
+2941,5,0,False,health care,0.42304086685180664,fnn_roberta
+15422,2,1,False,fake news;facebook fact-checks,0.773387610912323,fnn_roberta
+1778,3,0,True,immigration,0.29682621359825134,fnn_roberta
+21128,1,1,False,legal issues;facebook fact-checks,0.9646891355514526,fnn_roberta
+20869,3,0,True,federal budget;welfare;ad watch,0.09174764156341553,fnn_roberta
+3996,5,0,False,bipartisanship;federal budget,0.27444860339164734,fnn_roberta
+15007,1,1,False,technology,0.8146802186965942,fnn_roberta
+7621,3,0,True,immigration;jobs;government regulation,0.3773398995399475,fnn_roberta
+18714,1,1,False,elections,0.28448280692100525,fnn_roberta
+12604,3,0,True,wealth;workers,0.30176058411598206,fnn_roberta
+2434,3,0,True,economy;education,0.2591029405593872,fnn_roberta
+7986,1,1,False,housing;poverty;urban,0.409633994102478,fnn_roberta
+4048,0,1,False,energy;state budget,0.28906431794166565,fnn_roberta
+22374,1,1,False,corrections and updates;facebook fact-checks;ukraine;russia,0.9180771708488464,fnn_roberta
+22587,1,1,False,food;facebook fact-checks,0.5810059309005737,fnn_roberta
+4613,5,0,False,message machine 2012;stimulus,0.348589688539505,fnn_roberta
+7932,4,0,False,health care;veterans,0.5611546635627747,fnn_roberta
+2249,3,0,True,message machine 2010;taxes,0.45901548862457275,fnn_roberta
+10654,3,0,True,deficit;punditfact,0.3653293251991272,fnn_roberta
+7763,0,1,False,foreign policy;terrorism,0.5889482498168945,fnn_roberta
+5804,4,0,False,immigration,0.3656265139579773,fnn_roberta
+1544,1,1,False,ethics,0.23254971206188202,fnn_roberta
+16416,2,1,False,foreign policy,0.703208863735199,fnn_roberta
+9840,0,1,False,religion;punditfact,0.6597888469696045,fnn_roberta
+5302,2,1,False,polls and public opinion,0.20513691008090973,fnn_roberta
+947,0,1,False,religion,0.6943156123161316,fnn_roberta
+14598,3,0,True,immigration,0.3585214912891388,fnn_roberta
+21487,1,1,False,public health;facebook fact-checks,0.8458150625228882,fnn_roberta
+18401,1,1,False,facebook fact-checks,0.8467361927032471,fnn_roberta
+14702,1,1,False,campaign finance,0.5495197772979736,fnn_roberta
+21084,1,1,False,facebook fact-checks;ukraine,0.9180771708488464,fnn_roberta
+15667,4,0,False,congress;income;labor;voting record;facebook fact-checks,0.34157562255859375,fnn_roberta
+3313,2,1,False,legal issues,0.43638184666633606,fnn_roberta
+16353,0,1,False,facebook fact-checks;guns,0.6044864654541016,fnn_roberta

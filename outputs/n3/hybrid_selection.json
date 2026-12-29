@@ -1,0 +1,132 @@
+{
+  "grid_32": [
+    {
+      "lr": 5e-05,
+      "batch": 32,
+      "imbalance": "weighted",
+      "mean_val_macro_f1": 0.8183785074790525,
+      "sd_val_macro_f1": 0.009701692859603603,
+      "mean_val_auc": 0.9002531472359059,
+      "seeds": 3
+    },
+    {
+      "lr": 5e-05,
+      "batch": 16,
+      "imbalance": "oversample",
+      "mean_val_macro_f1": 0.8153393718575378,
+      "sd_val_macro_f1": 0.006191582324306713,
+      "mean_val_auc": 0.9071350379232151,
+      "seeds": 3
+    },
+    {
+      "lr": 3e-05,
+      "batch": 32,
+      "imbalance": "oversample",
+      "mean_val_macro_f1": 0.8135531180967369,
+      "sd_val_macro_f1": 0.012098942998567497,
+      "mean_val_auc": 0.8949702869653607,
+      "seeds": 3
+    },
+    {
+      "lr": 2e-05,
+      "batch": 32,
+      "imbalance": "weighted",
+      "mean_val_macro_f1": 0.8105195056579738,
+      "sd_val_macro_f1": 0.0075189916637083964,
+      "mean_val_auc": 0.8921934865900383,
+      "seeds": 3
+    },
+    {
+      "lr": 3e-05,
+      "batch": 32,
+      "imbalance": "weighted",
+      "mean_val_macro_f1": 0.80919970204616,
+      "sd_val_macro_f1": 0.012740137909346298,
+      "mean_val_auc": 0.8919559777934162,
+      "seeds": 3
+    },
+    {
+      "lr": 3e-05,
+      "batch": 16,
+      "imbalance": "weighted",
+      "mean_val_macro_f1": 0.8077208568807223,
+      "sd_val_macro_f1": 0.012109073913386333,
+      "mean_val_auc": 0.8884128938931894,
+      "seeds": 3
+    },
+    {
+      "lr": 2e-05,
+      "batch": 16,
+      "imbalance": "oversample",
+      "mean_val_macro_f1": 0.8071891877937546,
+      "sd_val_macro_f1": 0.004659402133850358,
+      "mean_val_auc": 0.8922531081398078,
+      "seeds": 3
+    },
+    {
+      "lr": 3e-05,
+      "batch": 16,
+      "imbalance": "oversample",
+      "mean_val_macro_f1": 0.8042407772156023,
+      "sd_val_macro_f1": 0.0067038273236848704,
+      "mean_val_auc": 0.891929587927125,
+      "seeds": 3
+    },
+    {
+      "lr": 5e-05,
+      "batch": 32,
+      "imbalance": "oversample",
+      "mean_val_macro_f1": 0.8041744047602203,
+      "sd_val_macro_f1": 0.004695472931763301,
+      "mean_val_auc": 0.8909795527406364,
+      "seeds": 3
+    },
+    {
+      "lr": 2e-05,
+      "batch": 16,
+      "imbalance": "weighted",
+      "mean_val_macro_f1": 0.801660218752493,
+      "sd_val_macro_f1": 0.021831838009786962,
+      "mean_val_auc": 0.8814049182891548,
+      "seeds": 3
+    },
+    {
+      "lr": 2e-05,
+      "batch": 32,
+      "imbalance": "oversample",
+      "mean_val_macro_f1": 0.800161586643869,
+      "sd_val_macro_f1": 0.012884420255138139,
+      "mean_val_auc": 0.8853487371960277,
+      "seeds": 3
+    },
+    {
+      "lr": 5e-05,
+      "batch": 16,
+      "imbalance": "weighted",
+      "mean_val_macro_f1": 0.7959778662922963,
+      "sd_val_macro_f1": 0.018162334692738827,
+      "mean_val_auc": 0.8928434592227696,
+      "seeds": 3
+    }
+  ],
+  "dimension_check": [
+    {
+      "cascade_dim": 16,
+      "mean_val_macro_f1": 0.8045,
+      "sd": 0.01,
+      "seeds": 3
+    },
+    {
+      "cascade_dim": 32,
+      "mean_val_macro_f1": 0.8184,
+      "sd": 0.0097,
+      "seeds": 3
+    },
+    {
+      "cascade_dim": 64,
+      "mean_val_macro_f1": 0.829,
+      "sd": 0.0033,
+      "seeds": 3
+    }
+  ]
+}

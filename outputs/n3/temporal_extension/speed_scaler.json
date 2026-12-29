@@ -1,0 +1,7 @@
+{
+  "feature": "time_to_half",
+  "definition": "median time after the first share at which the sharing users shared (hours)",
+  "transform": "log1p then standardise (training split statistics)",
+  "mean": 2.844717530774318,
+  "std": 2.7059164500945783
+}

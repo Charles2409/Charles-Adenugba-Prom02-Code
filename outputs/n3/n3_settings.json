@@ -1,0 +1,59 @@
+{
+  "MODEL_NAMES": {
+    "bert": "google-bert/bert-base-cased",
+    "roberta": "FacebookAI/roberta-base"
+  },
+  "SEEDS": [
+    42,
+    123,
+    2026
+  ],
+  "MAX_LEN": {
+    "fnn": 64,
+    "truthseeker": 128,
+    "liar2": 128
+  },
+  "GRID": {
+    "fnn": {
+      "lr": [
+        2e-05,
+        3e-05,
+        5e-05
+      ],
+      "batch": [
+        16,
+        32
+      ],
+      "imbalance": [
+        "weighted",
+        "oversample"
+      ],
+      "max_epochs": 4
+    },
+    "truthseeker": {
+      "lr": [
+        2e-05,
+        3e-05
+      ],
+      "batch": [
+        32
+      ],
+      "imbalance": [
+        "weighted",
+        "oversample"
+      ],
+      "max_epochs": 3
+    }
+  },
+  "CASCADE_DIM": 32,
+  "CASCADE_DIM_CHECK": [
+    16,
+    64
+  ],
+  "FUSION_HIDDEN": 256,
+  "DROPOUT": 0.1,
+  "WEIGHT_DECAY": 0.01,
+  "WARMUP_SHARE": 0.1,
+  "MAX_GRAD_NORM": 1.0,
+  "PATIENCE": 1
+}

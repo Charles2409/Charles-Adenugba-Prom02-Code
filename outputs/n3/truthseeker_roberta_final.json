@@ -1,0 +1,55 @@
+{
+  "tag": "truthseeker_roberta",
+  "model_name": "FacebookAI/roberta-base",
+  "hybrid": false,
+  "selected": {
+    "lr": 3e-05,
+    "batch": 32,
+    "imbalance": "oversample",
+    "best_seed": 42,
+    "mean_val_macro_f1": 0.8004622292500981,
+    "sd_val_macro_f1": 0.005186801200425741,
+    "mean_val_auc_roc": 0.8501321265146325,
+    "seed_val_macro_f1": [
+      0.8059,
+      0.7999,
+      0.7956
+    ]
+  },
+  "retrained_val": {
+    "n": 17687,
+    "accuracy": 0.8014926216995534,
+    "precision_mis": 0.8070067609096496,
+    "recall_mis": 0.7718081354338114,
+    "f1_mis": 0.7890150832281714,
+    "precision_not": 0.7967964824120602,
+    "recall_not": 0.8289946628907526,
+    "f1_not": 0.8125767362408584,
+    "macro_f1": 0.8007959097345149,
+    "auc_roc": 0.8420142148421766,
+    "avg_precision": 0.836354953755504,
+    "tp": 6565,
+    "fp": 1570,
+    "tn": 7611,
+    "fn": 1941
+  },
+  "best_epoch": 1,
+  "test": {
+    "n": 20459,
+    "accuracy": 0.7184613128696418,
+    "precision_mis": 0.7151065608023401,
+    "recall_mis": 0.6929540392792063,
+    "f1_mis": 0.7038560411311054,
+    "precision_not": 0.7214108569853954,
+    "recall_not": 0.7422738871562234,
+    "f1_not": 0.7316936836221353,
+    "macro_f1": 0.7177748623766204,
+    "auc_roc": 0.7929993965314556,
+    "avg_precision": 0.7476832088419137,
+    "tp": 6845,
+    "fp": 2727,
+    "tn": 7854,
+    "fn": 3033
+  },
+  "minutes": 16.554719988505045
+}

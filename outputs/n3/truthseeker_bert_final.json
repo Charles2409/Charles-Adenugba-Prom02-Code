@@ -1,0 +1,55 @@
+{
+  "tag": "truthseeker_bert",
+  "model_name": "google-bert/bert-base-cased",
+  "hybrid": false,
+  "selected": {
+    "lr": 2e-05,
+    "batch": 32,
+    "imbalance": "oversample",
+    "best_seed": 123,
+    "mean_val_macro_f1": 0.7972006051631716,
+    "sd_val_macro_f1": 0.00718097190806202,
+    "mean_val_auc_roc": 0.8569611039076457,
+    "seed_val_macro_f1": [
+      0.8055,
+      0.7933,
+      0.7928
+    ]
+  },
+  "retrained_val": {
+    "n": 17687,
+    "accuracy": 0.7961779838299315,
+    "precision_mis": 0.7771118398733462,
+    "recall_mis": 0.8079003056665883,
+    "f1_mis": 0.7922070436336388,
+    "precision_not": 0.8152419719583899,
+    "recall_not": 0.7853175035399194,
+    "f1_not": 0.8,
+    "macro_f1": 0.7961035218168194,
+    "auc_roc": 0.8548609997241003,
+    "avg_precision": 0.8483317752704446,
+    "tp": 6872,
+    "fp": 1971,
+    "tn": 7210,
+    "fn": 1634
+  },
+  "best_epoch": 2,
+  "test": {
+    "n": 20459,
+    "accuracy": 0.7484236766215357,
+    "precision_mis": 0.7202719061365118,
+    "recall_mis": 0.7830532496456772,
+    "f1_mis": 0.750351651549692,
+    "precision_not": 0.7795267489711935,
+    "recall_not": 0.7160948870617144,
+    "f1_not": 0.746465691345254,
+    "macro_f1": 0.7484086714474729,
+    "auc_roc": 0.8128242815826288,
+    "avg_precision": 0.7781552220438083,
+    "tp": 7735,
+    "fp": 3004,
+    "tn": 7577,
+    "fn": 2143
+  },
+  "minutes": 25.609122518698374
+}
